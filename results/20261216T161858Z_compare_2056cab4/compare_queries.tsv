@@ -1,0 +1,9 @@
+﻿qid	query	constraints	v1_pairs_D_not_C	v1_order_changed	v1_top10_changed	v2_M7_order_changed	v2_M8_order_changed	v2_M7_top10_changed	v2_M8_top10_changed	v2_direct	v2_inferred	v2_inferred_only	v2_violations
+P01	Which studies measured growth of Atlantic salmon reared in tanks?	"{""event_type"": ""observation"", ""taxon"": ""salmo_salar"", ""system"": ""tank""}"	0	0	0	0	1	0	1	4	4	0	7
+P02	Which studies measured growth of salmonids reared in tanks?	"{""event_type"": ""observation"", ""taxon"": ""salmonidae"", ""system"": ""tank""}"	0	0	0	0	1	0	1	0	4	4	7
+P03	Which experiments sampled whiteleg shrimp in aquaculture ponds?	"{""event_type"": ""observation"", ""taxon"": ""whiteleg_shrimp"", ""system"": ""pond""}"	0	0	0	0	1	0	1	1	1	0	10
+P04	Which experiments sampled penaeid shrimp?	"{""event_type"": ""observation"", ""taxon"": ""penaeidae""}"	0	0	0	0	1	0	1	0	1	1	8
+P05	Which yellowfin tuna were caught with longline gear?	"{""event_type"": ""capture"", ""taxon"": ""thunnus_albacares"", ""gear"": ""longline""}"	0	1	0	1	1	0	0	1	1	0	5
+P06	Which articles report albacore caught in the Atlantic Ocean?	"{""event_type"": ""capture"", ""taxon"": ""thunnus_alalunga"", ""fished_in"": ""atlantic""}"	0	0	0	0	1	0	1	0	0	0	3
+P07	Which articles sampled members of the salmonid family?	"{""event_type"": ""observation"", ""taxon"": ""salmonidae""}"	2	1	0	1	1	0	1	0	4	4	6
+P08	What methods are used to estimate the effects of fishing pressure on marine resources?	{}	0	0	0	0	0	0	0	0	0	0	0

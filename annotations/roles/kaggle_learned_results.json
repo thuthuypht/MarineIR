@@ -1,0 +1,239 @@
+{
+ "source": "Kaggle informatica-2 Version 4 (scriptVersionId 387608027), code 2.0.19, 109 min on T4 x2; transcribed from /kaggle/working/role_results.json; two-phase estimate rescored on the final uniform gold (25 Dec 2026)",
+ "systems": [
+  {
+   "key": "text",
+   "label": "DeBERTa-v3-base",
+   "test": {
+    "f1_mean": 0.6322876869643052,
+    "f1_sd": 0.027337291696042113,
+    "precision_mean": 0.6098137145870379,
+    "recall_mean": 0.6633333333333333,
+    "minus_rules_ci95": [
+     -0.23891625426595015,
+     0.13967567886345855
+    ],
+    "p_le_0": 0.5622
+   },
+   "population": {
+    "f1_mean": 0.5941204276960733,
+    "f1_sd": 0.020159907438378918,
+    "precision_mean": 0.5422474106581163,
+    "recall_mean": 0.6638057594579334,
+    "minus_rules_ci95": [
+     -0.02623375511749143,
+     0.42517958006570983
+    ],
+    "p_le_0": 0.0356
+   }
+  },
+  {
+   "key": "text+hybrid",
+   "label": "\\quad rules first",
+   "test": {
+    "f1_mean": 0.7273900901731312,
+    "f1_sd": 0.022171240220976794,
+    "precision_mean": 0.6695174117792121,
+    "recall_mean": 0.8,
+    "minus_rules_ci95": [
+     -0.00967551492301344,
+     0.1516452544647659
+    ],
+    "p_le_0": 0.0397
+   },
+   "population": {
+    "f1_mean": 0.6433617178175354,
+    "f1_sd": 0.017410082557603967,
+    "precision_mean": 0.5792083747353186,
+    "recall_mean": 0.729587803500847,
+    "minus_rules_ci95": [
+     0.07272557283901898,
+     0.44296987413423156
+    ],
+    "p_le_0": 0.006
+   }
+  },
+  {
+   "key": "design",
+   "label": "DeBERTa, design weights",
+   "test": {
+    "f1_mean": 0.4462665362910266,
+    "f1_sd": 0.1119155817446565,
+    "precision_mean": 0.44306979638838045,
+    "recall_mean": 0.45666666666666667,
+    "minus_rules_ci95": [
+     -0.40288983295442854,
+     -0.04621298798666873
+    ],
+    "p_le_0": 0.9969
+   },
+   "population": {
+    "f1_mean": 0.4995423593870047,
+    "f1_sd": 0.06140476137793456,
+    "precision_mean": 0.4450676975766496,
+    "recall_mean": 0.5745341614906833,
+    "minus_rules_ci95": [
+     -0.11387731857436975,
+     0.34047322968470545
+    ],
+    "p_le_0": 0.1286
+   }
+  },
+  {
+   "key": "design+hybrid",
+   "label": "\\quad rules first",
+   "test": {
+    "f1_mean": 0.6476398274296122,
+    "f1_sd": 0.04249671805852232,
+    "precision_mean": 0.5719589039147817,
+    "recall_mean": 0.7483333333333334,
+    "minus_rules_ci95": [
+     -0.1084801353171988,
+     0.08682653481684754
+    ],
+    "p_le_0": 0.5282
+   },
+   "population": {
+    "f1_mean": 0.5725857411685698,
+    "f1_sd": 0.044966781000582476,
+    "precision_mean": 0.48028539457892094,
+    "recall_mean": 0.7112930547713157,
+    "minus_rules_ci95": [
+     -0.00615396649180755,
+     0.38782247759927435
+    ],
+    "p_le_0": 0.0283
+   }
+  },
+  {
+   "key": "biomed",
+   "label": "BiomedBERT",
+   "test": {
+    "f1_mean": 0.6737110096366303,
+    "f1_sd": 0.012782698850504643,
+    "precision_mean": 0.6697480066723812,
+    "recall_mean": 0.6783333333333333,
+    "minus_rules_ci95": [
+     -0.19833827241905555,
+     0.17248135582521906
+    ],
+    "p_le_0": 0.3844
+   },
+   "population": {
+    "f1_mean": 0.6349839128662776,
+    "f1_sd": 0.008762928348561794,
+    "precision_mean": 0.588593602687547,
+    "recall_mean": 0.6902879728966685,
+    "minus_rules_ci95": [
+     0.03638183500047615,
+     0.44326021178987063
+    ],
+    "p_le_0": 0.0127
+   }
+  },
+  {
+   "key": "biomed+ensemble",
+   "label": "\\quad five-seed ensemble",
+   "test": {
+    "f1_mean": 0.6859504132231404,
+    "f1_sd": 0,
+    "precision_mean": 0.680327868852459,
+    "recall_mean": 0.6916666666666667,
+    "minus_rules_ci95": [
+     -0.19179178482576253,
+     0.19181130396083645
+    ],
+    "p_le_0": 0.3437
+   },
+   "population": {
+    "f1_mean": 0.6645586297760212,
+    "f1_sd": 0.0,
+    "precision_mean": 0.6230237154150198,
+    "recall_mean": 0.7120271033314512,
+    "minus_rules_ci95": [
+     0.06398158803222098,
+     0.4696857319236672
+    ],
+    "p_le_0": 0.0078
+   }
+  },
+  {
+   "key": "biomed+hybrid",
+   "label": "\\quad rules first",
+   "test": {
+    "f1_mean": 0.753763119289511,
+    "f1_sd": 0.010347886569450586,
+    "precision_mean": 0.7527006786842068,
+    "recall_mean": 0.7566666666666667,
+    "minus_rules_ci95": [
+     0.021708302537570723,
+     0.17700949925349274
+    ],
+    "p_le_0": 0.005
+   },
+   "population": {
+    "f1_mean": 0.6861513878935788,
+    "f1_sd": 0.00961716638248097,
+    "precision_mean": 0.673190140453971,
+    "recall_mean": 0.7015810276679842,
+    "minus_rules_ci95": [
+     0.13336408356275015,
+     0.46482270643424245
+    ],
+    "p_le_0": 0.0018
+   }
+  },
+  {
+   "key": "biomed+hybrid_ensemble",
+   "label": "\\quad rules first, ensemble",
+   "test": {
+    "f1_mean": 0.75,
+    "f1_sd": 0,
+    "precision_mean": 0.75,
+    "recall_mean": 0.75,
+    "minus_rules_ci95": [
+     0.015511684125705139,
+     0.17374615245337688
+    ],
+    "p_le_0": 0.0084
+   },
+   "population": {
+    "f1_mean": 0.6865335957267359,
+    "f1_sd": 0.0,
+    "precision_mean": 0.6836506159014557,
+    "recall_mean": 0.6894409937888198,
+    "minus_rules_ci95": [
+     0.13951431404501707,
+     0.4639861457252762
+    ],
+    "p_le_0": 0.0013
+   }
+  }
+ ],
+ "named": {
+  "Main": "biomed+hybrid",
+  "Bio": "biomed",
+  "Base": "text",
+  "Basehyb": "text+hybrid",
+  "Design": "design"
+ },
+ "macros": {
+  "RunMinutes": "109",
+  "Seeds": "five",
+  "TaxRuleR": "0.57",
+  "TaxHybR": "0.85",
+  "TaxRuleF": "0.69",
+  "TaxHybF": "0.80",
+  "SysRuleF": "0.75",
+  "SysHybF": "0.81",
+  "PlaceHybF": "0.30",
+  "GearHybF": "0.42",
+  "PlaceGold": "10",
+  "GearGold": "10",
+  "SpuriousShare": "42",
+  "MainFlo": "0.48",
+  "MainFhi": "0.79",
+  "MissedShare": "40",
+  "WrongShare": "18"
+ }
+}

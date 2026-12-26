@@ -1,0 +1,177 @@
+{
+  "sheet": "annotations/roles/role_annotation_gold.csv",
+  "labelled_units": 947,
+  "articles": 60,
+  "gold_status": {
+    "labelled": 947,
+    "empty": 0,
+    "disagreements": 21,
+    "adjudicated": 21,
+    "pending_adjudication": 0,
+    "provisional": false
+  },
+  "rules": {
+    "all": {
+      "units": 947,
+      "articles": 60,
+      "precision": 0.6589595375722543,
+      "recall": 0.38,
+      "f1": 0.482029598308668,
+      "gold_roles": 600,
+      "f1_ci95": [
+        0.3987730061349693,
+        0.5619982158786797
+      ]
+    },
+    "test": {
+      "units": 232,
+      "articles": 15,
+      "precision": 0.8227848101265823,
+      "recall": 0.5416666666666666,
+      "f1": 0.6532663316582915,
+      "gold_roles": 120,
+      "f1_ci95": [
+        0.47222222222222227,
+        0.782122905027933
+      ]
+    },
+    "population_weighted": {
+      "precision": 0.62790202342918,
+      "recall": 0.1649724162091652,
+      "f1": 0.26129361414396135,
+      "recall_ci95": [
+        0.12018905199965961,
+        0.21978309242666635
+      ],
+      "f1_ci95": [
+        0.19834579649403108,
+        0.3327380776581609
+      ],
+      "weighted_gold_roles": 1786.9654016961783,
+      "candidate_sentences": 2483,
+      "candidate_share_with_rule_event": 0.16592831252517115,
+      "sample_share_with_rule_event": 0.5190972222222222,
+      "articles_without_sampled_negatives": 17
+    }
+  },
+  "rule_errors_top": [
+    {
+      "gold": "observation:taxon",
+      "rule": "none",
+      "count": 203
+    },
+    {
+      "gold": "observation:taxon",
+      "rule": "rearing:taxon",
+      "count": 22
+    },
+    {
+      "gold": "capture:taxon",
+      "rule": "none",
+      "count": 21
+    },
+    {
+      "gold": "rearing:taxon",
+      "rule": "none",
+      "count": 19
+    },
+    {
+      "gold": "observation:observed_at",
+      "rule": "none",
+      "count": 15
+    },
+    {
+      "gold": "none",
+      "rule": "observation:taxon",
+      "count": 12
+    },
+    {
+      "gold": "none",
+      "rule": "capture:taxon",
+      "count": 10
+    },
+    {
+      "gold": "observation:system",
+      "rule": "none",
+      "count": 8
+    },
+    {
+      "gold": "observation:taxon",
+      "rule": "capture:taxon",
+      "count": 8
+    },
+    {
+      "gold": "rearing:system",
+      "rule": "observation:system",
+      "count": 7
+    },
+    {
+      "gold": "rearing:system",
+      "rule": "none",
+      "count": 7
+    },
+    {
+      "gold": "transfer:taxon",
+      "rule": "none",
+      "count": 7
+    }
+  ],
+  "rule_errors_by_kind": {
+    "missed (rule none, gold role)": 306,
+    "spurious (rule role, gold none)": 52,
+    "wrong event or role": 66
+  },
+  "learned": {
+    "name": "design",
+    "split": "test",
+    "units": 232,
+    "per_seed": [
+      {
+        "run": "20261224T194141Z_role_classifier_3a198022",
+        "seed": 13,
+        "precision": 0.4431818181818182,
+        "recall": 0.325,
+        "f1": 0.375
+      },
+      {
+        "run": "20261224T194638Z_role_classifier_905f12d3",
+        "seed": 21,
+        "precision": 0.3893805309734513,
+        "recall": 0.36666666666666664,
+        "f1": 0.3776824034334764
+      },
+      {
+        "run": "20261224T195530Z_role_classifier_a2900228",
+        "seed": 42,
+        "precision": 0.5337837837837838,
+        "recall": 0.6583333333333333,
+        "f1": 0.5895522388059702
+      },
+      {
+        "run": "20261224T200240Z_role_classifier_9b111d6f",
+        "seed": 77,
+        "precision": 0.5230769230769231,
+        "recall": 0.5666666666666667,
+        "f1": 0.5439999999999999
+      },
+      {
+        "run": "20261224T200701Z_role_classifier_32a2b2f9",
+        "seed": 2026,
+        "precision": 0.32592592592592595,
+        "recall": 0.36666666666666664,
+        "f1": 0.34509803921568627
+      }
+    ],
+    "f1_mean": 0.4462665362910266,
+    "f1_sd": 0.1119155817446565,
+    "precision_mean": 0.44306979638838045,
+    "recall_mean": 0.45666666666666667,
+    "minus_rules": {
+      "ci95": [
+        -0.40288983295442854,
+        -0.04621298798666873
+      ],
+      "p_le_0": 0.9969
+    }
+  }
+}

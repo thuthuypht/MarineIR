@@ -1,0 +1,44 @@
+{
+  "practice_run": "20261226T075907Z_practice_62b50295",
+  "judge_run": "20261226T111114Z_judge_0014aa21",
+  "pairs": 37,
+  "judges": {
+    "NousResearch/Meta-Llama-3.1-8B-Instruct#primed": {
+      "expert_1": {
+        "exact": 0.6757,
+        "kappa": 0.4572,
+        "kappa_linear": 0.5391
+      },
+      "expert_2": {
+        "exact": 0.6486,
+        "kappa": 0.4328,
+        "kappa_linear": 0.5448
+      },
+      "agreed_pairs": {
+        "n": 35,
+        "exact": 0.6857,
+        "kappa_linear": 0.5833
+      },
+      "confusion_e1_llm": {
+        "0-0": 5,
+        "0-1": 1,
+        "0-2": 1,
+        "1-0": 2,
+        "1-1": 4,
+        "1-2": 5,
+        "2-0": 1,
+        "2-1": 2,
+        "2-2": 16
+      },
+      "llm_dist": {
+        "2": 22,
+        "0": 8,
+        "1": 7
+      }
+    }
+  },
+  "experts": {
+    "exact": 0.9459,
+    "kappa_linear": 0.9331
+  }
+}

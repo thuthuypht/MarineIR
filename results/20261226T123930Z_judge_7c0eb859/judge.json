@@ -1,0 +1,22 @@
+{
+  "pairs": 1897,
+  "pools": [],
+  "pairs_file": "/kaggle/working/INFORMATICA_MarineIR/results/20261226T070500Z_external_ead2b9ac/pairs.jsonl",
+  "domain": "biomedicine (COVID-19)",
+  "rules": [
+    "Judge only from the title, abstract and excerpts shown; do not assume content that is not stated.",
+    "A paper that only mentions the topic in passing, without addressing the information need, is not relevant."
+  ],
+  "prompt_sha": "f6a617bc0391569585b2ff5aace86ffe33915878252367fa26399332c29c8f69",
+  "models": {
+    "microsoft/phi-4@4bit#primed": {
+      "file": "qrels_phi-4-4bit-primed.tsv",
+      "seconds": 1459.0,
+      "grades": {
+        "2": 764,
+        "0": 709,
+        "1": 424
+      }
+    }
+  }
+}

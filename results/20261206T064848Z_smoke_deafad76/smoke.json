@@ -1,0 +1,24 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "time": "2026-12-06T06:48:48+00:00",
+  "kind": "smoke",
+  "checks": 6,
+  "matched_outputs": 18,
+  "source_sha256": "53b255a536de8d7946ff6fbddc51b328a9ab19fe7975d11f3b6a1a42d861d0d4",
+  "code": {
+    "run.py": "92337ee114be65112d7fbea0fa4a11c3adc40cd447298bb7c8038f895b5bda87",
+    "bootstrap.py": "24f11101bf01aede8dcd6de30406c58d6086baf49f425b859a14dd8b9afac9f9",
+    "requirements-cpu.txt": "4c670eb9cd3dde4dce2c63cf7641654718474e4f9d43bccff292e2a9d707beaf",
+    "src/audit.py": "25b8a8884fe40be5f7a6ffbe338c4ea2a742e299d988e97bf83056b193e711da",
+    "src/collect.py": "5823772edc420c1e0647307cdd40acacd3e4b9fce64dc52fe12b1f3a027f7cbe",
+    "src/common.py": "af6d7230b40a98704d1e0b0129ddd9e37a26067100b89cc7cd4601b7537f95f5",
+    "src/evaluation.py": "ce53e8021721bb3ee359062c1ec36a53b7231027f79e79199bbbf0dd8973a421",
+    "src/neural.py": "1f79b5558e7d7f804cd65ce3876c2a71c9ca59ad19910910deba9d2bfa3b6ce2",
+    "src/ranking.py": "6ee8ae16e8470c0851915b8b86685bfe23a3ff3b7a227ba1e36f86c5a5fb856b",
+    "src/semantics.py": "af4dfd51348140c6fb9a0ec33332b3f46873ee36b8e3fb28c3e1622b03d4c52e",
+    "config/models.json": "634a5cb662c598c20a7d5bb73c392f5b6ffd316f04c13e4d64906f45a542531e",
+    "config/ontology.json": "a0534252089df4f23317893b098f2dc6a9c3414be59f87e62ed8fb0a7fdaa827"
+  }
+}

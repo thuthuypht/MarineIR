@@ -1,0 +1,52 @@
+EVAL median3-main | weight 1.0 mu 0.0 | qrels qrels_median3_primed.tsv | questions without a relevant paper: 2 (test 0)
+EVAL median3-main | test nDCG@10 | M1 0.542 M2 0.387 M3 0.566 M4 0.602 M5 0.575 M6 0.590 M7 0.601 M8 0.597 M9 0.673 M6h 0.574 M7h 0.598 M8h 0.610 M9ev 0.668 M7geo 0.590 M7tax 0.601 M8bin 0.601 M8nopen 0.597
+EVAL median3-main | all nDCG@10 | M1 0.525 M2 0.444 M3 0.548 M4 0.575 M5 0.548 M6 0.554 M7 0.556 M8 0.561 M9 0.674 M6h 0.545 M7h 0.552 M8h 0.566 M9ev 0.654 M7geo 0.554 M7tax 0.556 M8bin 0.556 M8nopen 0.561
+EVAL median3-main | test M7-M6 (primary) | d +0.0114 [-0.0032,+0.0277] | p 0.25 holm -
+EVAL median3-main | test M6-M5 (secondary) | d +0.0147 [+0.0000,+0.0348] | p 0.25 holm 1.0
+EVAL median3-main | test M5-M3 (secondary) | d +0.0088 [-0.0295,+0.0531] | p 0.625 holm 1.0
+EVAL median3-main | test M8-M7 (secondary) | d -0.0036 [-0.0152,+0.0061] | p 0.75 holm 1.0
+EVAL median3-main | test M8-M3 (secondary) | d +0.0313 [-0.0108,+0.0941] | p 0.625 holm 1.0
+EVAL median3-main | test M7-M3 (secondary) | d +0.0349 [-0.0054,+0.0908] | p 0.4375 holm 1.0
+EVAL median3-main | test M4-M3 (secondary) | d +0.0361 [-0.0232,+0.0821] | p 0.12890625 holm 1.0
+EVAL median3-main | test M7tax-M6 (secondary) | d +0.0114 [-0.0032,+0.0277] | p 0.25 holm 1.0
+EVAL median3-main | test M7geo-M6 (secondary) | d +0.0000 [+0.0000,+0.0000] | p - holm -
+EVAL median3-main | test M3-M1 (secondary) | d +0.0241 [-0.1259,+0.1713] | p 0.76953125 holm 1.0
+EVAL median3-main | test M3-M2 (secondary) | d +0.1788 [-0.0304,+0.3958] | p 0.275390625 holm 1.0
+EVAL median3-main | test M9-M3 (exploratory) | d +0.1069 [-0.0155,+0.2343] | p 0.232421875 holm -
+EVAL median3-main | test M7-M9 (exploratory) | d -0.0721 [-0.1858,+0.0393] | p 0.322265625 holm -
+EVAL median3-main | test M9ev-M9 (exploratory) | d -0.0052 [-0.0655,+0.0538] | p 1.0 holm -
+EVAL median3-main | test M7h-M6h (exploratory) | d +0.0240 [+0.0078,+0.0444] | p 0.0625 holm -
+EVAL median3-main | test M7h-M7 (exploratory) | d -0.0025 [-0.0154,+0.0097] | p 0.75 holm -
+EVAL median3-main | test M6h-M6 (exploratory) | d -0.0151 [-0.0436,+0.0000] | p 0.25 holm -
+EVAL median3-main | test M8h-M3 (exploratory) | d +0.0439 [+0.0034,+0.1035] | p 0.15625 holm -
+EVAL median3-main | test | n 8 (8 fam, 4 differ) | d +0.0285 [-0.0049,+0.0738]
+EVAL median3-main | all | n 18 (16 fam, 7 differ) | d +0.0031 [-0.0443,+0.0429]
+EVAL median3-main | test_M7h_M6h | n 8 (8 fam, 5 differ) | d +0.0599 [+0.0198,+0.1080]
+EVAL median3-main | all_M7h_M6h | n 18 (16 fam, 8 differ) | d +0.0160 [-0.0349,+0.0600]
+EVAL median3-main | all40 M7-M6 | n 38 (20 fam, 7 differ) | d +0.0011 [-0.0179,+0.0177]
+EVAL median3-main | all40 M7-M3 | n 38 (20 fam, 16 differ) | d +0.0067 [-0.0330,+0.0482]
+EVAL median3-main | all40 M8-M3 | n 38 (20 fam, 16 differ) | d +0.0118 [-0.0254,+0.0523]
+EVAL median3-main | all40 M9-M3 | n 38 (20 fam, 37 differ) | d +0.1340 [+0.0437,+0.2258]
+EVAL median3-main | all40 M7-M9 | n 38 (20 fam, 37 differ) | d -0.1272 [-0.2210,-0.0367]
+EVAL median3-main | all40 M9ev-M9 | n 38 (20 fam, 17 differ) | d -0.0183 [-0.0677,+0.0255]
+EVAL median3-main | all40 M7h-M7 | n 38 (20 fam, 9 differ) | d -0.0037 [-0.0112,+0.0035]
+EVAL median3-main | all40 M8h-M3 | n 38 (20 fam, 18 differ) | d +0.0163 [-0.0203,+0.0568]
+EVAL median3-strong | weight 1.0 mu 0.0 | qrels qrels_median3_primed.tsv | questions without a relevant paper: 2 (test 0)
+EVAL median3-strong | test nDCG@10 | M1 0.542 M2 0.402 M3 0.618 M4 0.623 M5 0.609 M6 0.623 M7 0.628 M8 0.623 M7geo 0.623 M7tax 0.628 M8bin 0.628 M8nopen 0.623
+EVAL median3-strong | all nDCG@10 | M1 0.525 M2 0.424 M3 0.569 M4 0.605 M5 0.568 M6 0.577 M7 0.569 M8 0.566 M7geo 0.577 M7tax 0.569 M8bin 0.569 M8nopen 0.566
+EVAL median3-strong | test M7-M6 (primary) | d +0.0048 [-0.0046,+0.0156] | p 0.375 holm -
+EVAL median3-strong | test M6-M5 (secondary) | d +0.0135 [+0.0019,+0.0259] | p 0.125 holm 1.0
+EVAL median3-strong | test M5-M3 (secondary) | d -0.0083 [-0.0331,+0.0168] | p 0.8125 holm 1.0
+EVAL median3-strong | test M8-M7 (secondary) | d -0.0047 [-0.0198,+0.0044] | p 1.0 holm 1.0
+EVAL median3-strong | test M8-M3 (secondary) | d +0.0053 [-0.0279,+0.0431] | p 1.0 holm 1.0
+EVAL median3-strong | test M7-M3 (secondary) | d +0.0100 [-0.0149,+0.0411] | p 1.0 holm 1.0
+EVAL median3-strong | test M4-M3 (secondary) | d +0.0057 [-0.0304,+0.0405] | p 0.845703125 holm 1.0
+EVAL median3-strong | test M7tax-M6 (secondary) | d +0.0048 [-0.0046,+0.0156] | p 0.375 holm 1.0
+EVAL median3-strong | test M7geo-M6 (secondary) | d +0.0000 [+0.0000,+0.0000] | p - holm -
+EVAL median3-strong | test M3-M1 (secondary) | d +0.0757 [-0.1024,+0.2333] | p 0.375 holm 1.0
+EVAL median3-strong | test M3-M2 (secondary) | d +0.2154 [+0.0584,+0.3716] | p 0.064453125 holm 0.580078125
+EVAL median3-strong | test | n 8 (8 fam, 4 differ) | d +0.0121 [-0.0112,+0.0390]
+EVAL median3-strong | all | n 18 (16 fam, 7 differ) | d -0.0178 [-0.0753,+0.0204]
+EVAL median3-strong | all40 M7-M6 | n 38 (20 fam, 7 differ) | d -0.0079 [-0.0316,+0.0079]
+EVAL median3-strong | all40 M7-M3 | n 38 (20 fam, 16 differ) | d +0.0078 [-0.0378,+0.0535]
+EVAL median3-strong | all40 M8-M3 | n 38 (20 fam, 16 differ) | d +0.0048 [-0.0404,+0.0510]

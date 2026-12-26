@@ -1,0 +1,125 @@
+{
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/",
+  "queries": {
+    "salmon": "(TITLE_ABS:\"Atlantic salmon\" AND (TITLE_ABS:aquaculture OR TITLE_ABS:\"sea cage\" OR TITLE_ABS:salmonid)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "tuna": "((TITLE_ABS:tuna OR TITLE_ABS:albacore) AND (TITLE_ABS:fisheries OR TITLE_ABS:fishing OR TITLE_ABS:longline)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "shrimp": "((TITLE_ABS:shrimp OR TITLE_ABS:prawn) AND (TITLE_ABS:aquaculture OR TITLE_ABS:farming OR TITLE_ABS:pond)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "capture": "((TITLE_ABS:\"marine fisheries\" OR TITLE_ABS:\"fishery landings\") AND (TITLE_ABS:catch OR TITLE_ABS:gear OR TITLE_ABS:survey)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]"
+  },
+  "filter_version": "2026-12-v2.1",
+  "out_of_scope": "virus|viral|virome|infect\\w*|pathogen\\w*|vibrios?\\b|bacteriophage|attenuat\\w*|vaccin\\w*|immuniz\\w*|immunis\\w*|knockout|gene.edit\\w*|genetically modified|virulen\\w*|bacterial inocul\\w*|challenge trial|antibiotic susceptib\\w*|pancreas disease|cell cultur\\w*",
+  "secondary": "\\b(review|meta.analysis|scientometric|bibliometric)\\b",
+  "excluded_dois": [
+    "10.1111/fme.12749",
+    "10.3389/faquc.2026.1813389"
+  ],
+  "near_duplicate_threshold": 0.8,
+  "article_types": [
+    "research-article",
+    "article"
+  ],
+  "title_abstract_terms": {
+    "salmon": [
+      "\\batlantic salmon\\b",
+      "\\baquaculture\\b|\\bsea[- ]cages?\\b|\\bsalmonids?\\b"
+    ],
+    "tuna": [
+      "\\btunas?\\b|\\balbacores?\\b",
+      "\\bfisheries\\b|\\bfishing\\b|\\blong-?lines?\\b"
+    ],
+    "shrimp": [
+      "\\bshrimps?\\b|\\bprawns?\\b",
+      "\\baquaculture\\b|\\bfarming\\b|\\bponds?\\b"
+    ],
+    "capture": [
+      "\\bmarine fisheries\\b|\\bfishery landings\\b",
+      "\\bcatch(?:es)?\\b|\\bgears?\\b|\\bsurveys?\\b"
+    ]
+  },
+  "years": [
+    2020,
+    2025
+  ],
+  "fallback": {
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+    "queries": {
+      "salmon": "(\"atlantic salmon\"[tiab]) AND (aquaculture[tiab] OR \"sea cage\"[tiab] OR \"sea cages\"[tiab] OR salmonid[tiab] OR salmonids[tiab]) AND (\"2020/01/01\"[dp] : \"2025/12/31\"[dp]) AND \"pubmed pmc\"[sb]",
+      "tuna": "(tuna[tiab] OR tunas[tiab] OR albacore[tiab] OR albacores[tiab]) AND (fisheries[tiab] OR fishing[tiab] OR longline[tiab] OR longlines[tiab] OR \"long-line\"[tiab]) AND (\"2020/01/01\"[dp] : \"2025/12/31\"[dp]) AND \"pubmed pmc\"[sb]",
+      "shrimp": "(shrimp[tiab] OR shrimps[tiab] OR prawn[tiab] OR prawns[tiab]) AND (aquaculture[tiab] OR farming[tiab] OR pond[tiab] OR ponds[tiab]) AND (\"2020/01/01\"[dp] : \"2025/12/31\"[dp]) AND \"pubmed pmc\"[sb]",
+      "capture": "(\"marine fisheries\"[tiab] OR \"fishery landings\"[tiab]) AND (catch[tiab] OR catches[tiab] OR gear[tiab] OR gears[tiab] OR survey[tiab] OR surveys[tiab]) AND (\"2020/01/01\"[dp] : \"2025/12/31\"[dp]) AND \"pubmed pmc\"[sb]"
+    },
+    "completeness_queries": {
+      "salmon": "(\"Atlantic salmon\"[Title] OR \"Atlantic salmon\"[Abstract]) AND (aquaculture[Title] OR aquaculture[Abstract] OR \"sea cage\"[Title] OR \"sea cage\"[Abstract] OR salmonid[Title] OR salmonid[Abstract]) AND \"open access\"[filter] AND (\"2020/01/01\"[pdat] : \"2025/12/31\"[pdat]) AND (\"cc by license\"[filter] OR \"cc0 license\"[filter])",
+      "tuna": "(tuna[Title] OR tuna[Abstract] OR albacore[Title] OR albacore[Abstract]) AND (fisheries[Title] OR fisheries[Abstract] OR fishing[Title] OR fishing[Abstract] OR longline[Title] OR longline[Abstract]) AND \"open access\"[filter] AND (\"2020/01/01\"[pdat] : \"2025/12/31\"[pdat]) AND (\"cc by license\"[filter] OR \"cc0 license\"[filter])",
+      "shrimp": "(shrimp[Title] OR shrimp[Abstract] OR prawn[Title] OR prawn[Abstract]) AND (aquaculture[Title] OR aquaculture[Abstract] OR farming[Title] OR farming[Abstract] OR pond[Title] OR pond[Abstract]) AND \"open access\"[filter] AND (\"2020/01/01\"[pdat] : \"2025/12/31\"[pdat]) AND (\"cc by license\"[filter] OR \"cc0 license\"[filter])",
+      "capture": "(\"marine fisheries\"[Title] OR \"marine fisheries\"[Abstract] OR \"fishery landings\"[Title] OR \"fishery landings\"[Abstract]) AND (catch[Title] OR catch[Abstract] OR gear[Title] OR gear[Abstract] OR survey[Title] OR survey[Abstract]) AND \"open access\"[filter] AND (\"2020/01/01\"[pdat] : \"2025/12/31\"[pdat]) AND (\"cc by license\"[filter] OR \"cc0 license\"[filter])"
+    },
+    "order": "seeded shuffle (2026)",
+    "licence_prefilter": "(\"cc by license\"[filter] OR \"cc0 license\"[filter])",
+    "used_when": "Europe PMC search returns 5xx after all retries"
+  },
+  "required": "methods section; CC BY or CC0 licence URL in the JATS permissions",
+  "source_used": [
+    "ncbi"
+  ],
+  "protocol_sha256": "accd9e1722ee955105cbf9f1dbb5d070b95c316743343d1eb882870014911b28",
+  "created_utc": "2026-12-17T04:51:12+00:00",
+  "target": 1000,
+  "count": 498,
+  "by_stratum": {
+    "tuna": 57,
+    "capture": 20,
+    "salmon": 179,
+    "shrimp": 242
+  },
+  "exclusion_reasons": {
+    "out of scope (search title)": 385,
+    "no CC BY/CC0 licence (PMC filter)": 172,
+    "duplicate PMCID (other stratum)": 36,
+    "article type review-article": 25,
+    "out of scope (title/abstract)": 225,
+    "secondary study (search title)": 22,
+    "stratum terms not in title/abstract": 47,
+    "article type data-paper": 7,
+    "publication year outside 2020-2025": 3,
+    "pmc route: stratum terms not in title/abstract": 13305,
+    "pmc route: out of scope (search title)": 1962,
+    "pmc route: out of scope (title/abstract)": 2182,
+    "pmc route: secondary study (search title)": 1003,
+    "article type correction": 2,
+    "pmc route: article type editorial": 60,
+    "no methods section": 5,
+    "pmc route: article type brief-report": 8,
+    "pmc route: article type review-article": 4,
+    "article type brief-report": 6,
+    "pmc route: article type correction": 8,
+    "pmc route: article type data-paper": 8,
+    "article type case-report": 1,
+    "pmc route: publication year outside 2020-2025": 111,
+    "pmc route: article type article-commentary": 3,
+    "pmc route: article type reply": 1,
+    "pmc route: article type addendum": 1,
+    "pmc route: no methods section": 12,
+    "pmc route: article type letter": 7,
+    "pmc route: article type discussion": 6,
+    "pmc route: article type abstract": 1,
+    "pmc route: article type other": 2,
+    "pmc route: article type retraction": 1
+  },
+  "seed_documents": 32,
+  "ncbi_licence_filter": true,
+  "candidates_considered": 20087,
+  "full_texts_downloaded": 652,
+  "rejected_before_download": 15913,
+  "accepted_by_route": {
+    "pubmed_tiab": 462,
+    "pmc_search": 4
+  },
+  "considered_by_route": {
+    "pubmed_tiab": 1398,
+    "pmc_search": 18689
+  },
+  "pool_exhausted": true,
+  "failures": [],
+  "sha256": "21afa226724e749ed8dbc0378e1e14b4691e659b814b24c7ea0f2fac8dff10f4"
+}

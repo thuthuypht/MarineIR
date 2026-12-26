@@ -1,0 +1,772 @@
+% Log of Kaggle notebook informatica-1, version 9 (scriptVersionId 383977361, code 2.0.10), Logs tab.
+12.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.5s 3 0.00s - to python to disable frozen modules.
+12.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.2s 7 0.00s - to python to disable frozen modules.
+13.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+74.7s 9 Code version: 2.0.10 (2026-12-17): tolerant JSON parsing of NCBI responses (raw control characters dropped the shrimp PMC route); census mode; run summaries; PubMed [tiab] + PMC search union; fp32 role classifier; WoRMS sync bounded
+104.6s 10 GPU: Tesla T4 | torch 2.11.0+cu130 | transformers 5.20.2
+104.6s 11 $ python run.py test
+105.1s 12 ..
+105.4s 13 Census: 5 eligible articles (target 40 not reachable); frozen as data/snapshots/pmc_census.json
+105.4s 14 Europe PMC search unavailable (HTTP Error 503: Search service is temporarily unavailable); switching to NCBI E-utilities.
+105.4s 15 PubMed salmon: 6 records with PMC full text
+105.4s 16 PubMed tuna: 6 records with PMC full text
+105.4s 17 PubMed shrimp: 6 records with PMC full text
+105.5s 18 PubMed capture: 6 records with PMC full text
+105.5s 19 PMC search salmon: 1 further records to screen
+105.5s 20 PMC search tuna: 1 further records to screen
+105.5s 21 PMC search shrimp: 1 further records to screen
+105.5s 22 PMC search capture: 1 further records to screen
+105.5s 23 Corpus: data/corpora/pmc35_accd9e_8a39990d (35 documents; {'tuna': 13, 'capture': 14, 'salmon': 5, 'shrimp': 3})
+105.6s 24 Census: 5 eligible articles (target 40 not reachable); frozen as data/snapshots/pmc_census.json
+105.6s 25 Europe PMC search unavailable (HTTP Error 503: Search service is temporarily unavailable); switching to NCBI E-utilities.
+105.6s 26 PubMed salmon: 6 records with PMC full text
+105.6s 27 PubMed tuna: 6 records with PMC full text
+105.6s 28 PubMed shrimp: 6 records with PMC full text
+105.6s 29 PubMed capture: 6 records with PMC full text
+105.6s 30 PMC search salmon: 1 further records to screen
+105.6s 31 PMC search tuna: 1 further records to screen
+105.6s 32 PMC search shrimp: 1 further records to screen
+105.6s 33 PMC search capture: 1 further records to screen
+105.6s 34 Corpus: data/corpora/pmc35_accd9e_8a39990d (35 documents; {'tuna': 13, 'capture': 14, 'salmon': 5, 'shrimp': 3})
+105.7s 35 ...................................
+116.6s 36 ...................................
+157.8s 37 Awaiting expert labels: {'expected_pairs': 4, 'missing_from_either_assessor': 0, 'disagreements': 1, 'pending_adjudication': 1, 'weighted_kappa_before_adjudication': 0.75}
+157.8s 38 Evaluation: /tmp/tmp4_imh_k3/results/20261217T042530Z_evaluation_354ae3c9
+157.8s 39 1/8 P01 | 32 candidates
+158.0s 40 Awaiting expert labels: {'expected_pairs': 4, 'missing_from_either_assessor': 0, 'disagreements': 1, 'pending_adjudication': 1, 'weighted_kappa_before_adjudication': 0.75}
+158.0s 41 Evaluation: /tmp/tmp4_imh_k3/results/20261217T042530Z_evaluation_354ae3c9
+158.0s 42 1/8 P01 | 32 candidates
+158.3s 43 2/8 P02 | 32 candidates
+158.5s 44 2/8 P02 | 32 candidates
+158.8s 45 3/8 P03 | 32 candidates
+159.0s 46 3/8 P03 | 32 candidates
+159.3s 47 4/8 P04 | 32 candidates
+159.5s 48 4/8 P04 | 32 candidates
+159.8s 49 5/8 P05 | 32 candidates
+160.0s 50 5/8 P05 | 32 candidates
+160.4s 51 6/8 P06 | 32 candidates
+160.6s 52 6/8 P06 | 32 candidates
+160.9s 53 7/8 P07 | 32 candidates
+161.1s 54 7/8 P07 | 32 candidates
+161.4s 55 8/8 P08 | 32 candidates
+161.5s 56 Rankings: /tmp/tmpsgxjooe0/results/20261217T042611Z_rank_lexical_d5f5af9e
+161.6s 57 8/8 P08 | 32 candidates
+161.6s 58 Rankings: /tmp/tmpsgxjooe0/results/20261217T042611Z_rank_lexical_d5f5af9e
+161.7s 59 ..........
+161.7s 60 ----------------------------------------------------------------------
+161.7s 61 Ran 28 tests in 56.803s
+161.7s 62
+161.7s 63 OK
+161.7s 64 Evaluation: /tmp/tmpsgxjooe0/results/20261217T042615Z_evaluation_071b1b57
+161.7s 65 Evaluation: /tmp/tmpsgxjooe0/results/20261217T042615Z_evaluation_071b1b57
+161.7s 66 $ python run.py ontology-check | tail -n 3
+161.9s 67 .
+161.9s 68 ----------------------------------------------------------------------
+161.9s 69 Ran 28 tests in 56.803s
+161.9s 70
+161.9s 71 OK
+161.9s 72
+161.9s 73 .
+161.9s 74 ----------------------------------------------------------------------
+161.9s 75 Ran 28 tests in 56.803s
+161.9s 76
+161.9s 77 OK
+161.9s 78 warning: pending verification: gudmundset -> norway (within)
+161.9s 79 warning: pending verification: hjelvik -> norway (within)
+161.9s 80 Ontology structure OK (57 edges await WoRMS/curator confirmation)
+161.9s 81 warning: pending verification: gudmundset -> norway (within)
+161.9s 82 warning: pending verification: hjelvik -> norway (within)
+161.9s 83 Ontology structure OK (57 edges await WoRMS/curator confirmation)
+161.9s 84 --- stage A tests done in 1.0 min
+162.1s 85 $ python run.py ontology-sync
+327.3s 86 {
+327.3s 87 "retrieved": "2026-12-17",
+327.3s 88 "taxa": 49,
+327.3s 89 "taxa_found": 49,
+327.3s 90 "taxa_not_checked": 0,
+327.3s 91 "taxon_edges": 38,
+327.3s 92 "taxon_edges_confirmed": 38
+327.3s 93 }
+327.3s 94 Report: /kaggle/working/INFORMATICA_MarineIR/results/20261217T042901Z_ontology_sync_3a91fcd8
+327.3s 95 {
+327.3s 96 "retrieved": "2026-12-17",
+327.3s 97 "taxa": 49,
+327.3s 98 "taxa_found": 49,
+327.3s 99 "taxa_not_checked": 0,
+327.3s 100 "taxon_edges": 38,
+327.3s 101 "taxon_edges_confirmed": 38
+327.3s 102 }
+327.3s 103 Report: /kaggle/working/INFORMATICA_MarineIR/results/20261217T042901Z_ontology_sync_3a91fcd8
+327.3s 104 --- stage B ontology-sync done in 2.8 min
+327.3s 105 $ python run.py starter --backend torch --batch 64
+327.6s 106 Reproduced 6 query-document checks.
+327.8s 107 Reproduced 6 query-document checks.
+345.9s 108 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+346.1s 109 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+346.1s 110
+346.1s 111 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+358.8s 112 Six logic checks passed: /kaggle/working/INFORMATICA_MarineIR/results/20261217T042901Z_smoke_ca7aa65e
+358.9s 113 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2310.42it/s]
+359.0s 114 Six logic checks passed: /kaggle/working/INFORMATICA_MarineIR/results/20261217T042901Z_smoke_ca7aa65e
+359.0s 115 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2310.42it/s]
+359.0s 116
+359.0s 117 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2310.42it/s]
+362.9s 118 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2285.71it/s]
+363.1s 119 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2285.71it/s]
+363.1s 120
+363.1s 121 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2285.71it/s]
+408.2s 122 1/8 P01 | 32 candidates
+408.5s 123 1/8 P01 | 32 candidates
+409.2s 124 2/8 P02 | 32 candidates
+409.4s 125 2/8 P02 | 32 candidates
+410.1s 126 3/8 P03 | 32 candidates
+410.4s 127 3/8 P03 | 32 candidates
+411.1s 128 4/8 P04 | 32 candidates
+411.3s 129 4/8 P04 | 32 candidates
+412.0s 130 5/8 P05 | 32 candidates
+412.2s 131 5/8 P05 | 32 candidates
+412.9s 132 6/8 P06 | 32 candidates
+413.1s 133 6/8 P06 | 32 candidates
+413.9s 134 7/8 P07 | 32 candidates
+414.1s 135 7/8 P07 | 32 candidates
+414.8s 136 8/8 P08 | 32 candidates
+414.8s 137 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T043021Z_rank_torch_955efc3e
+415.0s 138 8/8 P08 | 32 candidates
+415.0s 139 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T043021Z_rank_torch_955efc3e
+421.4s 140 $ python run.py compare --old "/kaggle/working/INFORMATICA_MarineIR/results/20261206T064850Z_rank_neural_e5938462" --new "/kaggle/working/INFORMATICA_MarineIR/results/20261217T043021Z_rank_torch_955efc3e"
+421.5s 141 Comparison: /kaggle/working/INFORMATICA_MarineIR/results/20261217T043035Z_compare_6b78ee69
+421.6s 142 Comparison: /kaggle/working/INFORMATICA_MarineIR/results/20261217T043035Z_compare_6b78ee69
+422.3s 143 pairs 256 | Spearman(ONNX INT8, torch FP32) = 0.9981 | max |diff| = 0.0983
+422.3s 144 {'lambda0_M5_M8_equal_M3': True, 'M7_without_edges_equals_M6': True}
+422.3s 145 --- stage C starter done in 1.6 min
+422.3s 146 $ python run.py collect --target 1000 --census
+423.3s 147 URLError; retry 1/3 in 10s
+423.5s 148 URLError; retry 1/3 in 10s
+433.5s 149 URLError; retry 2/3 in 30s
+433.7s 150 URLError; retry 2/3 in 30s
+463.7s 151 URLError; retry 3/3 in 60s
+463.9s 152 URLError; retry 3/3 in 60s
+523.9s 153 Europe PMC search unavailable (<urlopen error [Errno 104] Connection reset by peer>); switching to NCBI E-utilities.
+524.1s 154 Europe PMC search unavailable (<urlopen error [Errno 104] Connection reset by peer>); switching to NCBI E-utilities.
+524.5s 155 PubMed salmon: 497 records with PMC full text
+524.7s 156 PubMed salmon: 497 records with PMC full text
+531.7s 157 PubMed tuna: 87 records with PMC full text
+531.9s 158 PubMed tuna: 87 records with PMC full text
+535.8s 159 PubMed shrimp: 776 records with PMC full text
+536.1s 160 PubMed shrimp: 776 records with PMC full text
+542.8s 161 PubMed capture: 38 records with PMC full text
+543.0s 162 PubMed capture: 38 records with PMC full text
+568.3s 163 Accepted 50 / 1000 articles
+568.5s 164 Accepted 50 / 1000 articles
+590.4s 165 Accepted 75 / 1000 articles
+590.6s 166 Accepted 75 / 1000 articles
+603.1s 167 PMC search capture: 1663 further records to screen
+603.3s 168 PMC search capture: 1663 further records to screen
+620.0s 169 Accepted 100 / 1000 articles
+620.2s 170 Accepted 100 / 1000 articles
+644.0s 171 Accepted 125 / 1000 articles
+644.2s 172 Accepted 125 / 1000 articles
+655.5s 173 PMC search tuna: 3844 further records to screen
+655.7s 174 PMC search tuna: 3844 further records to screen
+673.7s 175 Accepted 150 / 1000 articles
+673.9s 176 Accepted 150 / 1000 articles
+676.9s 177 considered 500 candidates, accepted 154, downloaded 133
+677.1s 178 considered 500 candidates, accepted 154, downloaded 133
+697.5s 179 Accepted 175 / 1000 articles
+697.7s 180 Accepted 175 / 1000 articles
+733.1s 181 Accepted 200 / 1000 articles
+733.3s 182 Accepted 200 / 1000 articles
+759.8s 183 Accepted 225 / 1000 articles
+760.0s 184 Accepted 225 / 1000 articles
+781.0s 185 considered 1000 candidates, accepted 244, downloaded 236
+781.2s 186 considered 1000 candidates, accepted 244, downloaded 236
+786.0s 187 Accepted 250 / 1000 articles
+786.2s 188 Accepted 250 / 1000 articles
+814.2s 189 Accepted 275 / 1000 articles
+814.4s 190 Accepted 275 / 1000 articles
+839.7s 191 Accepted 300 / 1000 articles
+839.9s 192 Accepted 300 / 1000 articles
+867.1s 193 considered 1500 candidates, accepted 323, downloaded 330
+867.3s 194 considered 1500 candidates, accepted 323, downloaded 330
+868.8s 195 Accepted 325 / 1000 articles
+869.0s 196 Accepted 325 / 1000 articles
+902.2s 197 Accepted 350 / 1000 articles
+902.4s 198 Accepted 350 / 1000 articles
+929.4s 199 Accepted 375 / 1000 articles
+929.6s 200 Accepted 375 / 1000 articles
+955.7s 201 Accepted 400 / 1000 articles
+955.9s 202 Accepted 400 / 1000 articles
+966.2s 203 PMC search salmon: 6198 further records to screen
+966.4s 204 PMC search salmon: 6198 further records to screen
+973.0s 205 considered 2000 candidates, accepted 408, downloaded 424
+973.2s 206 considered 2000 candidates, accepted 408, downloaded 424
+989.9s 207 Accepted 425 / 1000 articles
+990.2s 208 Accepted 425 / 1000 articles
+1020.8s 209 Accepted 450 / 1000 articles
+1021.0s 210 Accepted 450 / 1000 articles
+1024.9s 211 considered 2500 candidates, accepted 453, downloaded 480
+1025.1s 212 considered 2500 candidates, accepted 453, downloaded 480
+1060.4s 213 Accepted 475 / 1000 articles
+1060.6s 214 Accepted 475 / 1000 articles
+1077.7s 215 considered 3000 candidates, accepted 491, downloaded 527
+1077.9s 216 considered 3000 candidates, accepted 491, downloaded 527
+1089.2s 217 PMC search shrimp: 9610 further records to screen
+1089.4s 218 PMC search shrimp: 9610 further records to screen
+1097.7s 219 HTTP 502 from https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi; retry 1/5 in 5s
+1097.9s 220 HTTP 502 from https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi; retry 1/5 in 5s
+1112.6s 221 considered 3500 candidates, accepted 494, downloaded 535
+1112.8s 222 considered 3500 candidates, accepted 494, downloaded 535
+1125.8s 223 considered 4000 candidates, accepted 494, downloaded 540
+1126.0s 224 considered 4000 candidates, accepted 494, downloaded 540
+1143.3s 225 considered 4500 candidates, accepted 494, downloaded 543
+1143.5s 226 considered 4500 candidates, accepted 494, downloaded 543
+1163.1s 227 considered 5000 candidates, accepted 494, downloaded 546
+1163.3s 228 considered 5000 candidates, accepted 494, downloaded 546
+1172.3s 229 considered 5500 candidates, accepted 494, downloaded 551
+1172.5s 230 considered 5500 candidates, accepted 494, downloaded 551
+1188.5s 231 considered 6000 candidates, accepted 494, downloaded 551
+1188.7s 232 considered 6000 candidates, accepted 494, downloaded 551
+1208.6s 233 considered 6500 candidates, accepted 495, downloaded 555
+1208.8s 234 considered 6500 candidates, accepted 495, downloaded 555
+1226.0s 235 considered 7000 candidates, accepted 495, downloaded 559
+1226.2s 236 considered 7000 candidates, accepted 495, downloaded 559
+1232.4s 237 considered 7500 candidates, accepted 495, downloaded 561
+1232.6s 238 considered 7500 candidates, accepted 495, downloaded 561
+1252.4s 239 considered 8000 candidates, accepted 495, downloaded 565
+1252.6s 240 considered 8000 candidates, accepted 495, downloaded 565
+1271.2s 241 considered 8500 candidates, accepted 495, downloaded 567
+1271.4s 242 considered 8500 candidates, accepted 495, downloaded 567
+1286.5s 243 considered 9000 candidates, accepted 495, downloaded 568
+1286.7s 244 considered 9000 candidates, accepted 495, downloaded 568
+1303.9s 245 considered 9500 candidates, accepted 495, downloaded 572
+1304.1s 246 considered 9500 candidates, accepted 495, downloaded 572
+1320.1s 247 considered 10000 candidates, accepted 495, downloaded 575
+1320.3s 248 considered 10000 candidates, accepted 495, downloaded 575
+1336.7s 249 considered 10500 candidates, accepted 495, downloaded 578
+1336.9s 250 considered 10500 candidates, accepted 495, downloaded 578
+1358.6s 251 considered 11000 candidates, accepted 495, downloaded 586
+1358.8s 252 considered 11000 candidates, accepted 495, downloaded 586
+1377.0s 253 considered 11500 candidates, accepted 495, downloaded 591
+1377.2s 254 considered 11500 candidates, accepted 495, downloaded 591
+1393.3s 255 considered 12000 candidates, accepted 495, downloaded 595
+1393.5s 256 considered 12000 candidates, accepted 495, downloaded 595
+1405.3s 257 considered 12500 candidates, accepted 495, downloaded 596
+1405.5s 258 considered 12500 candidates, accepted 495, downloaded 596
+1421.8s 259 considered 13000 candidates, accepted 495, downloaded 598
+1422.0s 260 considered 13000 candidates, accepted 495, downloaded 598
+1437.3s 261 considered 13500 candidates, accepted 495, downloaded 600
+1437.5s 262 considered 13500 candidates, accepted 495, downloaded 600
+1454.2s 263 considered 14000 candidates, accepted 495, downloaded 603
+1454.4s 264 considered 14000 candidates, accepted 495, downloaded 603
+1470.3s 265 considered 14500 candidates, accepted 496, downloaded 605
+1470.5s 266 considered 14500 candidates, accepted 496, downloaded 605
+1486.6s 267 considered 15000 candidates, accepted 496, downloaded 608
+1486.8s 268 considered 15000 candidates, accepted 496, downloaded 608
+1504.8s 269 considered 15500 candidates, accepted 496, downloaded 611
+1505.0s 270 considered 15500 candidates, accepted 496, downloaded 611
+1522.1s 271 considered 16000 candidates, accepted 496, downloaded 614
+1522.3s 272 considered 16000 candidates, accepted 496, downloaded 614
+1543.5s 273 considered 16500 candidates, accepted 496, downloaded 624
+1543.7s 274 considered 16500 candidates, accepted 496, downloaded 624
+1553.3s 275 considered 17000 candidates, accepted 496, downloaded 625
+1553.5s 276 considered 17000 candidates, accepted 496, downloaded 625
+1570.8s 277 considered 17500 candidates, accepted 497, downloaded 629
+1571.0s 278 considered 17500 candidates, accepted 497, downloaded 629
+1584.6s 279 considered 18000 candidates, accepted 497, downloaded 631
+1584.9s 280 considered 18000 candidates, accepted 497, downloaded 631
+1599.9s 281 considered 18500 candidates, accepted 497, downloaded 633
+1600.1s 282 considered 18500 candidates, accepted 497, downloaded 633
+1618.9s 283 considered 19000 candidates, accepted 498, downloaded 639
+1619.1s 284 considered 19000 candidates, accepted 498, downloaded 639
+1640.4s 285 considered 19500 candidates, accepted 498, downloaded 649
+1640.6s 286 considered 19500 candidates, accepted 498, downloaded 649
+1656.2s 287 considered 20000 candidates, accepted 498, downloaded 652
+1656.4s 288 considered 20000 candidates, accepted 498, downloaded 652
+1658.4s 289 Corpus: data/corpora/pmc498_accd9e_cf6ccbb7 (498 documents; {'tuna': 57, 'capture': 20, 'salmon': 179, 'shrimp': 242})
+1658.6s 290 Corpus: data/corpora/pmc498_accd9e_cf6ccbb7 (498 documents; {'tuna': 57, 'capture': 20, 'salmon': 179, 'shrimp': 242})
+1658.6s 291 Census: 498 eligible articles (target 1000 not reachable); frozen as data/snapshots/pmc_census.json
+1658.6s 292 /kaggle/working/INFORMATICA_MarineIR/data/corpora/pmc498_accd9e_cf6ccbb7/documents.jsonl
+1658.8s 293 Census: 498 eligible articles (target 1000 not reachable); frozen as data/snapshots/pmc_census.json
+1658.8s 294 /kaggle/working/INFORMATICA_MarineIR/data/corpora/pmc498_accd9e_cf6ccbb7/documents.jsonl
+1658.8s 295 years {'2020': 54, '2021': 75, '2022': 93, '2023': 77, '2024': 88, '2025': 111} | licences {'CC BY': 490, 'CC0': 8} | top DOI prefixes (publishers) [('10.3390', 147), ('10.3389', 58), ('10.1038', 55), ('10.1371', 47), ('10.1186', 36), ('10.1016', 23), ('10.1007', 18), ('10.1155', 18)]
+1658.8s 296 /kaggle/working/INFORMATICA_MarineIR/data/corpora/pmc498_accd9e_cf6ccbb7/documents.jsonl
+1658.8s 297 {
+1658.8s 298 "count": 498,
+1658.8s 299 "source_used": [
+1658.8s 300 "ncbi"
+1658.8s 301 ],
+1658.8s 302 "by_stratum": {
+1658.8s 303 "tuna": 57,
+1658.8s 304 "capture": 20,
+1658.8s 305 "salmon": 179,
+1658.8s 306 "shrimp": 242
+1658.8s 307 },
+1658.8s 308 "exclusion_reasons": {
+1658.8s 309 "out of scope (search title)": 385,
+1658.8s 310 "no CC BY/CC0 licence (PMC filter)": 172,
+1658.8s 311 "duplicate PMCID (other stratum)": 36,
+1658.8s 312 "article type review-article": 25,
+1658.8s 313 "out of scope (title/abstract)": 225,
+1658.8s 314 "secondary study (search title)": 22,
+1658.8s 315 "stratum terms not in title/abstract": 47,
+1658.8s 316 "article type data-paper": 7,
+1658.8s 317 "publication year outside 2020-2025": 3,
+1658.8s 318 "pmc route: stratum terms not in title/abstract": 13305,
+1658.8s 319 "pmc route: out of scope (search title)": 1962,
+1658.8s 320 "pmc route: out of scope (title/abstract)": 2182,
+1658.8s 321 "pmc route: secondary study (search title)": 1003,
+1658.8s 322 "article type correction": 2,
+1658.8s 323 "pmc route: article type editorial": 60,
+1658.8s 324 "no methods section": 5,
+1658.8s 325 "pmc route: article type brief-report": 8,
+1658.8s 326 "pmc route: article type review-article": 4,
+1658.8s 327 "article type brief-report": 6,
+1658.8s 328 "pmc route: article type correction": 8,
+1658.8s 329 "pmc route: article type data-paper": 8,
+1658.8s 330 "article type case-report": 1,
+1658.8s 331 "pmc route: publication year outside 2020-2025": 111,
+1658.8s 332 "pmc route: article type article-commentary": 3,
+1658.8s 333 "pmc route: article type reply": 1,
+1658.8s 334 "pmc route: article type addendum": 1,
+1658.8s 335 "pmc route: no methods section": 12,
+1658.8s 336 "pmc route: article type letter": 7,
+1658.8s 337 "pmc route: article type discussion": 6,
+1658.8s 338 "pmc route: article type abstract": 1,
+1658.8s 339 "pmc route: article type other": 2,
+1658.8s 340 "pmc route: article type retraction": 1
+1658.8s 341 },
+1658.8s 342 "candidates_considered": 20087,
+1658.8s 343 "considered_by_route": {
+1658.8s 344 "pubmed_tiab": 1398,
+1658.8s 345 "pmc_search": 18689
+1658.8s 346 },
+1658.8s 347 "full_texts_downloaded": 652,
+1658.8s 348 "rejected_before_download": 15913,
+1658.8s 349 "accepted_by_route": {
+1658.8s 350 "pubmed_tiab": 462,
+1658.8s 351 "pmc_search": 4
+1658.8s 352 },
+1658.8s 353 "pool_exhausted": true,
+1658.8s 354 "ncbi_licence_filter": true,
+1658.8s 355 "created_utc": "2026-12-17T04:51:12+00:00",
+1658.8s 356 "protocol_sha256": "accd9e1722ee955105cbf9f1dbb5d070b95c316743343d1eb882870014911b28"
+1658.8s 357 }
+1658.8s 358 --- stage D collect done in 20.6 min
+1658.8s 359 $ python run.py rank --corpus "/kaggle/working/INFORMATICA_MarineIR/data/corpora/pmc498_accd9e_cf6ccbb7/documents.jsonl" --queries examples/engineering.tsv --backend torch --batch 64
+1668.1s 360 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2676.11it/s]
+1668.2s 361 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2676.11it/s]
+1668.2s 362
+1668.2s 363 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2676.11it/s]
+1669.8s 364 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2407.71it/s]
+1670.0s 365 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2407.71it/s]
+1670.0s 366
+1670.0s 367 Loading weights: 0%| | 0/105 [00:00<?, ?it/s] Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2407.71it/s]
+2264.9s 368 1/8 P01 | 100 candidates
+2265.1s 369 1/8 P01 | 100 candidates
+2267.8s 370 2/8 P02 | 100 candidates
+2268.0s 371 2/8 P02 | 100 candidates
+2270.6s 372 3/8 P03 | 100 candidates
+2270.8s 373 3/8 P03 | 100 candidates
+2273.6s 374 4/8 P04 | 100 candidates
+2273.8s 375 4/8 P04 | 100 candidates
+2276.1s 376 5/8 P05 | 100 candidates
+2276.3s 377 5/8 P05 | 100 candidates
+2278.7s 378 6/8 P06 | 100 candidates
+2279.0s 379 6/8 P06 | 100 candidates
+2281.7s 380 7/8 P07 | 100 candidates
+2281.9s 381 7/8 P07 | 100 candidates
+2284.4s 382 8/8 P08 | 100 candidates
+2284.6s 383 8/8 P08 | 100 candidates
+2284.6s 384 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858
+2284.8s 385 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858
+2285.9s 386 {'document_count': 498, 'event_count': 3723, 'proof_count': 289, 'invariance_checks': {'lambda0_M5_M8_equal_M3': True, 'M7_without_edges_equals_M6': True}, 'systems_available': ['M1', 'M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'M8']}
+2285.9s 387 {
+2285.9s 388 "events": 3723,
+2285.9s 389 "documents_with_events": 428,
+2285.9s 390 "by_type": {
+2285.9s 391 "observation": 1958,
+2285.9s 392 "rearing": 1026,
+2285.9s 393 "transfer": 293,
+2285.9s 394 "observation (negated)": 15,
+2285.9s 395 "capture": 296,
+2285.9s 396 "capture_intent": 73,
+2285.9s 397 "landing": 55,
+2285.9s 398 "capture (negated)": 5,
+2285.9s 399 "rearing (negated)": 2
+2285.9s 400 },
+2285.9s 401 "assertions_by_source": {
+2285.9s 402 "explicit": 2146,
+2285.9s 403 "linked-section": 1189,
+2285.9s 404 "linked-paragraph": 821,
+2285.9s 405 "linked-document": 506,
+2285.9s 406 "coordinated": 106
+2285.9s 407 },
+2285.9s 408 "events_by_stratum": {
+2285.9s 409 "shrimp": 1437,
+2285.9s 410 "tuna": 339,
+2285.9s 411 "salmon": 1803,
+2285.9s 412 "capture": 144
+2285.9s 413 },
+2285.9s 414 "diagnostics": {
+2285.9s 415 "sentences": 64732,
+2285.9s 416 "hedged": 666,
+2285.9s 417 "negated_triggers": 131,
+2285.9s 418 "unresolved_links": 799,
+2285.9s 419 "linked": 2516,
+2285.9s 420 "intent_only": 560
+2285.9s 421 }
+2285.9s 422 }
+2285.9s 423 $ python run.py annotate-roles --run "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858" --articles 60 --per-article 10
+2304.3s 424 Role annotation sheet: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050158Z_role_sheet_79f21181/role_annotation.csv (947 mentions, 60 articles)
+2304.3s 425 Role annotation sheet: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050158Z_role_sheet_79f21181/role_annotation.csv (947 mentions, 60 articles)
+2304.3s 426 $ python run.py summarize --run "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858"
+2304.5s 427 SUMMARY {"run": "20261217T050116Z_rank_torch_b5cc8858", "documents": 498, "events": 3723, "proofs": 289, "weight": 0.25, "mu": 1.0, "tau": 0.5, "limit": 100, "ontology": {"file": "ontology.json", "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548", "version": "2026-12-v2.1", "schema": 2, "pending_edges": 57}, "invariance": {"lambda0_M5_M8_equal_M3": true, "M7_without_edges_equals_M6": true}, "strata": {"shrimp": 242, "tuna": 57, "salmon": 179, "capture": 20}, "documents_with_events": 428, "overall": {"queries": 8, "candidates": 800, "flat": 113, "direct": 80, "inferred": 247, "inferred_only": 167, "violations": 42, "M3_evidence@10": 38, "M3_violation@10": 4, "M5_evidence@10": 44, "M5_violation@10": 2, "M5_queries_top10_changed": 5, "M5_new@10": 14, "M6_evidence@10": 47, "M6_violation@10": 3, "M6_queries_top10_changed": 4, "M6_new@10": 15, "M7_evidence@10": 50, "M7_violation@10": 3, "M7_queries_top10_changed": 5, "M7_new@10": 12, "M7tax_evidence@10": 50, "M7tax_violation@10": 3, "M7tax_queries_top10_changed": 5, "M7tax_new@10": 12, "M7geo_evidence@10": 47, "M7geo_violation@10": 3, "M7geo_queries_top10_changed": 4, "M7geo_new@10": 15, "M8_evidence@10": 49, "M8_violation@10": 0, "M8_queries_top10_changed": 5, "M8_new@10": 15, "M8bin_evidence@10": 50, "M8bin_violation@10": 0, "M8bin_queries_top10_changed": 5, "M8bin_new@10": 13, "M8nopen_evidence@10": 49, "M8nopen_violation@10": 3, "M8nopen_queries_top10_changed": 5, "M8nopen_new@10": 14}}
+2304.5s 428 QUERIES qid family candidates flat direct inferred inferred_only violations M3_evidence@10 M7_evidence@10 M8_evidence@10 M3_violation@10 M8_violation@10 M5_new@10 M6_new@10 M7_new@10 M7tax_new@10 M7geo_new@10 M8_new@10 M8bin_new@10 M8nopen_new@10 M1_overlap@10_with_M3 M2_overlap@10_with_M3
+2304.5s 429 Q P01 salmon-rearing 100 61 49 49 0 4 8 10 10 0 0 1 2 2 2 2 3 2 3 3 2
+2304.5s 430 Q P02 salmon-rearing 100 7 2 47 45 2 7 10 9 0 0 1 0 3 3 0 2 3 2 2 1
+2304.5s 431 Q P03 shrimp-observation 100 22 16 16 0 15 2 7 7 2 0 8 5 5 5 5 5 5 5 2 3
+2304.5s 432 Q P04 shrimp-observation 100 1 1 59 58 1 10 10 10 0 0 0 0 0 0 0 0 0 0 2 1
+2304.5s 433 Q P05 tuna-catch 100 6 4 4 0 12 3 4 4 2 0 1 1 1 1 1 2 2 1 5 6
+2304.5s 434 Q P06 tuna-catch 100 0 0 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0 0 6 5
+2304.5s 435 Q P07 salmonid-observations 100 16 8 72 64 3 8 9 9 0 0 3 7 1 1 7 3 1 3 4 1
+2304.5s 436 Q P08 general 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 5
+2304.5s 437 PROMOTED P01 PMC11836443 11 9 salmon 0 Methods / Home range estimation / Home range metrics linked-paragraph;linked-section [] It helps to determine fish distance to the water inletAngular Distance of the Core area (ADCA)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage
+2304.5s 438 PROMOTED P01 PMC7760502 14 10 salmon 0 2. Material and Methods / 2.3. Anaesthesia-Induction Stages linked-paragraph [] The anesthesia-induction times were assessed in the five fish simultaneously for 4 or 8 min maximum to assess the loss of equilibrium and the loss of reflex activity, respectively.
+2304.5s 439 PROMOTED P02 PMC11836443 11 8 salmon 1 Methods / Home range estimation / Home range metrics linked-paragraph;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta It helps to determine fish distance to the water inletAngular Distance of the Core area (ADCA)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage
+2304.5s 440 PROMOTED P02 PMC7894147 13 9 salmon 1 MATERIALS AND METHODS / Experiment 2: Susceptibility of crowded salmon with restricted surface access to L. salmonis explicit [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta Briefly, at D5, immediately after blood sampling, 8 Atlantic salmon smolts (137.8 ± 10.6 g) from each of the two holding tanks were placed into 16 flat beakers.
+2304.5s 441 PROMOTED P03 PMC11740837 13 3 shrimp 0 Results / Comparison of ammonia-N, nitrite-N, and nitrate–N concentration between water and hemolymph in shrimp culture ecosystems linked-document;linked-paragraph [] Linear regression analysis indicated a positive tendency between concentration of water ammonia-N and shrimp hemolymph at various sampling sites (Fig. 1C).
+2304.5s 442 PROMOTED P03 PMC7918702 17 4 shrimp 0 2. Materials and Methods / 2.1. Description of Sampling Sites coordinated;explicit [] S3, S4: Micropterus salmoides) and two shrimp ponds (S5: Penaeus vannamei and S6: Macrobrachium rosenbergii) in Seagull Island were selected as sampling points (Figure 1).
+2304.5s 443 PROMOTED P05 PMC12650498 12 4 tuna 0 2. Materials and Methods / 2.1. Data Processing / 2.1.2. Fishery Resource Abundance explicit;linked-paragraph [] Based on longline logbook records, monthly statistics were compiled for each grid cell, including fishing effort (number of hooks deployed) and the number of individuals caught.
+2304.5s 444 PROMOTED P07 PMC7471746 11 10 salmon 1 Materials and Methods / Brain Dissection explicit [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta The Atlantic salmon brain of fed (n = 6) and fasted group (n = 6) was randomly selected and dissected into eight regions for appetite gene expression analysis: olfactory bulb, telencephalon, midbrain, cerebellum, hypotha
+2304.5s 445 Summary: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/summary.json
+2304.6s 446 SUMMARY {"run": "20261217T050116Z_rank_torch_b5cc8858", "documents": 498, "events": 3723, "proofs": 289, "weight": 0.25, "mu": 1.0, "tau": 0.5, "limit": 100, "ontology": {"file": "ontology.json", "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548", "version": "2026-12-v2.1", "schema": 2, "pending_edges": 57}, "invariance": {"lambda0_M5_M8_equal_M3": true, "M7_without_edges_equals_M6": true}, "strata": {"shrimp": 242, "tuna": 57, "salmon": 179, "capture": 20}, "documents_with_events": 428, "overall": {"queries": 8, "candidates": 800, "flat": 113, "direct": 80, "inferred": 247, "inferred_only": 167, "violations": 42, "M3_evidence@10": 38, "M3_violation@10": 4, "M5_evidence@10": 44, "M5_violation@10": 2, "M5_queries_top10_changed": 5, "M5_new@10": 14, "M6_evidence@10": 47, "M6_violation@10": 3, "M6_queries_top10_changed": 4, "M6_new@10": 15, "M7_evidence@10": 50, "M7_violation@10": 3, "M7_queries_top10_changed": 5, "M7_new@10": 12, "M7tax_evidence@10": 50, "M7tax_violation@10": 3, "M7tax_queries_top10_changed": 5, "M7tax_new@10": 12, "M7geo_evidence@10": 47, "M7geo_violation@10": 3, "M7geo_queries_top10_changed": 4, "M7geo_new@10": 15, "M8_evidence@10": 49, "M8_violation@10": 0, "M8_queries_top10_changed": 5, "M8_new@10": 15, "M8bin_evidence@10": 50, "M8bin_violation@10": 0, "M8bin_queries_top10_changed": 5, "M8bin_new@10": 13, "M8nopen_evidence@10": 49, "M8nopen_violation@10": 3, "M8nopen_queries_top10_changed": 5, "M8nopen_new@10": 14}}
+2304.6s 447 QUERIES qid family candidates flat direct inferred inferred_only violations M3_evidence@10 M7_evidence@10 M8_evidence@10 M3_violation@10 M8_violation@10 M5_new@10 M6_new@10 M7_new@10 M7tax_new@10 M7geo_new@10 M8_new@10 M8bin_new@10 M8nopen_new@10 M1_overlap@10_with_M3 M2_overlap@10_with_M3
+2304.6s 448 Q P01 salmon-rearing 100 61 49 49 0 4 8 10 10 0 0 1 2 2 2 2 3 2 3 3 2
+2304.6s 449 Q P02 salmon-rearing 100 7 2 47 45 2 7 10 9 0 0 1 0 3 3 0 2 3 2 2 1
+2304.6s 450 Q P03 shrimp-observation 100 22 16 16 0 15 2 7 7 2 0 8 5 5 5 5 5 5 5 2 3
+2304.6s 451 Q P04 shrimp-observation 100 1 1 59 58 1 10 10 10 0 0 0 0 0 0 0 0 0 0 2 1
+2304.6s 452 Q P05 tuna-catch 100 6 4 4 0 12 3 4 4 2 0 1 1 1 1 1 2 2 1 5 6
+2304.6s 453 Q P06 tuna-catch 100 0 0 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0 0 6 5
+2304.6s 454 Q P07 salmonid-observations 100 16 8 72 64 3 8 9 9 0 0 3 7 1 1 7 3 1 3 4 1
+2304.6s 455 Q P08 general 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 5
+2304.6s 456 PROMOTED P01 PMC11836443 11 9 salmon 0 Methods / Home range estimation / Home range metrics linked-paragraph;linked-section [] It helps to determine fish distance to the water inletAngular Distance of the Core area (ADCA)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage
+2304.6s 457 PROMOTED P01 PMC7760502 14 10 salmon 0 2. Material and Methods / 2.3. Anaesthesia-Induction Stages linked-paragraph [] The anesthesia-induction times were assessed in the five fish simultaneously for 4 or 8 min maximum to assess the loss of equilibrium and the loss of reflex activity, respectively.
+2304.6s 458 PROMOTED P02 PMC11836443 11 8 salmon 1 Methods / Home range estimation / Home range metrics linked-paragraph;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta It helps to determine fish distance to the water inletAngular Distance of the Core area (ADCA)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage
+2304.6s 459 PROMOTED P02 PMC7894147 13 9 salmon 1 MATERIALS AND METHODS / Experiment 2: Susceptibility of crowded salmon with restricted surface access to L. salmonis explicit [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta Briefly, at D5, immediately after blood sampling, 8 Atlantic salmon smolts (137.8 ± 10.6 g) from each of the two holding tanks were placed into 16 flat beakers.
+2304.6s 460 PROMOTED P03 PMC11740837 13 3 shrimp 0 Results / Comparison of ammonia-N, nitrite-N, and nitrate–N concentration between water and hemolymph in shrimp culture ecosystems linked-document;linked-paragraph [] Linear regression analysis indicated a positive tendency between concentration of water ammonia-N and shrimp hemolymph at various sampling sites (Fig. 1C).
+2304.6s 461 PROMOTED P03 PMC7918702 17 4 shrimp 0 2. Materials and Methods / 2.1. Description of Sampling Sites coordinated;explicit [] S3, S4: Micropterus salmoides) and two shrimp ponds (S5: Penaeus vannamei and S6: Macrobrachium rosenbergii) in Seagull Island were selected as sampling points (Figure 1).
+2304.6s 462 PROMOTED P05 PMC12650498 12 4 tuna 0 2. Materials and Methods / 2.1. Data Processing / 2.1.2. Fishery Resource Abundance explicit;linked-paragraph [] Based on longline logbook records, monthly statistics were compiled for each grid cell, including fishing effort (number of hooks deployed) and the number of individuals caught.
+2304.6s 463 PROMOTED P07 PMC7471746 11 10 salmon 1 Materials and Methods / Brain Dissection explicit [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta The Atlantic salmon brain of fed (n = 6) and fasted group (n = 6) was randomly selected and dissected into eight regions for appetite gene expression analysis: olfactory bulb, telencephalon, midbrain, cerebellum, hypotha
+2304.6s 464 Summary: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/summary.json
+2304.6s 465 $ python run.py report --run "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858" && cat "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/tables.tex" "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/summary.tex"
+2304.7s 466 LaTeX macros: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/tables.tex
+2304.7s 467 % Generated from 20261217T050116Z_rank_torch_b5cc8858. Do not edit by hand.
+2304.7s 468
+2304.7s 469 \newcommand{\runid}{20261217T050116Z\_rank\_torch\_b5cc8858}
+2304.7s 470 \newcommand{\ndocs}{498}
+2304.7s 471 \newcommand{\nqueries}{8}
+2304.7s 472 \newcommand{\nevents}{3723}
+2304.7s 473 \newcommand{\extractionrows}{%
+2304.7s 474 observation & 1958 \\
+2304.7s 475 rearing & 1026 \\
+2304.7s 476 transfer & 293 \\
+2304.7s 477 capture & 296 \\
+2304.7s 478 capture\_intent & 73 \\
+2304.7s 479 landing & 55 \\
+2304.7s 480 }
+2304.7s 481 \newcommand{\assertionrows}{%
+2304.7s 482 explicit & 2146 & 45.0 \\
+2304.7s 483 coordinated & 106 & 2.2 \\
+2304.7s 484 linked-paragraph & 821 & 17.2 \\
+2304.7s 485 linked-section & 1189 & 24.9 \\
+2304.7s 486 linked-document & 506 & 10.6 \\
+2304.7s 487 }
+2304.7s 488 \newcommand{\diagsentences}{64732}
+2304.7s 489 \newcommand{\diaghedged}{666}
+2304.7s 490 \newcommand{\diagnegatedtriggers}{131}
+2304.7s 491 \newcommand{\diagunresolvedlinks}{799}
+2304.7s 492 \newcommand{\diaglinked}{2516}
+2304.7s 493 \newcommand{\diagintentonly}{560}
+2304.7s 494 % Generated from 20261217T050116Z_rank_torch_b5cc8858 by run.py summarize. Do not edit by hand.
+2304.7s 495 \newcommand{\censusrows}{%
+2304.7s 496 P01 & 49 & 49 & 0 & 4 & 8$\to$10 & 0$\to$0 & 2 & 3 \\
+2304.7s 497 P02 & 2 & 47 & 45 & 2 & 7$\to$10 & 0$\to$0 & 3 & 2 \\
+2304.7s 498 P03 & 16 & 16 & 0 & 15 & 2$\to$7 & 2$\to$0 & 5 & 5 \\
+2304.7s 499 P04 & 1 & 59 & 58 & 1 & 10$\to$10 & 0$\to$0 & 0 & 0 \\
+2304.7s 500 P05 & 4 & 4 & 0 & 12 & 3$\to$4 & 2$\to$0 & 1 & 2 \\
+2304.7s 501 P06 & 0 & 0 & 0 & 5 & 0$\to$0 & 0$\to$0 & 0 & 0 \\
+2304.7s 502 P07 & 8 & 72 & 64 & 3 & 8$\to$9 & 0$\to$0 & 1 & 3 \\
+2304.7s 503 P08 & 0 & 0 & 0 & 0 & 0$\to$0 & 0$\to$0 & 0 & 0 \\
+2304.7s 504 }
+2304.7s 505 \newcommand{\censusdirect}{80}
+2304.7s 506 \newcommand{\censusinferred}{247}
+2304.7s 507 \newcommand{\censusinferredonly}{167}
+2304.7s 508 \newcommand{\censusviolations}{42}
+2304.7s 509 \newcommand{\censusMthreeevidence}{38}
+2304.7s 510 \newcommand{\censusMsevenevidence}{50}
+2304.7s 511 \newcommand{\censusMthreeviolation}{4}
+2304.7s 512 \newcommand{\censusMeightviolation}{0}
+2304.7s 513 \newcommand{\censusMsevenchanged}{5}
+2304.7s 514 \newcommand{\censusMeightchanged}{5}
+2304.7s 515 LaTeX macros: /kaggle/working/INFORMATICA_MarineIR/results/20261217T050116Z_rank_torch_b5cc8858/tables.tex
+2304.7s 516 % Generated from 20261217T050116Z_rank_torch_b5cc8858. Do not edit by hand.
+2304.7s 517
+2304.7s 518 \newcommand{\runid}{20261217T050116Z\_rank\_torch\_b5cc8858}
+2304.7s 519 \newcommand{\ndocs}{498}
+2304.7s 520 \newcommand{\nqueries}{8}
+2304.7s 521 \newcommand{\nevents}{3723}
+2304.7s 522 \newcommand{\extractionrows}{%
+2304.7s 523 observation & 1958 \\
+2304.7s 524 rearing & 1026 \\
+2304.7s 525 transfer & 293 \\
+2304.7s 526 capture & 296 \\
+2304.7s 527 capture\_intent & 73 \\
+2304.7s 528 landing & 55 \\
+2304.7s 529 }
+2304.7s 530 \newcommand{\assertionrows}{%
+2304.7s 531 explicit & 2146 & 45.0 \\
+2304.7s 532 coordinated & 106 & 2.2 \\
+2304.7s 533 linked-paragraph & 821 & 17.2 \\
+2304.7s 534 linked-section & 1189 & 24.9 \\
+2304.7s 535 linked-document & 506 & 10.6 \\
+2304.7s 536 }
+2304.7s 537 \newcommand{\diagsentences}{64732}
+2304.7s 538 \newcommand{\diaghedged}{666}
+2304.7s 539 \newcommand{\diagnegatedtriggers}{131}
+2304.7s 540 \newcommand{\diagunresolvedlinks}{799}
+2304.7s 541 \newcommand{\diaglinked}{2516}
+2304.7s 542 \newcommand{\diagintentonly}{560}
+2304.7s 543 % Generated from 20261217T050116Z_rank_torch_b5cc8858 by run.py summarize. Do not edit by hand.
+2304.7s 544 \newcommand{\censusrows}{%
+2304.7s 545 P01 & 49 & 49 & 0 & 4 & 8$\to$10 & 0$\to$0 & 2 & 3 \\
+2304.7s 546 P02 & 2 & 47 & 45 & 2 & 7$\to$10 & 0$\to$0 & 3 & 2 \\
+2304.7s 547 P03 & 16 & 16 & 0 & 15 & 2$\to$7 & 2$\to$0 & 5 & 5 \\
+2304.7s 548 P04 & 1 & 59 & 58 & 1 & 10$\to$10 & 0$\to$0 & 0 & 0 \\
+2304.7s 549 P05 & 4 & 4 & 0 & 12 & 3$\to$4 & 2$\to$0 & 1 & 2 \\
+2304.7s 550 P06 & 0 & 0 & 0 & 5 & 0$\to$0 & 0$\to$0 & 0 & 0 \\
+2304.7s 551 P07 & 8 & 72 & 64 & 3 & 8$\to$9 & 0$\to$0 & 1 & 3 \\
+2304.7s 552 P08 & 0 & 0 & 0 & 0 & 0$\to$0 & 0$\to$0 & 0 & 0 \\
+2304.7s 553 }
+2304.7s 554 \newcommand{\censusdirect}{80}
+2304.7s 555 \newcommand{\censusinferred}{247}
+2304.7s 556 \newcommand{\censusinferredonly}{167}
+2304.7s 557 \newcommand{\censusviolations}{42}
+2304.7s 558 \newcommand{\censusMthreeevidence}{38}
+2304.7s 559 \newcommand{\censusMsevenevidence}{50}
+2304.7s 560 \newcommand{\censusMthreeviolation}{4}
+2304.7s 561 \newcommand{\censusMeightviolation}{0}
+2304.7s 562 \newcommand{\censusMsevenchanged}{5}
+2304.7s 563 \newcommand{\censusMeightchanged}{5}
+2304.7s 564 --- stage E rank 1000 done in 10.8 min
+2304.8s 565 $ python run.py rank --corpus "/kaggle/working/INFORMATICA_MarineIR/data/corpora/pmc498_accd9e_cf6ccbb7/documents.jsonl" --queries examples/engineering.tsv --backend torch --profile strong --batch 32
+2312.5s 566 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2312.7s 567 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2312.7s 568
+2312.7s 569 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2318.3s 570 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2503.76it/s]
+2318.4s 571 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2503.76it/s]
+2318.4s 572
+2318.4s 573 Loading weights: 0%| | 0/199 [00:00<?, ?it/s] Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2503.76it/s]
+2340.0s 574 Loading weights: 0%| | 0/393 [00:00<?, ?it/s] Loading weights: 61%|██████ | 239/393 [00:00<00:00, 2382.54it/s] Loading weights: 100%|██████████| 393/393 [00:00<00:00, 2393.25it/s]
+2340.0s 575 Loading weights: 0%| | 0/393 [00:00<?, ?it/s] Loading weights: 61%|██████ | 239/393 [00:00<00:00, 2382.54it/s] Loading weights: 100%|██████████| 393/393 [00:00<00:00, 2393.25it/s]
+2340.0s 576
+2340.0s 577 Loading weights: 0%| | 0/393 [00:00<?, ?it/s] Loading weights: 61%|██████ | 239/393 [00:00<00:00, 2382.54it/s] Loading weights: 100%|██████████| 393/393 [00:00<00:00, 2393.25it/s]
+3002.5s 578 1/8 P01 | 100 candidates
+3002.7s 579 1/8 P01 | 100 candidates
+3050.8s 580 2/8 P02 | 100 candidates
+3051.0s 581 2/8 P02 | 100 candidates
+3101.1s 582 3/8 P03 | 100 candidates
+3101.3s 583 3/8 P03 | 100 candidates
+3148.5s 584 4/8 P04 | 100 candidates
+3148.7s 585 4/8 P04 | 100 candidates
+3195.8s 586 5/8 P05 | 100 candidates
+3196.0s 587 5/8 P05 | 100 candidates
+3243.0s 588 6/8 P06 | 100 candidates
+3243.2s 589 6/8 P06 | 100 candidates
+3295.3s 590 7/8 P07 | 100 candidates
+3295.6s 591 7/8 P07 | 100 candidates
+3347.3s 592 8/8 P08 | 100 candidates
+3347.5s 593 8/8 P08 | 100 candidates
+3347.5s 594 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T051244Z_rank_torch_8430cc8f
+3347.7s 595 Rankings: /kaggle/working/INFORMATICA_MarineIR/results/20261217T051244Z_rank_torch_8430cc8f
+3349.3s 596 $ python run.py summarize --run "/kaggle/working/INFORMATICA_MarineIR/results/20261217T051244Z_rank_torch_8430cc8f"
+3349.6s 597 SUMMARY {"run": "20261217T051244Z_rank_torch_8430cc8f", "documents": 498, "events": 3723, "proofs": 296, "weight": 0.25, "mu": 1.0, "tau": 0.5, "limit": 100, "ontology": {"file": "ontology.json", "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548", "version": "2026-12-v2.1", "schema": 2, "pending_edges": 57}, "invariance": {"lambda0_M5_M8_equal_M3": true, "M7_without_edges_equals_M6": true}, "strata": {"shrimp": 242, "tuna": 57, "salmon": 179, "capture": 20}, "documents_with_events": 428, "overall": {"queries": 8, "candidates": 800, "flat": 116, "direct": 82, "inferred": 250, "inferred_only": 168, "violations": 46, "M3_evidence@10": 37, "M3_violation@10": 5, "M5_evidence@10": 43, "M5_violation@10": 2, "M5_queries_top10_changed": 4, "M5_new@10": 18, "M6_evidence@10": 45, "M6_violation@10": 3, "M6_queries_top10_changed": 4, "M6_new@10": 16, "M7_evidence@10": 47, "M7_violation@10": 3, "M7_queries_top10_changed": 4, "M7_new@10": 10, "M7tax_evidence@10": 47, "M7tax_violation@10": 3, "M7tax_queries_top10_changed": 4, "M7tax_new@10": 10, "M7geo_evidence@10": 45, "M7geo_violation@10": 3, "M7geo_queries_top10_changed": 4, "M7geo_new@10": 16, "M8_evidence@10": 47, "M8_violation@10": 2, "M8_queries_top10_changed": 5, "M8_new@10": 11, "M8bin_evidence@10": 48, "M8bin_violation@10": 2, "M8bin_queries_top10_changed": 4, "M8bin_new@10": 11, "M8nopen_evidence@10": 47, "M8nopen_violation@10": 3, "M8nopen_queries_top10_changed": 5, "M8nopen_new@10": 11}}
+3349.6s 598 QUERIES qid family candidates flat direct inferred inferred_only violations M3_evidence@10 M7_evidence@10 M8_evidence@10 M3_violation@10 M8_violation@10 M5_new@10 M6_new@10 M7_new@10 M7tax_new@10 M7geo_new@10 M8_new@10 M8bin_new@10 M8nopen_new@10 M1_overlap@10_with_M3 M2_overlap@10_with_M3
+3349.6s 599 Q P01 salmon-rearing 100 63 52 52 0 3 8 10 10 1 0 1 2 2 2 2 2 2 2 2 4
+3349.6s 600 Q P02 salmon-rearing 100 8 2 45 43 3 7 9 9 0 0 5 2 2 2 2 2 2 2 3 2
+3349.6s 601 Q P03 shrimp-observation 100 22 15 15 0 19 1 5 5 3 1 5 4 4 4 4 4 5 4 3 1
+3349.6s 602 Q P04 shrimp-observation 100 1 1 63 62 1 10 10 10 0 0 0 0 0 0 0 1 0 1 3 0
+3349.6s 603 Q P05 tuna-catch 100 6 4 4 0 13 3 3 3 1 1 0 0 0 0 0 0 0 0 6 3
+3349.6s 604 Q P06 tuna-catch 100 0 0 0 0 6 0 0 0 0 0 0 0 0 0 0 0 0 0 7 4
+3349.6s 605 Q P07 salmonid-observations 100 16 8 71 63 1 8 10 10 0 0 7 8 2 2 8 2 2 2 3 3
+3349.6s 606 Q P08 general 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 1
+3349.6s 607 PROMOTED P01 PMC11836395 12 9 salmon 0 Methods / Measuring Welfare Indicators explicit;linked-section [] Fish were sampled (n = 20 fish per tank) at week 0, and again at the end of the experiment (pooled across two sampling points: n = 10
+3349.6s 608 PROMOTED P01 PMC10358900 14 10 salmon 0 Material & methods / Animal breeding and maintenance linked-document;linked-paragraph [] On 15–17 August 2016, when the fish were 4 months old, they were anaesthetized with 5% benzocaine (25–50 mg/L
+3349.6s 609 PROMOTED P02 PMC12646737 11 9 salmon 1 2. Materials and Methods / 2.1. Diet and Feeding explicit;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta The fish were fed to apparent satiation determined when excess feed was visually observed at the bottom of the tank.
+3349.6s 610 PROMOTED P02 PMC12586779 12 10 salmon 1 MATERIALS AND METHODS / Fertilisation and hatching success linked-paragraph;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta After 6 months, half the fish were collected, euthanised, and their body weight (BW) and fork lengths (FL) were measured.
+3349.6s 611 PROMOTED P03 PMC11048709 11 4 shrimp 0 2. Materials and Methods / 2.2. Induction of Ovary Development and Spawning Frequency Statistics linked-document;linked-paragraph [] Each pool contained 10–15 females, and their ovarian development was monitored every day.
+3349.6s 612 PROMOTED P03 PMC8498051 18 7 shrimp 0 MATERIALS AND METHODS / Sample collection explicit;linked-document [] After the 90‐day feeding trial, shrimps in each pond were sampled 24 hr after the last feeding. 30 shrimps from each pond (20.10 ± 2.30 g) were randomly selected to analyze approximate meat composition.
+3349.6s 613 PROMOTED P07 PMC11934803 11 9 salmon 0 Methods / Vitellogenin Pre-Screening explicit [] Sexual maturation is also hypothesized to negatively impact the survival of salmonids exposed to high temperatures [56], with sex-specific outcomes [57, 58].
+3349.6s 614 PROMOTED P07 PMC8495805 12 10 salmon 1 MATERIALS AND METHODS / Fish material, experimental design, and sampling linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta Parr (control) kept in FW were also sampled after 83 days (830 d.d).
+3349.6s 615 Summary: /kaggle/working/INFORMATICA_MarineIR/results/20261217T051244Z_rank_torch_8430cc8f/summary.json
+3349.6s 616 SUMMARY {"run": "20261217T051244Z_rank_torch_8430cc8f", "documents": 498, "events": 3723, "proofs": 296, "weight": 0.25, "mu": 1.0, "tau": 0.5, "limit": 100, "ontology": {"file": "ontology.json", "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548", "version": "2026-12-v2.1", "schema": 2, "pending_edges": 57}, "invariance": {"lambda0_M5_M8_equal_M3": true, "M7_without_edges_equals_M6": true}, "strata": {"shrimp": 242, "tuna": 57, "salmon": 179, "capture": 20}, "documents_with_events": 428, "overall": {"queries": 8, "candidates": 800, "flat": 116, "direct": 82, "inferred": 250, "inferred_only": 168, "violations": 46, "M3_evidence@10": 37, "M3_violation@10": 5, "M5_evidence@10": 43, "M5_violation@10": 2, "M5_queries_top10_changed": 4, "M5_new@10": 18, "M6_evidence@10": 45, "M6_violation@10": 3, "M6_queries_top10_changed": 4, "M6_new@10": 16, "M7_evidence@10": 47, "M7_violation@10": 3, "M7_queries_top10_changed": 4, "M7_new@10": 10, "M7tax_evidence@10": 47, "M7tax_violation@10": 3, "M7tax_queries_top10_changed": 4, "M7tax_new@10": 10, "M7geo_evidence@10": 45, "M7geo_violation@10": 3, "M7geo_queries_top10_changed": 4, "M7geo_new@10": 16, "M8_evidence@10": 47, "M8_violation@10": 2, "M8_queries_top10_changed": 5, "M8_new@10": 11, "M8bin_evidence@10": 48, "M8bin_violation@10": 2, "M8bin_queries_top10_changed": 4, "M8bin_new@10": 11, "M8nopen_evidence@10": 47, "M8nopen_violation@10": 3, "M8nopen_queries_top10_changed": 5, "M8nopen_new@10": 11}}
+3349.6s 617 QUERIES qid family candidates flat direct inferred inferred_only violations M3_evidence@10 M7_evidence@10 M8_evidence@10 M3_violation@10 M8_violation@10 M5_new@10 M6_new@10 M7_new@10 M7tax_new@10 M7geo_new@10 M8_new@10 M8bin_new@10 M8nopen_new@10 M1_overlap@10_with_M3 M2_overlap@10_with_M3
+3349.6s 618 Q P01 salmon-rearing 100 63 52 52 0 3 8 10 10 1 0 1 2 2 2 2 2 2 2 2 4
+3349.6s 619 Q P02 salmon-rearing 100 8 2 45 43 3 7 9 9 0 0 5 2 2 2 2 2 2 2 3 2
+3349.6s 620 Q P03 shrimp-observation 100 22 15 15 0 19 1 5 5 3 1 5 4 4 4 4 4 5 4 3 1
+3349.6s 621 Q P04 shrimp-observation 100 1 1 63 62 1 10 10 10 0 0 0 0 0 0 0 1 0 1 3 0
+3349.6s 622 Q P05 tuna-catch 100 6 4 4 0 13 3 3 3 1 1 0 0 0 0 0 0 0 0 6 3
+3349.6s 623 Q P06 tuna-catch 100 0 0 0 0 6 0 0 0 0 0 0 0 0 0 0 0 0 0 7 4
+3349.6s 624 Q P07 salmonid-observations 100 16 8 71 63 1 8 10 10 0 0 7 8 2 2 8 2 2 2 3 3
+3349.6s 625 Q P08 general 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 1
+3349.6s 626 PROMOTED P01 PMC11836395 12 9 salmon 0 Methods / Measuring Welfare Indicators explicit;linked-section [] Fish were sampled (n = 20 fish per tank) at week 0, and again at the end of the experiment (pooled across two sampling points: n = 10
+3349.6s 627 PROMOTED P01 PMC10358900 14 10 salmon 0 Material & methods / Animal breeding and maintenance linked-document;linked-paragraph [] On 15–17 August 2016, when the fish were 4 months old, they were anaesthetized with 5% benzocaine (25–50 mg/L
+3349.6s 628 PROMOTED P02 PMC12646737 11 9 salmon 1 2. Materials and Methods / 2.1. Diet and Feeding explicit;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta The fish were fed to apparent satiation determined when excess feed was visually observed at the bottom of the tank.
+3349.6s 629 PROMOTED P02 PMC12586779 12 10 salmon 1 MATERIALS AND METHODS / Fertilisation and hatching success linked-paragraph;linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta After 6 months, half the fish were collected, euthanised, and their body weight (BW) and fork lengths (FL) were measured.
+3349.6s 630 PROMOTED P03 PMC11048709 11 4 shrimp 0 2. Materials and Methods / 2.2. Induction of Ovary Development and Spawning Frequency Statistics linked-document;linked-paragraph [] Each pool contained 10–15 females, and their ovarian development was monitored every day.
+3349.6s 631 PROMOTED P03 PMC8498051 18 7 shrimp 0 MATERIALS AND METHODS / Sample collection explicit;linked-document [] After the 90‐day feeding trial, shrimps in each pond were sampled 24 hr after the last feeding. 30 shrimps from each pond (20.10 ± 2.30 g) were randomly selected to analyze approximate meat composition.
+3349.6s 632 PROMOTED P07 PMC11934803 11 9 salmon 0 Methods / Vitellogenin Pre-Screening explicit [] Sexual maturation is also hypothesized to negatively impact the survival of salmonids exposed to high temperatures [56], with sex-specific outcomes [57, 58].
+3349.6s 633 PROMOTED P07 PMC8495805 12 10 salmon 1 MATERIALS AND METHODS / Fish material, experimental design, and sampling linked-section [{"child": "salmo_salar", "parent": "salmo", "relation": "taxon_parent", "source": "worms", "retrieved": "2026-12-05", "status": "verified"}, {"child": "salmo", "parent": "salmonidae", "relation": "ta Parr (control) kept in FW were also sampled after 83 days (830 d.d).
+3349.6s 634 Summary: /kaggle/working/INFORMATICA_MarineIR/results/20261217T051244Z_rank_torch_8430cc8f/summary.json
+3349.6s 635 --- stage F strong baseline done in 17.4 min
+3349.7s 636 $ python tools/train_roles.py --sheet "/kaggle/working/INFORMATICA_MarineIR/results/20261217T050158Z_role_sheet_79f21181/role_annotation.csv" --model microsoft/deberta-v3-base --silver --epochs 1
+3359.9s 637 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3360.1s 638 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3360.1s 639
+3360.1s 640 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3365.3s 641 Loading weights: 0%| | 0/198 [00:00<?, ?it/s] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 12228.47it/s]
+3365.3s 642 [transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-base
+3365.3s 643 Key | Status |
+3365.3s 644 ----------------------------------------+------------+-
+3365.3s 645 lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+3365.3s 646 mask_predictions.dense.weight | UNEXPECTED |
+3365.3s 647 mask_predictions.dense.bias | UNEXPECTED |
+3365.3s 648 lm_predictions.lm_head.bias | UNEXPECTED |
+3365.3s 649 lm_predictions.lm_head.dense.weight | UNEXPECTED |
+3365.3s 650 lm_predictions.lm_head.LayerNorm.bias | UNEXPECTED |
+3365.3s 651 mask_predictions.LayerNorm.weight | UNEXPECTED |
+3365.3s 652 mask_predictions.LayerNorm.bias | UNEXPECTED |
+3365.3s 653 mask_predictions.classifier.bias | UNEXPECTED |
+3365.3s 654 lm_predictions.lm_head.dense.bias | UNEXPECTED |
+3365.3s 655 mask_predictions.classifier.weight | UNEXPECTED |
+3365.3s 656 classifier.weight | MISSING |
+3365.3s 657 pooler.dense.bias | MISSING |
+3365.3s 658 classifier.bias | MISSING |
+3365.3s 659 pooler.dense.weight | MISSING |
+3365.3s 660
+3365.3s 661 Notes:
+3365.3s 662 - UNEXPECTED: can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+3365.3s 663 - MISSING: those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+3365.5s 664 Loading weights: 0%| | 0/198 [00:00<?, ?it/s] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 12228.47it/s]
+3365.5s 665 [transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-base
+3365.5s 666 Key | Status |
+3365.5s 667 ----------------------------------------+------------+-
+3365.5s 668 lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+3365.5s 669 mask_predictions.dense.weight | UNEXPECTED |
+3365.5s 670 mask_predictions.dense.bias | UNEXPECTED |
+3365.5s 671 lm_predictions.lm_head.bias | UNEXPECTED |
+3365.5s 672 lm_predictions.lm_head.dense.weight | UNEXPECTED |
+3365.5s 673 lm_predictions.lm_head.LayerNorm.bias | UNEXPECTED |
+3365.5s 674 mask_predictions.LayerNorm.weight | UNEXPECTED |
+3365.5s 675 mask_predictions.LayerNorm.bias | UNEXPECTED |
+3365.5s 676 mask_predictions.classifier.bias | UNEXPECTED |
+3365.5s 677 lm_predictions.lm_head.dense.bias | UNEXPECTED |
+3365.5s 678 mask_predictions.classifier.weight | UNEXPECTED |
+3365.5s 679 classifier.weight | MISSING |
+3365.5s 680 pooler.dense.bias | MISSING |
+3365.5s 681 classifier.bias | MISSING |
+3365.5s 682 pooler.dense.weight | MISSING |
+3365.5s 683
+3365.5s 684 Notes:
+3365.5s 685 - UNEXPECTED: can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+3365.5s 686 - MISSING: those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+3365.5s 687
+3365.5s 688 Loading weights: 0%| | 0/198 [00:00<?, ?it/s] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 12228.47it/s]
+3365.5s 689 [transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-base
+3365.5s 690 Key | Status |
+3365.5s 691 ----------------------------------------+------------+-
+3365.5s 692 lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+3365.5s 693 mask_predictions.dense.weight | UNEXPECTED |
+3365.5s 694 mask_predictions.dense.bias | UNEXPECTED |
+3365.5s 695 lm_predictions.lm_head.bias | UNEXPECTED |
+3365.5s 696 lm_predictions.lm_head.dense.weight | UNEXPECTED |
+3365.5s 697 lm_predictions.lm_head.LayerNorm.bias | UNEXPECTED |
+3365.5s 698 mask_predictions.LayerNorm.weight | UNEXPECTED |
+3365.5s 699 mask_predictions.LayerNorm.bias | UNEXPECTED |
+3365.5s 700 mask_predictions.classifier.bias | UNEXPECTED |
+3365.5s 701 lm_predictions.lm_head.dense.bias | UNEXPECTED |
+3365.5s 702 mask_predictions.classifier.weight | UNEXPECTED |
+3365.5s 703 classifier.weight | MISSING |
+3365.5s 704 pooler.dense.bias | MISSING |
+3365.5s 705 classifier.bias | MISSING |
+3365.5s 706 pooler.dense.weight | MISSING |
+3365.5s 707
+3365.5s 708 Notes:
+3365.5s 709 - UNEXPECTED: can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+3365.5s 710 - MISSING: those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+3403.0s 711 epoch 1: dev micro-F1 0.011
+3403.3s 712 epoch 1: dev micro-F1 0.011
+3420.3s 713 {
+3420.3s 714 "model": "microsoft/deberta-v3-base",
+3420.3s 715 "silver_plumbing_test": true,
+3420.3s 716 "train_units": 595,
+3420.3s 717 "dev_units": 120,
+3420.3s 718 "test_units": 232,
+3420.3s 719 "dev_micro_f1_by_threshold": {
+3420.3s 720 "0.0": 0.01142857142857143,
+3420.3s 721 "0.3": 0.0,
+3420.3s 722 "0.4": 0.0,
+3420.3s 723 "0.5": 0.0,
+3420.3s 724 "0.6": 0.0,
+3420.3s 725 "0.7": 0.0,
+3420.3s 726 "0.8": 0.0,
+3420.3s 727 "0.9": 0.0
+3420.3s 728 },
+3420.3s 729 "threshold": 0.0,
+3420.3s 730 "epochs": 1,
+3420.3s 731 "lr": 3e-05,
+3420.3s 732 "seed": 13,
+3420.3s 733 "test_micro_f1_learned": 0.08360128617363345,
+3420.3s 734 "test_micro_f1_rules": 1.0
+3420.3s 735 }
+3420.3s 736 Role classifier: /kaggle/working/INFORMATICA_MarineIR/results/20261217T052034Z_role_classifier_4bf23381
+3420.5s 737 {
+3420.5s 738 "model": "microsoft/deberta-v3-base",
+3420.5s 739 "silver_plumbing_test": true,
+3420.5s 740 "train_units": 595,
+3420.5s 741 "dev_units": 120,
+3420.5s 742 "test_units": 232,
+3420.5s 743 "dev_micro_f1_by_threshold": {
+3420.5s 744 "0.0": 0.01142857142857143,
+3420.5s 745 "0.3": 0.0,
+3420.5s 746 "0.4": 0.0,
+3420.5s 747 "0.5": 0.0,
+3420.5s 748 "0.6": 0.0,
+3420.5s 749 "0.7": 0.0,
+3420.5s 750 "0.8": 0.0,
+3420.5s 751 "0.9": 0.0
+3420.5s 752 },
+3420.5s 753 "threshold": 0.0,
+3420.5s 754 "epochs": 1,
+3420.5s 755 "lr": 3e-05,
+3420.5s 756 "seed": 13,
+3420.5s 757 "test_micro_f1_learned": 0.08360128617363345,
+3420.5s 758 "test_micro_f1_rules": 1.0
+3420.5s 759 }
+3420.5s 760 Role classifier: /kaggle/working/INFORMATICA_MarineIR/results/20261217T052034Z_role_classifier_4bf23381
+3421.8s 761 --- stage H role classifier done in 1.2 min
+3423.7s 762 /kaggle/working/marineir_outputs.zip 10.4 MB | summary: /kaggle/working/kaggle_summary.json
+3423.7s 763 ALL STAGES OK
+3427.6s 764 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+3427.6s 765 cells[i][c] = re.sub('\\\\\|', '|', cell)
+3427.9s 766 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+3427.9s 767 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+3428.9s 768 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+3429.0s 769 [NbConvertApp] Writing 62222 bytes to __notebook__.ipynb
+3432.0s 770 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+3432.6s 771 [NbConvertApp] Writing 372304 bytes to __results__.html

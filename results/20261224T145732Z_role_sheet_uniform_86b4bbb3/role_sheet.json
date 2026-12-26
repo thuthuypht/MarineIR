@@ -1,0 +1,72 @@
+{
+  "base": "results/20261217T050158Z_role_sheet_79f21181/role_annotation.csv",
+  "run": "20261217T050116Z_rank_torch_b5cc8858",
+  "corpus": "pmc498_accd9e_cf6ccbb7",
+  "split": "test",
+  "per_article": 10,
+  "seed": 2027,
+  "articles": {
+    "PMC10917345": {
+      "candidates_not_in_base": 13,
+      "sampled": 10
+    },
+    "PMC11156284": {
+      "candidates_not_in_base": 53,
+      "sampled": 10
+    },
+    "PMC11381025": {
+      "candidates_not_in_base": 36,
+      "sampled": 10
+    },
+    "PMC11666502": {
+      "candidates_not_in_base": 8,
+      "sampled": 8
+    },
+    "PMC12650449": {
+      "candidates_not_in_base": 26,
+      "sampled": 10
+    },
+    "PMC12772164": {
+      "candidates_not_in_base": 35,
+      "sampled": 10
+    },
+    "PMC7058327": {
+      "candidates_not_in_base": 4,
+      "sampled": 4
+    },
+    "PMC7673984": {
+      "candidates_not_in_base": 26,
+      "sampled": 10
+    },
+    "PMC8009918": {
+      "candidates_not_in_base": 23,
+      "sampled": 10
+    },
+    "PMC8476043": {
+      "candidates_not_in_base": 5,
+      "sampled": 5
+    },
+    "PMC8774099": {
+      "candidates_not_in_base": 63,
+      "sampled": 10
+    },
+    "PMC9295801": {
+      "candidates_not_in_base": 57,
+      "sampled": 10
+    },
+    "PMC9385011": {
+      "candidates_not_in_base": 31,
+      "sampled": 10
+    },
+    "PMC9409590": {
+      "candidates_not_in_base": 34,
+      "sampled": 10
+    },
+    "PMC9701775": {
+      "candidates_not_in_base": 0,
+      "sampled": 0
+    }
+  },
+  "units": 188,
+  "rule_positive_units": 4
+}

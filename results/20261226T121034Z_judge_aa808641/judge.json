@@ -1,0 +1,27 @@
+{
+  "pairs": 1573,
+  "pools": [
+    "20261226T001547Z_rank_merged_109d9ccf_k10_bg3",
+    "20261226T062801Z_rank_torch_dfccbfee_k10_bg3"
+  ],
+  "pairs_file": null,
+  "domain": "fisheries and aquaculture",
+  "rules": [
+    "Only the paper's own study counts (data it collected or analysed); organisms, places or methods mentioned only in the introduction, the discussion or cited work do not make a paper relevant.",
+    "When the information need names a broad group (a family, a genus, a large sea area), a paper about one species or sub-area in that group qualifies; when it names one species or place, other species or places do not.",
+    "Reviews, models without real data and forecasts are at most grade 1 unless the relevance description allows them.",
+    "Judge the holding system (pond, tank, cage, biofloc, recirculating system) from the physical description in the methods, not from the word the authors use."
+  ],
+  "prompt_sha": "72da65228a187508db8426a9211058e05d39a599bfeb17f3919dc37bab6c9568",
+  "models": {
+    "ibm-granite/granite-3.3-8b-instruct#primed": {
+      "file": "qrels_granite-3-3-8b-instruct-primed.tsv",
+      "seconds": 1712.3,
+      "grades": {
+        "2": 199,
+        "0": 1164,
+        "1": 210
+      }
+    }
+  }
+}

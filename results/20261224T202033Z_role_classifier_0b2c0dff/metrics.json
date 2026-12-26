@@ -1,0 +1,173 @@
+{
+  "model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "silver_plumbing_test": false,
+  "train_units": 595,
+  "dev_units": 120,
+  "test_units": 232,
+  "dev_micro_f1_by_threshold": {
+    "0.0": 0.8409090909090908,
+    "0.3": 0.8409090909090908,
+    "0.4": 0.8390804597701148,
+    "0.5": 0.8333333333333333,
+    "0.6": 0.8098159509202454,
+    "0.7": 0.7948717948717949,
+    "0.8": 0.7466666666666666,
+    "0.9": 0.5970149253731344
+  },
+  "dev_micro_f1_by_epoch": [
+    0.4137931034482759,
+    0.7227722772277227,
+    0.6057142857142856,
+    0.7593582887700535,
+    0.7602339181286549,
+    0.8235294117647058,
+    0.8306010928961749,
+    0.8314606741573034,
+    0.8409090909090908,
+    0.8306010928961749,
+    0.822857142857143,
+    0.8333333333333333,
+    0.8287292817679558,
+    0.8275862068965518
+  ],
+  "best_epoch": 9,
+  "threshold": 0.3,
+  "epochs": 15,
+  "patience": 5,
+  "min_epochs": 5,
+  "lr": 2e-05,
+  "warmup": 0.2,
+  "llrd": 0.9,
+  "seed": 21,
+  "class_weight": "sqrt",
+  "type_mask": true,
+  "rule_hint": false,
+  "max_length": 256,
+  "marker": "punct",
+  "design_weights": null,
+  "extra_sheet": "/kaggle/working/INFORMATICA_MarineIR/results/20261224T145732Z_role_sheet_uniform_86b4bbb3/role_annotation.csv",
+  "test_micro_f1_learned": 0.6804979253112033,
+  "test_micro_f1_rules": 0.6532663316582915,
+  "test_predicted_roles_learned": 121,
+  "test_by_label_learned": {
+    "observation:taxon": {
+      "support": 44,
+      "predicted": 64,
+      "precision": 0.625,
+      "recall": 0.9090909090909091,
+      "f1": 0.7407407407407406
+    },
+    "observation:observed_at": {
+      "support": 4,
+      "predicted": 5,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.888888888888889
+    },
+    "observation:system": {
+      "support": 2,
+      "predicted": 4,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "rearing:taxon": {
+      "support": 9,
+      "predicted": 12,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571
+    },
+    "rearing:system": {
+      "support": 17,
+      "predicted": 19,
+      "precision": 0.8947368421052632,
+      "recall": 1.0,
+      "f1": 0.9444444444444444
+    },
+    "transfer:taxon": {
+      "support": 5,
+      "predicted": 6,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091
+    },
+    "transfer:origin": {
+      "support": 1,
+      "predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "transfer:system": {
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "capture:taxon": {
+      "support": 10,
+      "predicted": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:gear": {
+      "support": 5,
+      "predicted": 4,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666665
+    },
+    "capture_intent:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:gear": {
+      "support": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:fished_in": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:taxon": {
+      "support": 10,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:landed_at": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:gear": {
+      "support": 0,
+      "predicted": 2,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "silver_plumbing_test": false,
+  "train_units": 595,
+  "dev_units": 120,
+  "test_units": 232,
+  "dev_micro_f1_by_threshold": {
+    "0.0": 0.8333333333333333,
+    "0.3": 0.8383233532934132,
+    "0.4": 0.8242424242424241,
+    "0.5": 0.8098159509202454,
+    "0.6": 0.7974683544303797,
+    "0.7": 0.7820512820512819,
+    "0.8": 0.7499999999999999,
+    "0.9": 0.6571428571428571
+  },
+  "dev_micro_f1_by_epoch": [
+    0.6415094339622641,
+    0.6597938144329897,
+    0.7157894736842104,
+    0.7752808988764044,
+    0.8192771084337348,
+    0.8304093567251462,
+    0.8196721311475409,
+    0.8176795580110497,
+    0.8333333333333333,
+    0.8284023668639053,
+    0.8333333333333333,
+    0.8333333333333333,
+    0.8284023668639053,
+    0.8187134502923976
+  ],
+  "best_epoch": 9,
+  "threshold": 0.3,
+  "epochs": 15,
+  "patience": 5,
+  "min_epochs": 5,
+  "lr": 2e-05,
+  "warmup": 0.2,
+  "llrd": 0.9,
+  "seed": 77,
+  "class_weight": "sqrt",
+  "type_mask": true,
+  "rule_hint": false,
+  "max_length": 256,
+  "marker": "punct",
+  "design_weights": null,
+  "extra_sheet": "/kaggle/working/INFORMATICA_MarineIR/results/20261225T190841Z_role_units_bb1e6abb/role_annotation.csv",
+  "test_micro_f1_learned": 0.6584362139917695,
+  "test_micro_f1_rules": 0.6532663316582915,
+  "test_predicted_roles_learned": 123,
+  "test_by_label_learned": {
+    "observation:taxon": {
+      "support": 44,
+      "predicted": 65,
+      "precision": 0.6,
+      "recall": 0.8863636363636364,
+      "f1": 0.7155963302752293
+    },
+    "observation:observed_at": {
+      "support": 4,
+      "predicted": 4,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+    },
+    "observation:system": {
+      "support": 2,
+      "predicted": 3,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    "rearing:taxon": {
+      "support": 9,
+      "predicted": 15,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.7499999999999999
+    },
+    "rearing:system": {
+      "support": 17,
+      "predicted": 17,
+      "precision": 0.9411764705882353,
+      "recall": 0.9411764705882353,
+      "f1": 0.9411764705882353
+    },
+    "transfer:taxon": {
+      "support": 5,
+      "predicted": 6,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091
+    },
+    "transfer:origin": {
+      "support": 1,
+      "predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "transfer:system": {
+      "support": 1,
+      "predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "capture:taxon": {
+      "support": 10,
+      "predicted": 4,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575
+    },
+    "capture:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:gear": {
+      "support": 5,
+      "predicted": 5,
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1": 0.4000000000000001
+    },
+    "capture_intent:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:gear": {
+      "support": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:fished_in": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:taxon": {
+      "support": 10,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:landed_at": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  }
+}

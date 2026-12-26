@@ -1,0 +1,124 @@
+{
+  "sheet": "annotations/roles/role_annotation_gold.csv",
+  "labelled_units": 926,
+  "articles": 60,
+  "gold_status": {
+    "labelled": 926,
+    "empty": 21,
+    "disagreements": 21,
+    "adjudicated": 0,
+    "pending_adjudication": 21,
+    "provisional": true
+  },
+  "rules": {
+    "all": {
+      "units": 926,
+      "articles": 60,
+      "precision": 0.6647058823529411,
+      "recall": 0.3850085178875639,
+      "f1": 0.487594390507012,
+      "gold_roles": 587,
+      "f1_ci95": [
+        0.4034519956850054,
+        0.5688622754491017
+      ]
+    },
+    "test": {
+      "units": 226,
+      "articles": 15,
+      "precision": 0.8333333333333334,
+      "recall": 0.5416666666666666,
+      "f1": 0.6565656565656566,
+      "gold_roles": 120,
+      "f1_ci95": [
+        0.47337278106508873,
+        0.7878787878787878
+      ]
+    },
+    "population_weighted": {
+      "precision": 0.6345054316752431,
+      "recall": 0.16727693624599788,
+      "f1": 0.264755447085374,
+      "recall_ci95": [
+        0.12152601236783557,
+        0.2223653219124539
+      ],
+      "f1_ci95": [
+        0.20038964581775207,
+        0.33668649440204784
+      ],
+      "weighted_gold_roles": 1769.1221514132294,
+      "candidate_sentences": 2483,
+      "candidate_share_with_rule_event": 0.16592831252517115,
+      "sample_share_with_rule_event": 0.5190972222222222,
+      "articles_without_sampled_negatives": 17
+    }
+  },
+  "rule_errors_top": [
+    {
+      "gold": "observation:taxon",
+      "rule": "none",
+      "count": 193
+    },
+    {
+      "gold": "observation:taxon",
+      "rule": "rearing:taxon",
+      "count": 22
+    },
+    {
+      "gold": "capture:taxon",
+      "rule": "none",
+      "count": 21
+    },
+    {
+      "gold": "rearing:taxon",
+      "rule": "none",
+      "count": 19
+    },
+    {
+      "gold": "observation:observed_at",
+      "rule": "none",
+      "count": 15
+    },
+    {
+      "gold": "none",
+      "rule": "observation:taxon",
+      "count": 10
+    },
+    {
+      "gold": "none",
+      "rule": "capture:taxon",
+      "count": 10
+    },
+    {
+      "gold": "observation:system",
+      "rule": "none",
+      "count": 8
+    },
+    {
+      "gold": "observation:taxon",
+      "rule": "capture:taxon",
+      "count": 8
+    },
+    {
+      "gold": "rearing:system",
+      "rule": "observation:system",
+      "count": 7
+    },
+    {
+      "gold": "rearing:system",
+      "rule": "none",
+      "count": 7
+    },
+    {
+      "gold": "transfer:taxon",
+      "rule": "none",
+      "count": 7
+    }
+  ],
+  "rule_errors_by_kind": {
+    "missed (rule none, gold role)": 296,
+    "spurious (rule role, gold none)": 49,
+    "wrong event or role": 65
+  }
+}

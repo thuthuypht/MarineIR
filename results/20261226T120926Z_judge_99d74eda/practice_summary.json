@@ -1,0 +1,44 @@
+{
+  "practice_run": "20261226T075907Z_practice_62b50295",
+  "judge_run": "20261226T120926Z_judge_99d74eda",
+  "pairs": 37,
+  "judges": {
+    "ibm-granite/granite-3.3-8b-instruct#primed": {
+      "expert_1": {
+        "exact": 0.4595,
+        "kappa": 0.1294,
+        "kappa_linear": 0.2102
+      },
+      "expert_2": {
+        "exact": 0.4054,
+        "kappa": 0.075,
+        "kappa_linear": 0.1536
+      },
+      "agreed_pairs": {
+        "n": 35,
+        "exact": 0.4286,
+        "kappa_linear": 0.1802
+      },
+      "confusion_e1_llm": {
+        "0-0": 2,
+        "0-1": 2,
+        "0-2": 3,
+        "1-0": 7,
+        "1-1": 1,
+        "1-2": 3,
+        "2-0": 3,
+        "2-1": 2,
+        "2-2": 14
+      },
+      "llm_dist": {
+        "2": 20,
+        "0": 12,
+        "1": 5
+      }
+    }
+  },
+  "experts": {
+    "exact": 0.9459,
+    "kappa_linear": 0.9331
+  }
+}

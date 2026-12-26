@@ -1,0 +1,27 @@
+{
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/",
+  "created_utc": "2026-12-06T06:48:24+00:00",
+  "target": 32,
+  "count": 32,
+  "queries": {
+    "salmon": "(TITLE_ABS:\"Atlantic salmon\" AND (TITLE_ABS:aquaculture OR TITLE_ABS:\"sea cage\" OR TITLE_ABS:salmonid)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "tuna": "((TITLE_ABS:tuna OR TITLE_ABS:albacore) AND (TITLE_ABS:fisheries OR TITLE_ABS:fishing OR TITLE_ABS:longline)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "shrimp": "((TITLE_ABS:shrimp OR TITLE_ABS:prawn) AND (TITLE_ABS:aquaculture OR TITLE_ABS:farming OR TITLE_ABS:pond)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]",
+    "capture": "((TITLE_ABS:\"marine fisheries\" OR TITLE_ABS:\"fishery landings\") AND (TITLE_ABS:catch OR TITLE_ABS:gear OR TITLE_ABS:survey)) AND OPEN_ACCESS:y AND IN_EPMC:y AND (LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND FIRST_PDATE:[2020-01-01 TO 2025-12-31]"
+  },
+  "article_types": [
+    "research-article",
+    "article"
+  ],
+  "required": "methods; full text CC BY or CC0",
+  "exclusions": [
+    "10.1111/fme.12749",
+    "10.3389/faquc.2026.1813389"
+  ],
+  "scope_filter": [
+    "virus|viral|virome|infect\\w*|pathogen\\w*|vibrios?\\b|bacteriophage|attenuat\\w*|vaccin\\w*|immuniz\\w*|immunis\\w*|knockout|gene.edit\\w*|genetically modified|virulen\\w*|bacterial inocul\\w*|challenge trial|antibiotic susceptib\\w*|pancreas disease|cell cultur\\w*",
+    "\\b(review|meta.analysis|scientometric|bibliometric)\\b"
+  ],
+  "failures": [],
+  "sha256": "6e551b943ff2964ac10a11882a16a66e1162a4db9e2b1ab3489b1dae7e2d813e"
+}

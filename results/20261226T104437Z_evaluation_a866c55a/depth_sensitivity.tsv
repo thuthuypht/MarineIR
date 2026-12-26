@@ -1,0 +1,7 @@
+﻿split	kind	pool_depth	queries	delta_ndcg10_M7_M6	ci95_low	ci95_high
+dev	natural	5	4	0.0	0.0	0.0
+dev	natural	10	4	0.0	0.0	0.0
+test	natural	5	17	0.0	0.0	0.0
+test	natural	10	17	0.0	0.0	0.0
+train	natural	5	10	0.0	0.0	0.0
+train	natural	10	10	0.0	0.0	0.0

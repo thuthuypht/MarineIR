@@ -1,0 +1,11 @@
+{
+  "dataset": "pmc498_accd9e_cf6ccbb7",
+  "sha256": "21afa226724e749ed8dbc0378e1e14b4691e659b814b24c7ea0f2fac8dff10f4",
+  "count": 498,
+  "target": 1000,
+  "created_utc": "2026-12-17T04:51:12+00:00",
+  "source_used": [
+    "ncbi"
+  ],
+  "note": "candidate pool exhausted: all eligible articles under the protocol"
+}

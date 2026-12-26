@@ -1,0 +1,549 @@
+{
+ "sheet": "results/20261217T050158Z_role_sheet_79f21181/role_annotation.csv",
+ "corpus": "pmc498_accd9e_cf6ccbb7",
+ "run": "20261217T050116Z_rank_torch_b5cc8858",
+ "articles": {
+  "PMC12772164": {
+   "candidates_with_rule_event": 12,
+   "candidates_without": 33
+  },
+  "PMC11781265": {
+   "candidates_with_rule_event": 9,
+   "candidates_without": 39
+  },
+  "PMC12025163": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 30
+  },
+  "PMC11156284": {
+   "candidates_with_rule_event": 5,
+   "candidates_without": 58
+  },
+  "PMC11213293": {
+   "candidates_with_rule_event": 14,
+   "candidates_without": 24
+  },
+  "PMC9701775": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 2
+  },
+  "PMC7846765": {
+   "candidates_with_rule_event": 6,
+   "candidates_without": 22
+  },
+  "PMC9385011": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 39
+  },
+  "PMC9065011": {
+   "candidates_with_rule_event": 10,
+   "candidates_without": 102
+  },
+  "PMC8434810": {
+   "candidates_with_rule_event": 31,
+   "candidates_without": 40
+  },
+  "PMC12065761": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 25
+  },
+  "PMC9295801": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 67
+  },
+  "PMC10587284": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 11
+  },
+  "PMC12717467": {
+   "candidates_with_rule_event": 20,
+   "candidates_without": 16
+  },
+  "PMC11814236": {
+   "candidates_with_rule_event": 3,
+   "candidates_without": 9
+  },
+  "PMC7376031": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 7
+  },
+  "PMC7764699": {
+   "candidates_with_rule_event": 3,
+   "candidates_without": 255
+  },
+  "PMC12349996": {
+   "candidates_with_rule_event": 13,
+   "candidates_without": 34
+  },
+  "PMC10713776": {
+   "candidates_with_rule_event": 14,
+   "candidates_without": 27
+  },
+  "PMC8127719": {
+   "candidates_with_rule_event": 34,
+   "candidates_without": 87
+  },
+  "PMC10917345": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 22
+  },
+  "PMC7673984": {
+   "candidates_with_rule_event": 13,
+   "candidates_without": 23
+  },
+  "PMC12416752": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 11
+  },
+  "PMC7058327": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 14
+  },
+  "PMC8476043": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 14
+  },
+  "PMC7519111": {
+   "candidates_with_rule_event": 16,
+   "candidates_without": 46
+  },
+  "PMC9909095": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 3
+  },
+  "PMC10787700": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 18
+  },
+  "PMC8623642": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 31
+  },
+  "PMC8009918": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 33
+  },
+  "PMC8774099": {
+   "candidates_with_rule_event": 7,
+   "candidates_without": 66
+  },
+  "PMC9409590": {
+   "candidates_with_rule_event": 17,
+   "candidates_without": 27
+  },
+  "PMC9198023": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 8
+  },
+  "PMC10553239": {
+   "candidates_with_rule_event": 4,
+   "candidates_without": 20
+  },
+  "PMC9487900": {
+   "candidates_with_rule_event": 1,
+   "candidates_without": 14
+  },
+  "PMC10006476": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 33
+  },
+  "PMC11381025": {
+   "candidates_with_rule_event": 10,
+   "candidates_without": 36
+  },
+  "PMC9219887": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 16
+  },
+  "PMC8830409": {
+   "candidates_with_rule_event": 9,
+   "candidates_without": 40
+  },
+  "PMC8877222": {
+   "candidates_with_rule_event": 29,
+   "candidates_without": 26
+  },
+  "PMC9311142": {
+   "candidates_with_rule_event": 12,
+   "candidates_without": 26
+  },
+  "PMC7334860": {
+   "candidates_with_rule_event": 10,
+   "candidates_without": 43
+  },
+  "PMC10700215": {
+   "candidates_with_rule_event": 4,
+   "candidates_without": 75
+  },
+  "PMC10665409": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 30
+  },
+  "PMC8495805": {
+   "candidates_with_rule_event": 10,
+   "candidates_without": 39
+  },
+  "PMC12386117": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 30
+  },
+  "PMC7851786": {
+   "candidates_with_rule_event": 5,
+   "candidates_without": 22
+  },
+  "PMC8674837": {
+   "candidates_with_rule_event": 9,
+   "candidates_without": 23
+  },
+  "PMC9503732": {
+   "candidates_with_rule_event": 3,
+   "candidates_without": 24
+  },
+  "PMC12650449": {
+   "candidates_with_rule_event": 7,
+   "candidates_without": 29
+  },
+  "PMC11478650": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 69
+  },
+  "PMC7581530": {
+   "candidates_with_rule_event": 18,
+   "candidates_without": 43
+  },
+  "PMC12249189": {
+   "candidates_with_rule_event": 3,
+   "candidates_without": 19
+  },
+  "PMC8772722": {
+   "candidates_with_rule_event": 8,
+   "candidates_without": 16
+  },
+  "PMC11825047": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 61
+  },
+  "PMC11666502": {
+   "candidates_with_rule_event": 5,
+   "candidates_without": 13
+  },
+  "PMC6977730": {
+   "candidates_with_rule_event": 0,
+   "candidates_without": 3
+  },
+  "PMC9754591": {
+   "candidates_with_rule_event": 2,
+   "candidates_without": 46
+  },
+  "PMC9965531": {
+   "candidates_with_rule_event": 8,
+   "candidates_without": 10
+  },
+  "PMC9013378": {
+   "candidates_with_rule_event": 9,
+   "candidates_without": 22
+  }
+ },
+ "sampled_sentences": 576,
+ "sampled_with_rule_event": [
+  "PMC10006476|p44.s5",
+  "PMC10006476|p6.s1",
+  "PMC10553239|p6.s1",
+  "PMC10553239|p6.s3",
+  "PMC10553239|p6.s4",
+  "PMC10553239|p8.s3",
+  "PMC10587284|p28.s4",
+  "PMC10665409|p17.s4",
+  "PMC10665409|p18.s6",
+  "PMC10700215|p7.s1",
+  "PMC10700215|p8.s4",
+  "PMC10700215|p8.s5",
+  "PMC10700215|p9.s2",
+  "PMC10713776|p11.s4",
+  "PMC10713776|p12.s1",
+  "PMC10713776|p16.s4",
+  "PMC10713776|p16.s5",
+  "PMC10713776|p16.s8",
+  "PMC10713776|p16.s9",
+  "PMC10713776|p18.s2",
+  "PMC10713776|p5.s2",
+  "PMC10713776|p5.s5",
+  "PMC10713776|p9.s1",
+  "PMC10787700|p8.s1",
+  "PMC10917345|p55.s5",
+  "PMC11156284|p17.s6",
+  "PMC11156284|p18.s1",
+  "PMC11156284|p22.s1",
+  "PMC11156284|p23.s1",
+  "PMC11156284|p31.s3",
+  "PMC11213293|p14.s1",
+  "PMC11213293|p15.s2",
+  "PMC11213293|p15.s3",
+  "PMC11213293|p15.s4",
+  "PMC11213293|p16.s1",
+  "PMC11213293|p17.s2",
+  "PMC11213293|p18.s1",
+  "PMC11213293|p6.s3",
+  "PMC11213293|p6.s4",
+  "PMC11213293|p6.s5",
+  "PMC11381025|p11.s1",
+  "PMC11381025|p12.s1",
+  "PMC11381025|p12.s2",
+  "PMC11381025|p12.s5",
+  "PMC11381025|p15.s7",
+  "PMC11381025|p7.s1",
+  "PMC11381025|p7.s2",
+  "PMC11381025|p8.s1",
+  "PMC11381025|p8.s2",
+  "PMC11381025|p9.s2",
+  "PMC11666502|p10.s1",
+  "PMC11666502|p5.s1",
+  "PMC11666502|p5.s2",
+  "PMC11666502|p6.s5",
+  "PMC11666502|p7.s4",
+  "PMC11781265|p15.s12",
+  "PMC11781265|p17.s3",
+  "PMC11781265|p24.s3",
+  "PMC11781265|p26.s6",
+  "PMC11781265|p31.s1",
+  "PMC11781265|p31.s2",
+  "PMC11781265|p31.s3",
+  "PMC11781265|p31.s4",
+  "PMC11781265|p32.s2",
+  "PMC11814236|p24.s1",
+  "PMC11814236|p5.s2",
+  "PMC11814236|p7.s1",
+  "PMC12025163|p6.s2",
+  "PMC12025163|p6.s4",
+  "PMC12249189|p7.s1",
+  "PMC12249189|p7.s7",
+  "PMC12249189|p8.s4",
+  "PMC12349996|p12.s1",
+  "PMC12349996|p18.s1",
+  "PMC12349996|p18.s6",
+  "PMC12349996|p20.s1",
+  "PMC12349996|p21.s1",
+  "PMC12349996|p7.s1",
+  "PMC12349996|p7.s3",
+  "PMC12349996|p7.s5",
+  "PMC12349996|p8.s1",
+  "PMC12349996|p8.s5",
+  "PMC12416752|p11.s1",
+  "PMC12416752|p12.s5",
+  "PMC12650449|p10.s1",
+  "PMC12650449|p12.s1",
+  "PMC12650449|p5.s1",
+  "PMC12650449|p7.s11",
+  "PMC12650449|p7.s14",
+  "PMC12650449|p7.s3",
+  "PMC12650449|p7.s4",
+  "PMC12717467|p18.s12",
+  "PMC12717467|p18.s9",
+  "PMC12717467|p23.s5",
+  "PMC12717467|p24.s3",
+  "PMC12717467|p25.s1",
+  "PMC12717467|p25.s2",
+  "PMC12717467|p26.s1",
+  "PMC12717467|p28.s7",
+  "PMC12717467|p29.s2",
+  "PMC12717467|p29.s4",
+  "PMC12772164|p10.s1",
+  "PMC12772164|p22.s5",
+  "PMC12772164|p23.s1",
+  "PMC12772164|p24.s2",
+  "PMC12772164|p25.s4",
+  "PMC12772164|p25.s6",
+  "PMC12772164|p26.s1",
+  "PMC12772164|p26.s2",
+  "PMC12772164|p26.s3",
+  "PMC12772164|p34.s6",
+  "PMC7334860|p23.s11",
+  "PMC7334860|p23.s12",
+  "PMC7334860|p23.s13",
+  "PMC7334860|p23.s14",
+  "PMC7334860|p23.s15",
+  "PMC7334860|p23.s4",
+  "PMC7334860|p23.s8",
+  "PMC7334860|p26.s4",
+  "PMC7334860|p29.s5",
+  "PMC7334860|p30.s1",
+  "PMC7376031|p16.s4",
+  "PMC7519111|p17.s2",
+  "PMC7519111|p23.s1",
+  "PMC7519111|p28.s5",
+  "PMC7519111|p28.s6",
+  "PMC7519111|p30.s7",
+  "PMC7519111|p9.s10",
+  "PMC7519111|p9.s11",
+  "PMC7519111|p9.s12",
+  "PMC7519111|p9.s7",
+  "PMC7519111|p9.s9",
+  "PMC7581530|p21.s1",
+  "PMC7581530|p22.s10",
+  "PMC7581530|p22.s5",
+  "PMC7581530|p22.s7",
+  "PMC7581530|p23.s2",
+  "PMC7581530|p23.s6",
+  "PMC7581530|p5.s23",
+  "PMC7581530|p5.s3",
+  "PMC7581530|p7.s3",
+  "PMC7581530|p8.s8",
+  "PMC7673984|p18.s2",
+  "PMC7673984|p19.s6",
+  "PMC7673984|p20.s1",
+  "PMC7673984|p21.s1",
+  "PMC7673984|p21.s6",
+  "PMC7673984|p21.s7",
+  "PMC7673984|p21.s8",
+  "PMC7673984|p22.s1",
+  "PMC7673984|p25.s10",
+  "PMC7673984|p8.s2",
+  "PMC7764699|p34.s2",
+  "PMC7764699|p38.s2",
+  "PMC7764699|p58.s12",
+  "PMC7846765|p19.s3",
+  "PMC7846765|p20.s8",
+  "PMC7846765|p21.s4",
+  "PMC7846765|p22.s2",
+  "PMC7846765|p22.s4",
+  "PMC7846765|p22.s5",
+  "PMC7851786|p5.s1",
+  "PMC7851786|p5.s2",
+  "PMC7851786|p5.s6",
+  "PMC7851786|p9.s3",
+  "PMC7851786|p9.s6",
+  "PMC8127719|p12.s3",
+  "PMC8127719|p15.s4",
+  "PMC8127719|p16.s2",
+  "PMC8127719|p18.s1",
+  "PMC8127719|p18.s2",
+  "PMC8127719|p22.s8",
+  "PMC8127719|p30.s1",
+  "PMC8127719|p30.s2",
+  "PMC8127719|p32.s6",
+  "PMC8127719|p37.s1",
+  "PMC8434810|p10.s2",
+  "PMC8434810|p10.s3",
+  "PMC8434810|p21.s1",
+  "PMC8434810|p27.s5",
+  "PMC8434810|p33.s1",
+  "PMC8434810|p34.s2",
+  "PMC8434810|p41.s2",
+  "PMC8434810|p42.s11",
+  "PMC8434810|p43.s1",
+  "PMC8434810|p8.s4",
+  "PMC8476043|p9.s3",
+  "PMC8495805|p4.s1",
+  "PMC8495805|p4.s10",
+  "PMC8495805|p4.s11",
+  "PMC8495805|p4.s15",
+  "PMC8495805|p4.s2",
+  "PMC8495805|p4.s3",
+  "PMC8495805|p4.s5",
+  "PMC8495805|p5.s3",
+  "PMC8495805|p5.s4",
+  "PMC8495805|p5.s5",
+  "PMC8674837|p15.s1",
+  "PMC8674837|p17.s2",
+  "PMC8674837|p18.s1",
+  "PMC8674837|p18.s3",
+  "PMC8674837|p9.s1",
+  "PMC8674837|p9.s2",
+  "PMC8674837|p9.s4",
+  "PMC8674837|p9.s5",
+  "PMC8674837|p9.s7",
+  "PMC8772722|p13.s3",
+  "PMC8772722|p14.s10",
+  "PMC8772722|p14.s2",
+  "PMC8772722|p14.s5",
+  "PMC8772722|p14.s6",
+  "PMC8772722|p16.s1",
+  "PMC8772722|p16.s2",
+  "PMC8772722|p16.s3",
+  "PMC8774099|p12.s1",
+  "PMC8774099|p12.s4",
+  "PMC8774099|p12.s8",
+  "PMC8774099|p15.s1",
+  "PMC8774099|p15.s2",
+  "PMC8774099|p15.s4",
+  "PMC8774099|p26.s2",
+  "PMC8830409|p17.s1",
+  "PMC8830409|p18.s2",
+  "PMC8830409|p19.s1",
+  "PMC8830409|p6.s16",
+  "PMC8830409|p6.s19",
+  "PMC8830409|p6.s21",
+  "PMC8830409|p7.s2",
+  "PMC8830409|p7.s5",
+  "PMC8830409|p8.s2",
+  "PMC8877222|p12.s4",
+  "PMC8877222|p13.s2",
+  "PMC8877222|p15.s8",
+  "PMC8877222|p16.s5",
+  "PMC8877222|p18.s1",
+  "PMC8877222|p21.s1",
+  "PMC8877222|p21.s2",
+  "PMC8877222|p33.s4",
+  "PMC8877222|p6.s2",
+  "PMC8877222|p7.s8",
+  "PMC9013378|p11.s3",
+  "PMC9013378|p11.s7",
+  "PMC9013378|p12.s2",
+  "PMC9013378|p13.s1",
+  "PMC9013378|p21.s1",
+  "PMC9013378|p21.s5",
+  "PMC9013378|p26.s2",
+  "PMC9013378|p35.s3",
+  "PMC9013378|p35.s4",
+  "PMC9065011|p15.s4",
+  "PMC9065011|p18.s1",
+  "PMC9065011|p19.s3",
+  "PMC9065011|p20.s1",
+  "PMC9065011|p20.s2",
+  "PMC9065011|p27.s2",
+  "PMC9065011|p29.s4",
+  "PMC9065011|p4.s2",
+  "PMC9065011|p4.s3",
+  "PMC9065011|p9.s1",
+  "PMC9198023|p6.s2",
+  "PMC9198023|p8.s1",
+  "PMC9219887|p10.s5",
+  "PMC9219887|p10.s6",
+  "PMC9311142|p4.s12",
+  "PMC9311142|p4.s14",
+  "PMC9311142|p4.s2",
+  "PMC9311142|p4.s7",
+  "PMC9311142|p6.s2",
+  "PMC9311142|p7.s17",
+  "PMC9311142|p7.s2",
+  "PMC9311142|p7.s3",
+  "PMC9311142|p7.s4",
+  "PMC9311142|p7.s6",
+  "PMC9385011|p22.s3",
+  "PMC9385011|p33.s8",
+  "PMC9409590|p13.s1",
+  "PMC9409590|p14.s2",
+  "PMC9409590|p17.s2",
+  "PMC9409590|p18.s1",
+  "PMC9409590|p21.s1",
+  "PMC9409590|p21.s2",
+  "PMC9409590|p27.s1",
+  "PMC9409590|p29.s2",
+  "PMC9409590|p31.s3",
+  "PMC9409590|p7.s2",
+  "PMC9487900|p4.s12",
+  "PMC9503732|p6.s1",
+  "PMC9503732|p6.s2",
+  "PMC9503732|p6.s3",
+  "PMC9754591|p28.s1",
+  "PMC9754591|p7.s10",
+  "PMC9965531|p10.s3",
+  "PMC9965531|p11.s2",
+  "PMC9965531|p13.s1",
+  "PMC9965531|p4.s1",
+  "PMC9965531|p4.s3",
+  "PMC9965531|p4.s4",
+  "PMC9965531|p4.s5",
+  "PMC9965531|p4.s7"
+ ]
+}

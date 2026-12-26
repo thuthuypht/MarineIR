@@ -1,0 +1,34 @@
+{
+  "split": "test",
+  "articles": 15,
+  "base_units": 232,
+  "uniform_units": 188,
+  "uniform_units_without_reference": 0,
+  "base_units_without_reference": 0,
+  "candidate_sentences_estimated": 556,
+  "weighted_reference_roles": 354.2,
+  "rules": {
+    "precision": 0.8489751887810141,
+    "recall": 0.22219085262563526,
+    "f1": 0.35220407249944063,
+    "precision_ci95": [
+      0.6923076923076923,
+      0.9439252336448598
+    ],
+    "recall_ci95": [
+      0.14615384615384616,
+      0.30435847208619005
+    ],
+    "f1_ci95": [
+      0.2448290417897847,
+      0.45222551928783383
+    ]
+  },
+  "uniform_sample_only": {
+    "rules": {
+      "precision": 1.0,
+      "recall": 0.05405405405405406,
+      "f1": 0.10256410256410257
+    }
+  }
+}

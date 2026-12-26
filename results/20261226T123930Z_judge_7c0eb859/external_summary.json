@@ -1,0 +1,97 @@
+{
+  "external_run": "20261226T070500Z_external_ead2b9ac",
+  "judge_run": "20261226T123930Z_judge_7c0eb859",
+  "judges": {
+    "microsoft/phi-4@4bit#primed": {
+      "stratified_sample": {
+        "pairs": 900,
+        "exact": 0.5567,
+        "kappa": 0.335,
+        "kappa_linear": 0.4237,
+        "kappa_binary_ge1": 0.4427,
+        "kappa_binary_ge2": 0.4,
+        "nist_dist": {
+          "0": 300,
+          "1": 300,
+          "2": 300
+        },
+        "llm_dist": {
+          "0": 478,
+          "2": 200,
+          "1": 222
+        },
+        "confusion_nist_llm": {
+          "0-0": 261,
+          "0-1": 31,
+          "0-2": 8,
+          "1-0": 148,
+          "1-1": 100,
+          "1-2": 52,
+          "2-0": 69,
+          "2-1": 91,
+          "2-2": 140
+        }
+      },
+      "top10_judged": {
+        "pairs": 994,
+        "exact": 0.673,
+        "kappa": 0.4222,
+        "kappa_linear": 0.5286,
+        "kappa_binary_ge1": 0.5615,
+        "kappa_binary_ge2": 0.5046,
+        "nist_dist": {
+          "2": 604,
+          "1": 153,
+          "0": 237
+        },
+        "llm_dist": {
+          "2": 574,
+          "1": 206,
+          "0": 214
+        },
+        "confusion_nist_llm": {
+          "0-0": 149,
+          "0-1": 61,
+          "0-2": 27,
+          "1-0": 26,
+          "1-1": 50,
+          "1-2": 77,
+          "2-0": 39,
+          "2-1": 95,
+          "2-2": 470
+        }
+      },
+      "unjudged_top10_llm": {
+        "0": 20,
+        "2": 3,
+        "1": 4
+      },
+      "systems": {
+        "BM25": {
+          "ndcg10_nist": 0.6433,
+          "ndcg10_llm": 0.6472
+        },
+        "BM25+MiniLM-CE": {
+          "ndcg10_nist": 0.729,
+          "ndcg10_llm": 0.7205
+        },
+        "BM25+bge-reranker-v2-m3": {
+          "ndcg10_nist": 0.7902,
+          "ndcg10_llm": 0.8172
+        }
+      },
+      "order_nist": [
+        "BM25+bge-reranker-v2-m3",
+        "BM25+MiniLM-CE",
+        "BM25"
+      ],
+      "order_llm": [
+        "BM25+bge-reranker-v2-m3",
+        "BM25+MiniLM-CE",
+        "BM25"
+      ],
+      "per_topic_pearson": 0.7921,
+      "per_topic_kendall": 0.5258
+    }
+  }
+}

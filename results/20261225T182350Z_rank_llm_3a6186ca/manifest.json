@@ -1,0 +1,102 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "time": "2026-12-25T17:59:06+00:00",
+  "kind": "rank",
+  "schema": 2,
+  "backend": "torch",
+  "profile": "pinned",
+  "weight": 0.25,
+  "mu": 1.0,
+  "tau": 0.5,
+  "limit": 100,
+  "corpus_file": "documents.jsonl",
+  "corpus_sha256": "21afa226724e749ed8dbc0378e1e14b4691e659b814b24c7ea0f2fac8dff10f4",
+  "query_sha256": "bd013ba08e9aad23266eb5276e8ef4c73b808ac730e9db9ecfd06c7c0ef61a36",
+  "ontology": {
+    "file": "ontology.json",
+    "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548",
+    "version": "2026-12-v2.1",
+    "schema": 2,
+    "pending_edges": 57
+  },
+  "code": {
+    "run.py": "cd5209f503c19288eb75560a7428c70f7e8eca19b5d127d7afabd4ffa0c4b1ec",
+    "bootstrap.py": "2a8ddd82736d847e852be5e06a2d87d136036cdc94ea61a3b6d87c1a2edc390b",
+    "requirements-cpu.txt": "46f639a2782add26825de46dff904ca2ca81e2203769757e3c8227fc8e82d3fb",
+    "src/audit.py": "3a4791c785c98c7d6ebd2043943c92b3c451efae9de25080c1a9158c046811ec",
+    "src/collect.py": "5bd05a9183b5bfd9f76eafb5e13fca23b399ebc932139e17507838c93e1a2312",
+    "src/common.py": "98f5f9349c678e5f7e35cdf599dc9345c64c90c936db41c8f71cfd91796d44a3",
+    "src/evaluation.py": "52a21eaf141aad81f40a9c3affdd2ca78209f2cf58660d62a2a796f405b99f96",
+    "src/neural.py": "1f79b5558e7d7f804cd65ce3876c2a71c9ca59ad19910910deba9d2bfa3b6ce2",
+    "src/neural_torch.py": "7313f38dcb8b0290120219a548b30e81140a887507e812101c4029bd432e7471",
+    "src/ontology_sync.py": "ced361c8e115fa9b9749bd1a133c5e23e6fc68affa8909a9f2e3bd8b0172485d",
+    "src/ranking.py": "f44f67a66dd8d1c62a8421519c9031a0ebec0d348d1b3ad43ba50f17ba4581c4",
+    "src/report.py": "744071aab8a4e94a9e22193e6039137b6551680bf8a81917db8f83f3d5b82f84",
+    "src/roles.py": "fbaab253862700f8270fc5a217a4a31bcc62c55ba168c15846818dccc056fc8c",
+    "src/semantics.py": "f5bef7863c9cd0332a0c386a2da06743087d4a9ce983c921853e5a0c0333a916",
+    "src/summary.py": "a0e459724485ac46b99a6000895ae0c77c1cab8768fb888939c17dd6f10f9f38",
+    "config/models.json": "3685a8364ca7f4ac91fd2408e248b5ac4919c668b3b40345884ffc8f89c05dc6",
+    "config/ontology.json": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548",
+    "config/ontology_v1.json": "a0534252089df4f23317893b098f2dc6a9c3414be59f87e62ed8fb0a7fdaa827"
+  },
+  "models": {
+    "profile": "pinned",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "fp16": false,
+    "dense": {
+      "repo": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "max_length": 256,
+      "commit": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "cross": {
+      "repo": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "max_length": 256,
+      "commit": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "batch": 64
+  },
+  "text_scores": "torch",
+  "frozen_source_backend": null,
+  "events_input_hash": null,
+  "document_count": 498,
+  "query_count": 40,
+  "event_count": 3723,
+  "proof_count": 627,
+  "systems_available": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+  ],
+  "systems_pending": [],
+  "invariance_checks": {
+    "lambda0_M5_M8_equal_M3": true,
+    "M7_without_edges_equals_M6": true
+  },
+  "common_candidates": true,
+  "extractor": "rules_v2 (role-typed, linked, negation-aware)",
+  "index": "BM25(full text); dense(title+abstract); reciprocal rank fusion, k=60",
+  "index_build_seconds": 575.126,
+  "evaluation": "awaiting independent relevance labels",
+  "llm_reranker": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "source_run": "20261225T175707Z_rank_torch_5b079b19",
+    "prompt_sha": "303380b777c38abb3af78cba204f3ce095db51ed489f7958a4cd4aadf2727eee",
+    "max_chars": 1500,
+    "pairs": 4000,
+    "seconds": 1358.1,
+    "input": "question, title and abstract; P(Yes) / (P(Yes) + P(No)) at the first answer token"
+  }
+}

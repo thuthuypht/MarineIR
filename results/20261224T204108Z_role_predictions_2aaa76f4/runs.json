@@ -1,0 +1,17 @@
+{
+  "name": "biomed",
+  "runs": [
+    "20261224T201409Z_role_classifier_45ef0f8c",
+    "20261224T202033Z_role_classifier_0b2c0dff",
+    "20261224T202725Z_role_classifier_261e3c23",
+    "20261224T203415Z_role_classifier_503d3915",
+    "20261224T204105Z_role_classifier_2afecee0"
+  ],
+  "columns": [
+    "seed13",
+    "seed21",
+    "seed42",
+    "seed77",
+    "seed2026"
+  ]
+}

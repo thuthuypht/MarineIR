@@ -1,0 +1,17 @@
+{
+  "name": "text",
+  "runs": [
+    "20261224T190253Z_role_classifier_07bcce36",
+    "20261224T191041Z_role_classifier_6088dc29",
+    "20261224T191931Z_role_classifier_9b51fcb8",
+    "20261224T192820Z_role_classifier_8c42fe1f",
+    "20261224T193636Z_role_classifier_5f7e9979"
+  ],
+  "columns": [
+    "seed13",
+    "seed21",
+    "seed42",
+    "seed77",
+    "seed2026"
+  ]
+}

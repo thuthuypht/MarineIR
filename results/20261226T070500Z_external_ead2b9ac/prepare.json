@@ -1,0 +1,21 @@
+{
+  "dataset": "beir/trec-covid",
+  "documents": 171332,
+  "topics": 50,
+  "nist_labels": 66334,
+  "per_grade": 6,
+  "depth": 100,
+  "pairs": 1897,
+  "sample_pairs": 900,
+  "ndcg10_nist": {
+    "BM25": 0.6433,
+    "BM25+MiniLM-CE": 0.729,
+    "BM25+bge-reranker-v2-m3": 0.7902
+  },
+  "judged_at_10": {
+    "BM25": 0.978,
+    "BM25+MiniLM-CE": 0.98,
+    "BM25+bge-reranker-v2-m3": 0.982
+  },
+  "seconds": 213.9
+}

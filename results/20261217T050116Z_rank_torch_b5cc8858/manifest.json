@@ -1,0 +1,93 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "time": "2026-12-17T05:01:39+00:00",
+  "kind": "rank",
+  "schema": 2,
+  "backend": "torch",
+  "profile": "pinned",
+  "weight": 0.25,
+  "mu": 1.0,
+  "tau": 0.5,
+  "limit": 100,
+  "corpus_file": "documents.jsonl",
+  "corpus_sha256": "21afa226724e749ed8dbc0378e1e14b4691e659b814b24c7ea0f2fac8dff10f4",
+  "query_sha256": "957e5ed2b1785d324508f6b9e4b7811e9beb62f78ff38e64420c78ee11ae96c2",
+  "ontology": {
+    "file": "ontology.json",
+    "sha256": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548",
+    "version": "2026-12-v2.1",
+    "schema": 2,
+    "pending_edges": 57
+  },
+  "code": {
+    "run.py": "2f3f633fd7777db35988e54460c75c1b0f8a1997310123425c4bb0f2a25beb58",
+    "bootstrap.py": "2a8ddd82736d847e852be5e06a2d87d136036cdc94ea61a3b6d87c1a2edc390b",
+    "requirements-cpu.txt": "4c670eb9cd3dde4dce2c63cf7641654718474e4f9d43bccff292e2a9d707beaf",
+    "src/audit.py": "3a4791c785c98c7d6ebd2043943c92b3c451efae9de25080c1a9158c046811ec",
+    "src/collect.py": "862415256d27cf7d6f728f7073f06212b4d2a925cbd75617d9f2ba728ffd9288",
+    "src/common.py": "7f93acf9bb5a82ebc2f0c45d2024904eee36959d5d86de82de8186c2e57947f9",
+    "src/evaluation.py": "9ddc9226ed74c777bdb0445afb9bf4a0e834e3e1bdad044c1e428682d29425d5",
+    "src/neural.py": "1f79b5558e7d7f804cd65ce3876c2a71c9ca59ad19910910deba9d2bfa3b6ce2",
+    "src/neural_torch.py": "7313f38dcb8b0290120219a548b30e81140a887507e812101c4029bd432e7471",
+    "src/ontology_sync.py": "ced361c8e115fa9b9749bd1a133c5e23e6fc68affa8909a9f2e3bd8b0172485d",
+    "src/ranking.py": "d70cabba78071db76db04c6f756749c012081cf792866c432fea03ed9263ad1b",
+    "src/report.py": "744071aab8a4e94a9e22193e6039137b6551680bf8a81917db8f83f3d5b82f84",
+    "src/roles.py": "623ff9a30c262d8517940190595a7f2bf3a3e1776d9a24006db8d086283f8cd1",
+    "src/semantics.py": "f5bef7863c9cd0332a0c386a2da06743087d4a9ce983c921853e5a0c0333a916",
+    "src/summary.py": "a0e459724485ac46b99a6000895ae0c77c1cab8768fb888939c17dd6f10f9f38",
+    "config/models.json": "3685a8364ca7f4ac91fd2408e248b5ac4919c668b3b40345884ffc8f89c05dc6",
+    "config/ontology.json": "8afd3f836cdd4f4c66370b899627175991027524bf015282c3205cd317ac9548",
+    "config/ontology_lock.json": "33b9e876a13eec76af872e7c3dab39047e0a3f12dec68a3325553f647efd9eda",
+    "config/ontology_v1.json": "a0534252089df4f23317893b098f2dc6a9c3414be59f87e62ed8fb0a7fdaa827"
+  },
+  "models": {
+    "profile": "pinned",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "fp16": false,
+    "dense": {
+      "repo": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "max_length": 256,
+      "commit": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "cross": {
+      "repo": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "max_length": 256,
+      "commit": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "batch": 64
+  },
+  "text_scores": "torch",
+  "frozen_source_backend": null,
+  "events_input_hash": null,
+  "document_count": 498,
+  "query_count": 8,
+  "event_count": 3723,
+  "proof_count": 289,
+  "systems_available": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "systems_pending": [],
+  "invariance_checks": {
+    "lambda0_M5_M8_equal_M3": true,
+    "M7_without_edges_equals_M6": true
+  },
+  "common_candidates": true,
+  "extractor": "rules_v2 (role-typed, linked, negation-aware)",
+  "index": "BM25(full text); dense(title+abstract); reciprocal rank fusion, k=60",
+  "index_build_seconds": 589.337,
+  "evaluation": "awaiting independent relevance labels"
+}

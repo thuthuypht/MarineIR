@@ -1,0 +1,13 @@
+{
+ "run": "Kaggle informatica-2 Version 3 (scriptVersionId 387571615), code 2.0.18, final round-1 gold (947 units), uniform gold provisional (178 labelled, 10 pending adjudication), 5 seeds, 85.6 min on T4 x2",
+ "training": "DeBERTa-v3-base, lr 2e-5, warmup 20%, LLRD 0.9, <=15 epochs, patience 5, min 5 epochs; no collapse (SD over seeds 0.02-0.04; logged early stops e.g. after epoch 15 best 10, after 11 best 6, after 13 best 8)",
+ "test_units_first_sheet": {"units": 232, "articles": 15,
+   "rules": {"f1": 0.653},
+   "text": {"f1_mean": 0.587, "f1_sd": 0.019, "precision_mean": 0.546, "recall_mean": 0.637, "per_seed_f1": [0.583, 0.602, 0.555, 0.596, 0.598], "p_minus_rules_le_0": 0.752},
+   "rulehint": {"f1_mean": 0.615, "f1_sd": 0.040, "precision_mean": 0.581, "recall_mean": 0.655, "p_minus_rules_le_0": 0.636}},
+ "two_phase_population": {"articles": 15, "candidate_sentences": 556, "weighted_reference_roles": 338.6, "uniform_units_without_reference": 10,
+   "rules": {"precision": 0.849, "recall": 0.232, "f1": 0.365, "f1_ci95": [0.254, 0.475]},
+   "text": {"f1_mean": 0.585, "f1_sd": 0.023, "precision_mean": 0.517, "recall_mean": 0.679, "f1_mean_ci95": [0.355, 0.725], "precision_mean_ci95": [0.296, 0.669], "recall_mean_ci95": [0.427, 0.828], "minus_rules_f1_ci95": [-0.052, 0.402], "p_le_0": 0.051},
+   "rulehint": {"f1_mean": 0.605, "f1_sd": 0.020, "precision_mean": 0.554, "recall_mean": 0.671, "f1_mean_ci95": [0.369, 0.743], "precision_mean_ci95": [0.328, 0.700], "recall_mean_ci95": [0.408, 0.833], "minus_rules_f1_ci95": [-0.032, 0.418], "p_le_0": 0.039}},
+ "rule_errors_all_units": {"missed": 306, "spurious": 52, "wrong_event_or_role": 66}
+}

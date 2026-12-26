@@ -1,0 +1,81 @@
+{
+ "source": "Kaggle notebook informatica-2, version 5 (code 2.0.22), stage I: tools/llm_roles.py with Qwen/Qwen2.5-7B-Instruct (float16, two T4); RESULT lines of tools/role_results.py; 540 units (232 test + 120 dev of the first sample, 188 uniform)",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "rules": {
+  "test": {
+   "precision": 0.823,
+   "recall": 0.542,
+   "f1": 0.653
+  },
+  "population": {
+   "precision": 0.849,
+   "recall": 0.222,
+   "f1": 0.352
+  }
+ },
+ "systems": {
+  "llm0shot": {
+   "test": {
+    "f1_mean": 0.551,
+    "f1_sd": 0.0,
+    "precision_mean": 0.425,
+    "recall_mean": 0.783,
+    "minus_rules_ci95": [
+     -0.263,
+     0.038
+    ],
+    "p_le_0": 0.9114,
+    "seconds_540_units": 304
+   },
+   "population": {
+    "f1_mean": 0.485,
+    "f1_sd": 0.0,
+    "precision_mean": 0.352,
+    "recall_mean": 0.777,
+    "minus_rules_ci95": [
+     -0.086,
+     0.325
+    ],
+    "p_le_0": 0.1152
+   }
+  },
+  "llm8shot": {
+   "test": {
+    "f1_mean": 0.544,
+    "f1_sd": 0.0,
+    "precision_mean": 0.439,
+    "recall_mean": 0.717,
+    "minus_rules_ci95": [
+     -0.324,
+     0.083
+    ],
+    "p_le_0": 0.8519,
+    "seconds_540_units": null
+   },
+   "population": {
+    "f1_mean": 0.473,
+    "f1_sd": 0.0,
+    "precision_mean": 0.359,
+    "recall_mean": 0.692,
+    "minus_rules_ci95": [
+     -0.088,
+     0.301
+    ],
+    "p_le_0": 0.1209
+   }
+  }
+ },
+ "reranker": {
+  "run": "20261225T182350Z_rank_llm_3a6186ca",
+  "pairs": 4000,
+  "seconds": 1358,
+  "pilot_run": "20261225T175707Z_rank_torch_5b079b19",
+  "pool_M1_M8_grid_pairs": 1082
+ },
+ "reranker_v9": {
+  "run": "20261226T001541Z_rank_llm_2c349ffb",
+  "pairs": 4000,
+  "seconds": 1444,
+  "pool_pairs": 1255
+ }
+}

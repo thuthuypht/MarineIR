@@ -1,0 +1,19 @@
+{
+  "version":"2026-12-pilot1",
+  "source_taxonomy":"https://www.marinespecies.org/ | https://obis.org/taxon/127186 | https://obis.org/taxon/377748",
+  "source_geography":"https://www.fao.org/fishery/docs/maps/Default.htm",
+  "taxa":{
+    "salmo_salar":["Atlantic salmon","Salmo salar"],"salmo":["Salmo"],"salmonidae":["salmonid","salmonids","Salmonidae"],
+    "oncorhynchus_mykiss":["rainbow trout","Oncorhynchus mykiss"],"oncorhynchus":["Oncorhynchus"],
+    "thunnus_albacares":["yellowfin tuna","Thunnus albacares"],"thunnus_alalunga":["albacore","Thunnus alalunga"],
+    "thunnus_obesus":["bigeye tuna","Thunnus obesus"],"thunnus":["Thunnus"],"katsuwonus_pelamis":["skipjack tuna","Katsuwonus pelamis"],"katsuwonus":["Katsuwonus"],"scombridae":["scombrids","Scombridae"],
+    "whiteleg_shrimp":["whiteleg shrimp","white-leg shrimp","Pacific white shrimp","Litopenaeus vannamei","Penaeus vannamei","Penaeus (Litopenaeus) vannamei"],
+    "penaeus_monodon":["black tiger shrimp","giant tiger prawn","Penaeus monodon"],"penaeidae":["penaeid","penaeids","Penaeidae"]
+  },
+  "taxon_parent":{"salmo_salar":"salmo","salmo":"salmonidae","oncorhynchus_mykiss":"oncorhynchus","oncorhynchus":"salmonidae","thunnus_albacares":"thunnus","thunnus_obesus":"thunnus","thunnus_alalunga":"thunnus","thunnus":"scombridae","katsuwonus_pelamis":"katsuwonus","katsuwonus":"scombridae","whiteleg_shrimp":"penaeidae","penaeus_monodon":"penaeidae"},
+  "regions":{"west_indian":["western Indian Ocean","west Indian Ocean","FAO area 51"],"indian":["Indian Ocean"],"northeast_atlantic":["north-east Atlantic","northeast Atlantic","north-eastern Atlantic","northeastern Atlantic","FAO area 27"],"atlantic":["Atlantic Ocean"],"pacific":["Pacific Ocean"],"norway":["Norway"],"chile":["Chile"],"ecuador":["Ecuador"],"china":["China"],"port_victoria":["Port Victoria"],"gudmundset":["Gudmundset"],"hjelvik":["Hjelvik Settefisk"]},
+  "region_parent":{"west_indian":"indian","northeast_atlantic":"atlantic"},
+  "gears":{"purse_seine":["purse seine","purse-seine","purse seines"],"longline":["longline","longlines","long-line"],"trawl":["trawl","trawls","trawling"]},
+  "systems":{"sea_cage":["sea cage","sea cages","sea-cage","net pen","net pens","sea pen","sea pens"],"pond":["pond","ponds"],"tank":["tank","tanks"],"land_based":["land-based facility","land-based farm","land-based farms"]},
+  "area_roles":["observed_at","fished_in","landed_at"]
+}

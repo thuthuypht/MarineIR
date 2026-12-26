@@ -1,0 +1,99 @@
+# MarineIR: event-level ontology reasoning for evidence-grounded retrieval of marine and fisheries literature
+
+Code, data and annotations for the manuscript
+
+> Pham Thi Thu Thuy. *Event-Level Ontology Reasoning for Evidence-Grounded Retrieval of Marine and Fisheries
+> Literature.* Submitted to *Informatica*, 2026.
+
+MarineIR reranks scientific articles by whether a single event reported by the study (observation, rearing,
+transfer, capture, intended capture, landing) satisfies every condition of a query, using a small ontology of taxa,
+places, gears and holding systems with verified edges, and records the passage, the role assignments and the
+ontology edges behind every adjustment.
+
+## Contents
+
+| Path | What it holds |
+|---|---|
+| `src/` | ontology and rule-based event extractor (`semantics.py`), ranking systems M1–M9 and variants (`ranking.py`), pooling and evaluation (`evaluation.py`) |
+| `tools/` | role classifiers, LLM baselines, classifier event index, judging workbooks, expert packages, packaging for Kaggle |
+| `config/ontology.json` | the ontology (schema 2, with the provenance of each edge) |
+| `data/corpora/pmc498_accd9e_cf6ccbb7/` | frozen corpus: all 498 eligible open-access PMC articles (checksum in `data/snapshots/pmc_census.json`), with `attribution.csv` |
+| `data/corpora/pmc32_469e680c14/` | 32-article engineering probe corpus |
+| `data/queries/` | 40 natural questions in 20 families written by two domain experts, with relevance descriptions (Vietnamese), family splits and the original forms |
+| `annotations/roles/`, `annotations/roles_uniform/` | expert role labels (first sample and uniform sample), adjudication records, agreement reports |
+| `annotations/practice/` | assessor calibration round (relevance grades on two engineering probes) |
+| `annotations/pilot/`, `annotations/roles/kaggle_*.json` | results of the GPU runs on Kaggle used in the manuscript |
+| `annotations/llmjudge/` | LLM relevance labels: judge configurations and their agreement with NIST and expert labels, evaluation summaries, median-of-three labels |
+| `results/` | run directories (manifest, inputs, outputs and checksums of every run) |
+| `notebooks/MarineIR_v2_kaggle.ipynb` | all GPU stages (Kaggle, two T4 cards) |
+| `tests/` | regression and invariance tests |
+| `evidence/` | scripts that recompute the numbers, tables and figures of the manuscript from `annotations/` and `results/` |
+| `docs/` | user guide and run log (Vietnamese) |
+
+## Quick start (CPU)
+
+```bash
+pip install -r requirements-cpu.txt
+python run.py test                # regression, ontology and invariance tests
+python run.py smoke               # end-to-end run on the bundled fixtures
+python run.py starter --backend lexical
+```
+
+GPU stages (neural text scores, learned role classifiers, LLM baselines, classifier event index, judging
+workbooks) run in `notebooks/MarineIR_v2_kaggle.ipynb`; attach this repository as a dataset (see
+`tools/pack_kaggle.py`) and the frozen corpus as a second dataset.
+
+## Reproducing the reported numbers
+
+Each figure and table of the manuscript is generated from files in `annotations/` and `results/` by the scripts in
+`evidence/` (run from the repository root):
+
+```bash
+python evidence/check.py                      # six logical checks (Table 2)
+python evidence/census_from_log.py evidence/kaggle_census_log.txt > evidence/census.tex
+python evidence/roles_from_json.py            # role-annotation results
+python evidence/partc_from_queries.py         # natural queries, parser coverage, assessor calibration
+python evidence/llm_from_results.py           # LLM baselines and pre-judgment statistics
+python evidence/make_figures.py               # all figures (PDF and 600-dpi PNG)
+python evidence/judge_from_log.py             # LLM-judge agreement and ranking results (Tables 5-7)
+python evidence/verify_judge_numbers.py       # checks those numbers against the run directories in results/
+```
+
+Every run directory in `results/` has a `manifest.json` with the code version,
+input checksums and parameters. Ranking runs on the natural questions: pilot run `20261225T175707Z_rank_torch_5b079b19`,
+classifier index `20261225T200119Z_rank_frozen_d4b76811`, the run used for the relevance pool
+`20261226T001547Z_rank_merged_109d9ccf` (LLM reranker scored by log-odds; pool of 1,255 pairs in
+`annotations/20261226T001547Z_rank_merged_109d9ccf_k10_bg3`) and the strong-text-profile run
+`20261226T062801Z_rank_torch_dfccbfee`. `results/20261225T182350Z_rank_llm_3a6186ca` stored rounded probabilities
+(most were 0) and is superseded; it is kept for provenance only.
+
+## LLM relevance labels and the TREC-COVID check (code 2.0.30 and later)
+
+The pooled pairs are labelled by open-weight LLM judges (`tools/llm_judge.py`; prompts in each `results/*_judge_*/example_prompt_*.txt`).
+Every judge configuration is first checked against human labels: NIST labels on TREC-COVID (BEIR version, via
+`ir_datasets`; `tools/judge_external.py`, run `results/20261226T070500Z_external_ead2b9ac`, where BM25, BM25 + MiniLM
+cross-encoder and BM25 + bge-reranker-v2-m3 reach nDCG@10 0.643, 0.729 and 0.790 with the NIST labels) and the
+experts' calibration set (`tools/judge_practice.py`). The primary judge is the configuration with the highest
+linear-weighted kappa against NIST (Phi-4, 4-bit, primed prompt; stage L3 of the notebook). `run.py evaluate --qrels`
+evaluates a ranking run with any label set and `tools/eval_report.py` summarises the evaluations; the 26 evaluation
+runs of 26 December 2026 hold the per-question results of Tables 6-7 and of the median-of-three check
+(`tools/median_labels.py`). Expert judgments of a stratified validation sample of 180 pairs (`tools/validation_sample.py`,
+scored with `tools/validation_score.py`) will be added when they are complete. These labels are provisional: they
+are LLM output, reported as such in the manuscript.
+
+## Licences
+
+- Code: MIT (`LICENSE`).
+- Ontology, queries, expert annotations and derived results: CC BY 4.0 (`LICENSE-DATA.md`).
+- Article texts in `data/corpora/`: the original licences of the articles (CC BY 4.0 for 490, CC0 for 8 of the 498),
+  listed with authors and DOI in each `attribution.csv`. Text was extracted from the PMC JATS XML and split into
+  section-labelled passages; no other changes were made.
+
+## Citation
+
+See `CITATION.cff`.
+
+## Acknowledgment
+
+This research was funded by Nha Trang University for Science and Technology under grant number TR2026-13-06.
+Parts of the code were written with the help of an AI assistant (Claude, Anthropic); see the declaration in the article.

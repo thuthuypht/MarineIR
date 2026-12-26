@@ -1,0 +1,34 @@
+﻿split	kind	comparison	legacy	role	queries	families	delta_ndcg10	ci95_low	ci95_high	wilcoxon_n_nonzero	wilcoxon_p	holm_p
+dev	natural	M7-M6	D-C	primary	5	3	0.0	0.0	0.0	0		
+dev	natural	M6-M5	C-B	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M5-M3	B-A	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M8-M7		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M8-M3		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M7-M3	D-A	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M4-M3		secondary	5	3	0.10235323014940242	-0.13092975357145742	0.22646079236451	3	0.75	1.0
+dev	natural	M7tax-M6		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M7geo-M6		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M3-M1		secondary	5	3	-0.0992271407317116	-0.3690702464285425	0.09394140144926137	3	0.5	1.0
+dev	natural	M3-M2		secondary	5	3	-0.080715284086187	-0.18876761519904126	0.2002531954980643	3	1.0	1.0
+test	natural	M7-M6	D-C	primary	17	9	0.0	0.0	0.0	0		
+test	natural	M6-M5	C-B	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M5-M3	B-A	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M8-M7		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M8-M3		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M7-M3	D-A	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M4-M3		secondary	17	9	0.02659886194381599	-0.036673832226717454	0.08778311597705894	8	0.3828125	0.3828125
+test	natural	M7tax-M6		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M7geo-M6		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M3-M1		secondary	17	9	0.19768708662293621	0.09911617516573648	0.28659458567397406	9	0.01953125	0.05859375
+test	natural	M3-M2		secondary	17	9	0.2186910595444963	0.04649945182987371	0.38341156813380184	9	0.07421875	0.1484375
+train	natural	M7-M6	D-C	primary	10	5	0.0	0.0	0.0	0		
+train	natural	M6-M5	C-B	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M5-M3	B-A	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M8-M7		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M8-M3		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M7-M3	D-A	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M4-M3		secondary	10	5	-0.047815073620254014	-0.0986821212240678	0.0009123500097960813	4	0.25	0.25
+train	natural	M7tax-M6		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M7geo-M6		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M3-M1		secondary	10	5	0.27264090156182746	0.14356605541034348	0.4017157477133114	5	0.0625	0.1875
+train	natural	M3-M2		secondary	10	5	0.2775093533472942	0.07752507144111573	0.48365426641795767	4	0.125	0.25

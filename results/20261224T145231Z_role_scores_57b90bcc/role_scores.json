@@ -1,0 +1,192 @@
+{
+  "split": "test",
+  "units": 226,
+  "articles": 15,
+  "rules_v2": {
+    "micro": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5416666666666666,
+      "f1": 0.6565656565656566
+    },
+    "by_label": {
+      "observation:taxon": {
+        "support": 44,
+        "predicted": 24,
+        "precision": 1.0,
+        "recall": 0.5454545454545454,
+        "f1": 0.7058823529411764
+      },
+      "observation:observed_at": {
+        "support": 4,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "observation:system": {
+        "support": 2,
+        "predicted": 6,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5
+      },
+      "rearing:taxon": {
+        "support": 9,
+        "predicted": 8,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353
+      },
+      "rearing:system": {
+        "support": 17,
+        "predicted": 13,
+        "precision": 0.9230769230769231,
+        "recall": 0.7058823529411765,
+        "f1": 0.8000000000000002
+      },
+      "transfer:taxon": {
+        "support": 5,
+        "predicted": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666665
+      },
+      "transfer:origin": {
+        "support": 1,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "transfer:system": {
+        "support": 1,
+        "predicted": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "capture:taxon": {
+        "support": 10,
+        "predicted": 4,
+        "precision": 0.75,
+        "recall": 0.3,
+        "f1": 0.4285714285714285
+      },
+      "capture:target_taxon": {
+        "support": 1,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "capture:gear": {
+        "support": 5,
+        "predicted": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      "capture_intent:target_taxon": {
+        "support": 1,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "capture_intent:gear": {
+        "support": 5,
+        "predicted": 1,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337
+      },
+      "capture_intent:fished_in": {
+        "support": 3,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "landing:taxon": {
+        "support": 10,
+        "predicted": 12,
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727272
+      },
+      "landing:landed_at": {
+        "support": 2,
+        "predicted": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "by_role": {
+      "fished_in": {
+        "support": 3,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "gear": {
+        "support": 10,
+        "predicted": 4,
+        "precision": 0.75,
+        "recall": 0.3,
+        "f1": 0.4285714285714285
+      },
+      "landed_at": {
+        "support": 2,
+        "predicted": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "observed_at": {
+        "support": 4,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "origin": {
+        "support": 1,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "system": {
+        "support": 20,
+        "predicted": 20,
+        "precision": 0.85,
+        "recall": 0.85,
+        "f1": 0.85
+      },
+      "target_taxon": {
+        "support": 2,
+        "predicted": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "taxon": {
+        "support": 78,
+        "predicted": 52,
+        "precision": 0.9038461538461539,
+        "recall": 0.6025641025641025,
+        "f1": 0.7230769230769231
+      }
+    }
+  },
+  "links": {
+    "assessed": 160,
+    "correct": 149,
+    "wrong": 11,
+    "unknown": 15,
+    "precision": 0.93125,
+    "missed_taxon_roles": 248
+  }
+}

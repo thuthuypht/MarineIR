@@ -1,0 +1,133 @@
+{
+  "run": "20261225T200147Z_rank_merged_e5420ab4",
+  "weight": 0.25,
+  "mu": 1.0,
+  "questions": 40,
+  "candidates_per_question": 100,
+  "eligible": [
+    "N02",
+    "N04",
+    "N06",
+    "N08",
+    "N10",
+    "N12",
+    "N14",
+    "N16",
+    "N17",
+    "N18",
+    "N20",
+    "N21",
+    "N22",
+    "N24",
+    "N25",
+    "N26",
+    "N28",
+    "N30",
+    "N32"
+  ],
+  "systems": {
+    "M3": {
+      "witnessed_in_top10": 41,
+      "overlap_top10_with_M3": 1.0,
+      "overlap_top10_with_M7": 0.965
+    },
+    "M4": {
+      "witnessed_in_top10": 38,
+      "overlap_top10_with_M3": 0.738,
+      "overlap_top10_with_M7": 0.725
+    },
+    "M5": {
+      "witnessed_in_top10": 51,
+      "overlap_top10_with_M3": 0.973,
+      "overlap_top10_with_M7": 0.988
+    },
+    "M6": {
+      "witnessed_in_top10": 51,
+      "overlap_top10_with_M3": 0.975,
+      "overlap_top10_with_M7": 0.99
+    },
+    "M7": {
+      "witnessed_in_top10": 55,
+      "overlap_top10_with_M3": 0.965,
+      "overlap_top10_with_M7": 1.0
+    },
+    "M8": {
+      "witnessed_in_top10": 53,
+      "overlap_top10_with_M3": 0.932,
+      "overlap_top10_with_M7": 0.945
+    },
+    "M7tax": {
+      "witnessed_in_top10": 55,
+      "overlap_top10_with_M3": 0.965,
+      "overlap_top10_with_M7": 1.0
+    },
+    "M7geo": {
+      "witnessed_in_top10": 51,
+      "overlap_top10_with_M3": 0.975,
+      "overlap_top10_with_M7": 0.99
+    },
+    "M8bin": {
+      "witnessed_in_top10": 57,
+      "overlap_top10_with_M3": 0.922,
+      "overlap_top10_with_M7": 0.953
+    },
+    "M8nopen": {
+      "witnessed_in_top10": 53,
+      "overlap_top10_with_M3": 0.97,
+      "overlap_top10_with_M7": 0.993
+    },
+    "M9": {
+      "witnessed_in_top10": 40,
+      "overlap_top10_with_M3": 0.733,
+      "overlap_top10_with_M7": 0.738
+    },
+    "M9ev": {
+      "witnessed_in_top10": 70,
+      "overlap_top10_with_M3": 0.728,
+      "overlap_top10_with_M7": 0.748
+    },
+    "M6h": {
+      "witnessed_in_top10": 48,
+      "overlap_top10_with_M3": 0.98,
+      "overlap_top10_with_M7": 0.983
+    },
+    "M7h": {
+      "witnessed_in_top10": 52,
+      "overlap_top10_with_M3": 0.965,
+      "overlap_top10_with_M7": 0.988
+    },
+    "M8h": {
+      "witnessed_in_top10": 52,
+      "overlap_top10_with_M3": 0.932,
+      "overlap_top10_with_M7": 0.94
+    }
+  },
+  "questions_with_any_witness_in_100": 19,
+  "questions_with_direct_witness_in_100": 11,
+  "m7_vs_m6_top10_order_differs": [
+    "N08",
+    "N12",
+    "N14",
+    "N16",
+    "N18",
+    "N20",
+    "N24"
+  ],
+  "m7_vs_m6_top10_set_differs": [
+    "N12",
+    "N14",
+    "N20"
+  ],
+  "m7_vs_m6_differs_outside_eligible": [],
+  "m7_vs_m6_differs_by_split": {
+    "train": 2,
+    "dev": 1,
+    "test": 4
+  },
+  "pool": {
+    "pairs": 1147,
+    "per_question_mean": 28.675,
+    "per_question_min": 18,
+    "per_question_max": 37
+  }
+}

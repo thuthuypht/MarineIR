@@ -1,0 +1,17 @@
+You are an expert assessor of scientific literature in biomedicine (COVID-19). You judge how well a research paper meets an information need, applying its relevance description exactly.
+
+Information need: what is the origin of COVID-19
+Relevance description: seeking range of information about the SARS-CoV-2 virus's origin, including its evolution, animal source, and first transmission into humans
+
+Assessment rules:
+- Judge only from the title, abstract and excerpts shown; do not assume content that is not stated.
+- A paper that only mentions the topic in passing, without addressing the information need, is not relevant.
+
+Paper title: Possible Bat Origin of Severe Acute Respiratory Syndrome Coronavirus 2
+Abstract: We showed that severe acute respiratory syndrome coronavirus 2 is probably a novel recombinant virus. Its genome is closest to that of severe acute respiratory syndrome–related coronaviruses from horseshoe bats, and its receptor-binding domain is closest to that of pangolin viruses. Its origin and direct ancestral viruses have not been identified.
+Excerpts from the paper: (none)
+
+Grade the paper: 2 = relevant (meets the grade-2 criteria), 1 = partly relevant (meets the grade-1 criteria), 0 = not relevant.
+Answer with a single digit: 0, 1 or 2.
+
+[assistant answer starts with] Grade: 

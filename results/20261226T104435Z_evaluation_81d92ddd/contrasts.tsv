@@ -1,0 +1,55 @@
+﻿split	kind	comparison	legacy	role	queries	families	delta_ndcg10	ci95_low	ci95_high	wilcoxon_n_nonzero	wilcoxon_p	holm_p
+dev	natural	M7-M6	D-C	primary	5	3	0.0	0.0	0.0	0		
+dev	natural	M6-M5	C-B	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M5-M3	B-A	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M8-M7		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M8-M3		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M7-M3	D-A	secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M4-M3		secondary	5	3	0.07453107682532137	-0.11716887412032846	0.5	3	0.75	1.0
+dev	natural	M7tax-M6		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M7geo-M6		secondary	5	3	0.0	0.0	0.0	0		
+dev	natural	M3-M1		secondary	5	3	-0.07885724481845767	-0.5	0.27593355677429576	3	0.75	1.0
+dev	natural	M3-M2		secondary	5	3	-0.13262975614272007	-0.5	0.1445324131589439	3	0.5	1.0
+dev	natural	M9-M3		exploratory	5	3	0.29696648570048495	0.0	0.4270882328360625	2	0.5	
+dev	natural	M7-M9		exploratory	5	3	-0.29696648570048495	-0.4270882328360625	0.0	2	0.5	
+dev	natural	M9ev-M9		exploratory	5	3	0.0	0.0	0.0	0		
+dev	natural	M7h-M6h		exploratory	5	3	0.0	0.0	0.0	0		
+dev	natural	M7h-M7		exploratory	5	3	0.0	0.0	0.0	0		
+dev	natural	M6h-M6		exploratory	5	3	0.0	0.0	0.0	0		
+dev	natural	M8h-M3		exploratory	5	3	0.0	0.0	0.0	0		
+test	natural	M7-M6	D-C	primary	17	9	0.0	0.0	0.0	0		
+test	natural	M6-M5	C-B	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M5-M3	B-A	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M8-M7		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M8-M3		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M7-M3	D-A	secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M4-M3		secondary	17	9	0.021342628310404965	-0.03487720977974155	0.0795558276587586	8	0.9453125	1.0
+test	natural	M7tax-M6		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M7geo-M6		secondary	17	9	0.0	0.0	0.0	0		
+test	natural	M3-M1		secondary	17	9	0.12004085707300055	-0.0035516224219396438	0.25637890883345843	9	0.25	0.75
+test	natural	M3-M2		secondary	17	9	0.096022784325926	-0.15666576135479038	0.37513234081258207	9	1.0	1.0
+test	natural	M9-M3		exploratory	17	9	0.07796358543957672	-0.06498343643447917	0.2177398393411066	9	0.25	
+test	natural	M7-M9		exploratory	17	9	-0.07796358543957672	-0.2178764163281255	0.06476381240181282	9	0.25	
+test	natural	M9ev-M9		exploratory	17	9	0.0	0.0	0.0	0		
+test	natural	M7h-M6h		exploratory	17	9	0.0	0.0	0.0	0		
+test	natural	M7h-M7		exploratory	17	9	0.0	0.0	0.0	0		
+test	natural	M6h-M6		exploratory	17	9	0.0	0.0	0.0	0		
+test	natural	M8h-M3		exploratory	17	9	0.0	0.0	0.0	0		
+train	natural	M7-M6	D-C	primary	10	5	0.0	0.0	0.0	0		
+train	natural	M6-M5	C-B	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M5-M3	B-A	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M8-M7		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M8-M3		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M7-M3	D-A	secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M4-M3		secondary	10	5	0.014773522503803229	-0.005388367248624487	0.034452051016934535	4	0.375	0.75
+train	natural	M7tax-M6		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M7geo-M6		secondary	10	5	0.0	0.0	0.0	0		
+train	natural	M3-M1		secondary	10	5	0.12795782316697057	0.04111638044973691	0.21770485014452273	5	0.125	0.375
+train	natural	M3-M2		secondary	10	5	0.05857486945543994	-0.12666629164231819	0.21365032626884323	4	0.875	0.875
+train	natural	M9-M3		exploratory	10	5	0.10078035034514722	0.01595564783455201	0.18158971760224327	4	0.25	
+train	natural	M7-M9		exploratory	10	5	-0.10078035034514722	-0.18158971760224327	-0.01595564783455201	4	0.25	
+train	natural	M9ev-M9		exploratory	10	5	0.0	0.0	0.0	0		
+train	natural	M7h-M6h		exploratory	10	5	0.0	0.0	0.0	0		
+train	natural	M7h-M7		exploratory	10	5	0.0	0.0	0.0	0		
+train	natural	M6h-M6		exploratory	10	5	0.0	0.0	0.0	0		
+train	natural	M8h-M3		exploratory	10	5	0.0	0.0	0.0	0		

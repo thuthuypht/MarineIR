@@ -1,0 +1,7 @@
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text
+*.tex text
+*.jsonl -text
+*.zip binary
+*.pdf binary

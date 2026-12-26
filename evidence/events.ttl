@@ -1,0 +1,47 @@
+@prefix ex:   <https://example.org/marine-events/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix dwc:  <http://rs.tdwg.org/dwc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:StudyEvent a owl:Class ; rdfs:subClassOf dwc:Event .
+ex:health_observation a owl:Class ; rdfs:subClassOf ex:StudyEvent .
+ex:transfer a owl:Class ; rdfs:subClassOf ex:StudyEvent .
+ex:capture a owl:Class ; rdfs:subClassOf ex:StudyEvent .
+ex:landing a owl:Class ; rdfs:subClassOf ex:StudyEvent .
+
+ex:reports a owl:ObjectProperty ; rdfs:range ex:StudyEvent .
+ex:taxon a owl:ObjectProperty ; rdfs:domain ex:StudyEvent .
+ex:observed_at a owl:ObjectProperty ; rdfs:domain ex:health_observation .
+ex:origin a owl:ObjectProperty ; rdfs:domain ex:transfer .
+ex:destination a owl:ObjectProperty ; rdfs:domain ex:transfer .
+ex:fished_in a owl:ObjectProperty ; rdfs:domain ex:capture .
+ex:landed_at a owl:ObjectProperty ; rdfs:domain ex:landing .
+ex:gear a owl:ObjectProperty .
+ex:taxonParent a owl:ObjectProperty .
+ex:salmo_salar skos:exactMatch <urn:lsid:marinespecies.org:taxname:127186> ;
+    ex:taxonParent ex:salmo ; dct:source <https://obis.org/taxon/127186> .
+ex:salmo ex:taxonParent ex:salmonidae ; dct:source <https://obis.org/taxon/127186> .
+
+ex:salmon dct:identifier "10.3389/faquc.2026.1813389" ;
+    ex:reports ex:salmon-observation, ex:salmon-transfer .
+ex:salmon-observation a ex:health_observation ;
+    ex:taxon ex:salmo_salar ; ex:observed_at ex:gudmundset ;
+    dct:source <https://doi.org/10.3389/faquc.2026.1813389> ;
+    dct:description "Title and Methods 2.1-2.2: study fish, cage location and in-cage observations." .
+ex:salmon-transfer a ex:transfer ; ex:taxon ex:salmo_salar ;
+    ex:origin ex:hjelvik_settefisk ; ex:destination ex:gudmundset ;
+    dct:source <https://doi.org/10.3389/faquc.2026.1813389> ;
+    dct:description "Methods 2.1: movement of the fish to the sea cage." .
+
+ex:tuna dct:identifier "10.1111/fme.12749" ;
+    ex:reports ex:tuna-fleet-capture, ex:tuna-fleet-landing .
+ex:tuna-fleet-capture a ex:capture ; ex:taxon ex:thunnus_albacares ;
+    ex:fished_in ex:western_indian_ocean ; ex:gear ex:purse_seine ;
+    dct:source <https://doi.org/10.1111/fme.12749> ;
+    dct:description "Introduction, Methods 2.1 and Table 1: fishery, operating area and yellowfin catch." .
+ex:tuna-fleet-landing a ex:landing ; ex:taxon ex:thunnus_albacares ;
+    ex:landed_at ex:port_victoria ;
+    dct:source <https://doi.org/10.1111/fme.12749> ;
+    dct:description "Methods 2.1 and Table 1: port and species in the reported landings." .

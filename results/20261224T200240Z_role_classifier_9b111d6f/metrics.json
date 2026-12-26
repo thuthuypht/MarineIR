@@ -1,0 +1,164 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "silver_plumbing_test": false,
+  "train_units": 595,
+  "dev_units": 120,
+  "test_units": 232,
+  "dev_micro_f1_by_threshold": {
+    "0.0": 0.8068535825545171,
+    "0.3": 0.8115875912408758,
+    "0.4": 0.8189814814814815,
+    "0.5": 0.8010597302504816,
+    "0.6": 0.7970033832769453,
+    "0.7": 0.780051464281338,
+    "0.8": 0.7238271932149483,
+    "0.9": 0.6576526345135211
+  },
+  "dev_micro_f1_by_epoch": [
+    0.7460617517328292,
+    0.7596933187294632,
+    0.763036303630363,
+    0.7273743016759776,
+    0.7665179519864033,
+    0.7331646789543428,
+    0.8068535825545171,
+    0.7752398355413431,
+    0.7800494270950349,
+    0.7752646775745909,
+    0.7827926657263752,
+    0.7769716826585537
+  ],
+  "best_epoch": 7,
+  "threshold": 0.4,
+  "epochs": 15,
+  "patience": 5,
+  "min_epochs": 5,
+  "lr": 2e-05,
+  "warmup": 0.2,
+  "llrd": 0.9,
+  "seed": 77,
+  "class_weight": "sqrt",
+  "type_mask": true,
+  "rule_hint": false,
+  "max_length": 256,
+  "marker": "punct",
+  "design_weights": "annotations/roles/role_sampling.json",
+  "extra_sheet": "/kaggle/working/INFORMATICA_MarineIR/results/20261224T145732Z_role_sheet_uniform_86b4bbb3/role_annotation.csv",
+  "test_micro_f1_learned": 0.5439999999999999,
+  "test_micro_f1_rules": 0.6532663316582915,
+  "test_predicted_roles_learned": 130,
+  "test_by_label_learned": {
+    "observation:taxon": {
+      "support": 44,
+      "predicted": 82,
+      "precision": 0.5,
+      "recall": 0.9318181818181818,
+      "f1": 0.6507936507936508
+    },
+    "observation:observed_at": {
+      "support": 4,
+      "predicted": 11,
+      "precision": 0.36363636363636365,
+      "recall": 1.0,
+      "f1": 0.5333333333333333
+    },
+    "observation:system": {
+      "support": 2,
+      "predicted": 3,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    "rearing:taxon": {
+      "support": 9,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "rearing:system": {
+      "support": 17,
+      "predicted": 19,
+      "precision": 0.8421052631578947,
+      "recall": 0.9411764705882353,
+      "f1": 0.8888888888888888
+    },
+    "transfer:taxon": {
+      "support": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "transfer:origin": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "transfer:system": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:taxon": {
+      "support": 10,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture:gear": {
+      "support": 5,
+      "predicted": 15,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "capture_intent:target_taxon": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:gear": {
+      "support": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "capture_intent:fished_in": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:taxon": {
+      "support": 10,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "landing:landed_at": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  }
+}

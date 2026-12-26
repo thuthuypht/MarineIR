@@ -1,0 +1,66 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "time": "2026-12-06T06:49:02+00:00",
+  "kind": "rank",
+  "backend": "neural",
+  "weight": 0.25,
+  "limit": 100,
+  "corpus_file": "documents.jsonl",
+  "corpus_sha256": "6e551b943ff2964ac10a11882a16a66e1162a4db9e2b1ab3489b1dae7e2d813e",
+  "query_sha256": "957e5ed2b1785d324508f6b9e4b7811e9beb62f78ff38e64420c78ee11ae96c2",
+  "code": {
+    "run.py": "92337ee114be65112d7fbea0fa4a11c3adc40cd447298bb7c8038f895b5bda87",
+    "bootstrap.py": "24f11101bf01aede8dcd6de30406c58d6086baf49f425b859a14dd8b9afac9f9",
+    "requirements-cpu.txt": "4c670eb9cd3dde4dce2c63cf7641654718474e4f9d43bccff292e2a9d707beaf",
+    "src/audit.py": "25b8a8884fe40be5f7a6ffbe338c4ea2a742e299d988e97bf83056b193e711da",
+    "src/collect.py": "5823772edc420c1e0647307cdd40acacd3e4b9fce64dc52fe12b1f3a027f7cbe",
+    "src/common.py": "af6d7230b40a98704d1e0b0129ddd9e37a26067100b89cc7cd4601b7537f95f5",
+    "src/evaluation.py": "ce53e8021721bb3ee359062c1ec36a53b7231027f79e79199bbbf0dd8973a421",
+    "src/neural.py": "1f79b5558e7d7f804cd65ce3876c2a71c9ca59ad19910910deba9d2bfa3b6ce2",
+    "src/ranking.py": "6ee8ae16e8470c0851915b8b86685bfe23a3ff3b7a227ba1e36f86c5a5fb856b",
+    "src/semantics.py": "af4dfd51348140c6fb9a0ec33332b3f46873ee36b8e3fb28c3e1622b03d4c52e",
+    "config/models.json": "634a5cb662c598c20a7d5bb73c392f5b6ffd316f04c13e4d64906f45a542531e",
+    "config/ontology.json": "a0534252089df4f23317893b098f2dc6a9c3414be59f87e62ed8fb0a7fdaa827"
+  },
+  "models": {
+    "models": {
+      "dense": {
+        "repo": "BAAI/bge-small-en-v1.5",
+        "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+        "file": "onnx/model.onnx",
+        "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+        "bytes": 133093490,
+        "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "cross": {
+        "repo": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+        "file": "onnx/model_quint8_avx2.onnx",
+        "sha256": "c80a8b34256ea453093d612e3ac48d3d965a0c0a48c7906709af8b8e28461bf9",
+        "bytes": 23200716,
+        "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      }
+    },
+    "tokenizers_sha256": [
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "onnxruntime": "1.21.0",
+    "tokenizers": "0.21.4",
+    "numpy": "1.26.4",
+    "max_tokens": 256,
+    "threads": 4,
+    "batch": 8
+  },
+  "events_input_hash": null,
+  "document_count": 32,
+  "query_count": 8,
+  "event_count": 75,
+  "proof_count": 3,
+  "common_candidates": true,
+  "extractor": "pilot_sentence_rules",
+  "index": "BM25(full text); dense(title+abstract); reciprocal rank fusion, k=60",
+  "evaluation": "awaiting independent relevance labels"
+}

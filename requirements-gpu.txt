@@ -1,0 +1,7 @@
+# GPU runs (Kaggle images already provide these). Versions are recorded in each run manifest.
+torch>=2.1
+transformers>=4.40
+huggingface_hub>=0.23
+numpy>=1.26
+scipy>=1.11
+sentencepiece>=0.1.99   # DeBERTa-v3 tokenizer for tools/train_roles.py

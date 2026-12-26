@@ -1,0 +1,73 @@
+{
+  "split": "test",
+  "articles": 15,
+  "base_units": 232,
+  "uniform_units": 188,
+  "uniform_units_without_reference": 0,
+  "base_units_without_reference": 0,
+  "candidate_sentences_estimated": 556,
+  "weighted_reference_roles": 354.2,
+  "rules": {
+    "precision": 0.8489751887810141,
+    "recall": 0.22219085262563526,
+    "f1": 0.35220407249944063,
+    "precision_ci95": [
+      0.6923076923076923,
+      0.9439252336448598
+    ],
+    "recall_ci95": [
+      0.14615384615384616,
+      0.30435847208619005
+    ],
+    "f1_ci95": [
+      0.2448290417897847,
+      0.45222551928783383
+    ]
+  },
+  "uniform_sample_only": {
+    "rules": {
+      "precision": 1.0,
+      "recall": 0.05405405405405406,
+      "f1": 0.10256410256410257
+    }
+  },
+  "learned": {
+    "name": "biomed+ensemble",
+    "per_seed": [
+      {
+        "seed": "seedens",
+        "precision": 0.6230237154150198,
+        "recall": 0.7120271033314512,
+        "f1": 0.6645586297760212,
+        "uniform_sample_only": {
+          "precision": 0.6097560975609756,
+          "recall": 0.6756756756756757,
+          "f1": 0.6410256410256411
+        }
+      }
+    ],
+    "f1_mean": 0.6645586297760212,
+    "f1_sd": 0.0,
+    "precision_mean": 0.6230237154150198,
+    "recall_mean": 0.7120271033314512,
+    "precision_mean_ci95": [
+      0.40838852097130246,
+      0.7499016909162406
+    ],
+    "recall_mean_ci95": [
+      0.44814020028612306,
+      0.88055972013993
+    ],
+    "f1_mean_ci95": [
+      0.43591741332294504,
+      0.79209297705374
+    ],
+    "minus_rules_f1": {
+      "ci95": [
+        0.06398158803222098,
+        0.4696857319236672
+      ],
+      "p_le_0": 0.0078
+    }
+  }
+}

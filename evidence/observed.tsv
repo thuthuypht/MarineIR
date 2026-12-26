@@ -1,0 +1,7 @@
+query	flat	event_direct	event_inferred	supporting_event	article_evidence
+S1	1	1	1	salmon-observation	S1,S2,S3
+S2	1	0	0		
+S3	0	0	1	salmon-observation	S1,S2,S3
+T1	1	1	1	tuna-fleet-capture	T1,T2
+T2	1	0	0		
+T3	1	1	1	tuna-fleet-landing	T1,T2

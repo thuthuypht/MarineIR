@@ -1,0 +1,165 @@
+﻿qid	id	title	rank_text	rank_v1_D	rank_v2_M7	rank_v2_M8	v1_flag	v2_inferred	v2_graded	v2_violation	v2_witness_section	v2_witness_passage	v2_witness_sources	v2_conflict	reason
+P01	PMC12561879	Effects of Water Temperature on Growth, Hematological Measurements and Stress-Related Gene Expression of Atlantic Salmon	1	1	2	2	0	0	0.0	0					
+P01	PMC12586779	Limited inbreeding avoidance at the gamete level despite inbreeding depression in Atlantic salmon (Salmo salar)	2	2	3	3	0	0	0.0	0					
+P01	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	3	3	1	1	0	1	0.8	0	Methods / Respirometry setup and protocol	In total 15 diploid and 15 triploid Atlantic salmon were measured individually in the respirometry setup.	explicit;linked-paragraph		new event support (explicit, linked-paragraph)
+P01	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	20	20	20	29	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_obesus""], ""events"": [""p16.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P01	PMC9303942	Managing fisheries for maximum nutrient yield	21	21	21	20	0	0	0.0	0					
+P01	PMC12029335	Prokaryotic Communities Vary with Cultivation Modes of Shrimp (Litopenaeus vannamei)	22	22	22	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""system"", ""values"": [""pond""], ""events"": [""p5.s6.c1.observation"", ""p5.s8.c1.observation""]}"	explicit conflict on system (M8 penalty)
+P01	PMC10289425	Evaluation of the influence of correcting for gillnet selectivity on the estimation of population parameters	23	23	23	21	0	0	0.0	0					
+P01	PMC11156307	Future redistribution of fishery resources suggests biological and economic trade-offs according to the severity of the 	24	24	24	22	0	0	0.0	0					
+P01	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	25	25	25	23	0	0	0.0	0					
+P01	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	26	26	26	24	0	0	0.0	0					
+P01	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	27	27	27	25	0	0	0.0	0					
+P01	PMC11213293	Characterization of small-scale net fisheries off the coast of Guyana	28	28	28	26	0	0	0.0	0					
+P01	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	29	29	29	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P01	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	30	30	30	27	0	0	0.0	0					
+P01	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	31	31	31	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p18.s1.c1.observation"", ""p20.s2.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P01	PMC12772164	Fishing fleets as ecosystem sentinels	32	32	32	28	0	0	0.0	0					
+P02	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	3	3	3	3	0	1	0.8	0	Methods / Respirometry setup and protocol	In total 15 diploid and 15 triploid Atlantic salmon were measured individually in the respirometry setup.	explicit;linked-paragraph		new event support (explicit, linked-paragraph)
+P02	PMC12029335	Prokaryotic Communities Vary with Cultivation Modes of Shrimp (Litopenaeus vannamei)	18	18	18	29	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""system"", ""values"": [""pond""], ""events"": [""p5.s6.c1.observation"", ""p5.s8.c1.observation""]}"	explicit conflict on system (M8 penalty)
+P02	PMC9303942	Managing fisheries for maximum nutrient yield	19	19	19	18	0	0	0.0	0					
+P02	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	20	20	20	19	0	0	0.0	0					
+P02	PMC10289425	Evaluation of the influence of correcting for gillnet selectivity on the estimation of population parameters	21	21	21	20	0	0	0.0	0					
+P02	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	22	22	22	21	0	0	0.0	0					
+P02	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	23	23	23	22	0	0	0.0	0					
+P02	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	24	24	24	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_obesus""], ""events"": [""p16.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P02	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	25	25	25	23	0	0	0.0	0					
+P02	PMC9385011	Social-ecological vulnerability of fishing communities to climate change: A U.S. West Coast case study	26	26	26	24	0	0	0.0	0					
+P02	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	27	27	27	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P02	PMC12025163	A Crusade Throughout the World’s Oceans: Genetic Evidence of the Southern Bluefin Tuna Thunnus maccoyii and the Pacific 	28	28	28	25	0	0	0.0	0					
+P02	PMC11213293	Characterization of small-scale net fisheries off the coast of Guyana	29	29	29	26	0	0	0.0	0					
+P02	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	30	30	30	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p18.s1.c1.observation"", ""p20.s2.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P02	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	31	31	31	27	0	0	0.0	0					
+P02	PMC12772164	Fishing fleets as ecosystem sentinels	32	32	32	28	0	0	0.0	0					
+P03	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	7	7	7	26	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""salmo_salar""], ""events"": [""p22.s8.c1.observation"", ""p33.s1.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P03	PMC11781265	A novel ddPCR™ assay for eDNA detection and quantification of Greater Amberjack Seriola dumerilli and three congeners in	8	8	8	7	0	0	0.0	0					
+P03	PMC12561879	Effects of Water Temperature on Growth, Hematological Measurements and Stress-Related Gene Expression of Atlantic Salmon	9	9	9	27	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""system"", ""values"": [""tank""], ""events"": [""p10.s3.c1.observation"", ""p11.s1.c1.observation"", ""p14.s1.c1.observation"", ""p18.s1.c1.observation""]}"	explicit conflict on system (M8 penalty)
+P03	PMC8434810	High bycatch rates of manta and devil rays in the “small-scale” artisanal fisheries of Sri Lanka	10	10	10	8	0	0	0.0	0					
+P03	PMC12717467	Field Evidence of Endogenous Vitamin D Synthesis in Atlantic Salmon Induced by Natural Sunlight	11	11	11	28	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""salmo_salar""], ""events"": [""p9.s1.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P03	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	12	12	12	29	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_obesus""], ""events"": [""p16.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P03	PMC12650498	A Comparative Machine Learning Study Identifies Light Gradient Boosting Machine (LightGBM) as the Optimal Model for Unve	13	13	13	9	0	0	0.0	0					
+P03	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	14	14	14	10	0	0	0.0	0					
+P03	PMC9701775	Species traits determined different responses to “zero-growth” policy in China’s marine fisheries	15	15	15	11	0	0	0.0	0					
+P03	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	16	16	16	12	0	0	0.0	0					
+P03	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	17	17	17	13	0	0	0.0	0					
+P03	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	18	18	18	14	0	0	0.0	0					
+P03	PMC9303942	Managing fisheries for maximum nutrient yield	19	19	19	15	0	0	0.0	0					
+P03	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	20	20	20	16	0	0	0.0	0					
+P03	PMC12065761	The UK’s expanding global reach for seafood over 120-years	21	21	21	17	0	0	0.0	0					
+P03	PMC9404817	Assessment of the Impact on 20 Pelagic Fish Species by the Taiwanese Small-Scale Longline Fishery in the Western North P	22	22	22	18	0	0	0.0	0					
+P03	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	23	23	23	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p18.s1.c1.observation"", ""p20.s2.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P03	PMC11773075	Multispecies fisheries management of the Sultanate of Oman using bioeconomic model	24	24	24	19	0	0	0.0	0					
+P03	PMC11156307	Future redistribution of fishery resources suggests biological and economic trade-offs according to the severity of the 	25	25	25	20	0	0	0.0	0					
+P03	PMC7846765	Evidence that spillover from Marine Protected Areas benefits the spiny lobster (Panulirus interruptus) fishery in southe	26	26	26	21	0	0	0.0	0					
+P03	PMC11068744	Environmental DNA as a tool to reconstruct catch composition for longline fisheries vessels	27	27	27	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""system"", ""values"": [""tank""], ""events"": [""p7.s2.c1.observation"", ""p7.s5.c1.observation"", ""p14.s5.c1.observation""]}"	explicit conflict on system (M8 penalty)
+P03	PMC10586631	Effects of gear modifications in a North Atlantic pelagic longline fishery: A multiyear study	28	28	28	22	0	0	0.0	0					
+P03	PMC12025163	A Crusade Throughout the World’s Oceans: Genetic Evidence of the Southern Bluefin Tuna Thunnus maccoyii and the Pacific 	29	29	29	23	0	0	0.0	0					
+P03	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	30	30	30	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P03	PMC12772164	Fishing fleets as ecosystem sentinels	31	31	31	24	0	0	0.0	0					
+P03	PMC9385011	Social-ecological vulnerability of fishing communities to climate change: A U.S. West Coast case study	32	32	32	25	0	0	0.0	0					
+P04	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	8	8	8	28	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_obesus""], ""events"": [""p16.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P04	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	9	9	9	29	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""salmo_salar""], ""events"": [""p22.s8.c1.observation"", ""p33.s1.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P04	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	10	10	10	8	0	0	0.0	0					
+P04	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	11	11	11	9	0	0	0.0	0					
+P04	PMC12717467	Field Evidence of Endogenous Vitamin D Synthesis in Atlantic Salmon Induced by Natural Sunlight	12	12	12	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""salmo_salar""], ""events"": [""p9.s1.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P04	PMC12586779	Limited inbreeding avoidance at the gamete level despite inbreeding depression in Atlantic salmon (Salmo salar)	13	13	13	10	0	0	0.0	0					
+P04	PMC12650498	A Comparative Machine Learning Study Identifies Light Gradient Boosting Machine (LightGBM) as the Optimal Model for Unve	14	14	14	11	0	0	0.0	0					
+P04	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	15	15	15	12	0	0	0.0	0					
+P04	PMC12065761	The UK’s expanding global reach for seafood over 120-years	16	16	16	13	0	0	0.0	0					
+P04	PMC11773075	Multispecies fisheries management of the Sultanate of Oman using bioeconomic model	17	17	17	14	0	0	0.0	0					
+P04	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	18	18	18	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p18.s1.c1.observation"", ""p20.s2.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P04	PMC11068744	Environmental DNA as a tool to reconstruct catch composition for longline fisheries vessels	19	19	19	15	0	0	0.0	0					
+P04	PMC10586631	Effects of gear modifications in a North Atlantic pelagic longline fishery: A multiyear study	20	20	20	16	0	0	0.0	0					
+P04	PMC7846765	Evidence that spillover from Marine Protected Areas benefits the spiny lobster (Panulirus interruptus) fishery in southe	21	21	21	17	0	0	0.0	0					
+P04	PMC9404817	Assessment of the Impact on 20 Pelagic Fish Species by the Taiwanese Small-Scale Longline Fishery in the Western North P	22	22	22	18	0	0	0.0	0					
+P04	PMC12025163	A Crusade Throughout the World’s Oceans: Genetic Evidence of the Southern Bluefin Tuna Thunnus maccoyii and the Pacific 	23	23	23	19	0	0	0.0	0					
+P04	PMC9303942	Managing fisheries for maximum nutrient yield	24	24	24	20	0	0	0.0	0					
+P04	PMC12772164	Fishing fleets as ecosystem sentinels	25	25	25	21	0	0	0.0	0					
+P04	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	26	26	26	22	0	0	0.0	0					
+P04	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	27	27	27	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P04	PMC11156307	Future redistribution of fishery resources suggests biological and economic trade-offs according to the severity of the 	28	28	28	23	0	0	0.0	0					
+P04	PMC9701775	Species traits determined different responses to “zero-growth” policy in China’s marine fisheries	29	29	29	24	0	0	0.0	0					
+P04	PMC12561879	Effects of Water Temperature on Growth, Hematological Measurements and Stress-Related Gene Expression of Atlantic Salmon	30	30	30	25	0	0	0.0	0					
+P04	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	31	31	31	26	0	0	0.0	0					
+P04	PMC9385011	Social-ecological vulnerability of fishing communities to climate change: A U.S. West Coast case study	32	32	32	27	0	0	0.0	0					
+P05	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	1	2	2	2	0	0	0.0	0					
+P05	PMC11068744	Environmental DNA as a tool to reconstruct catch composition for longline fisheries vessels	2	3	3	3	0	0	0.0	0					
+P05	PMC12025163	A Crusade Throughout the World’s Oceans: Genetic Evidence of the Southern Bluefin Tuna Thunnus maccoyii and the Pacific 	3	4	4	4	0	0	0.0	0					
+P05	PMC10586631	Effects of gear modifications in a North Atlantic pelagic longline fishery: A multiyear study	4	5	5	5	0	0	0.0	0					
+P05	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	5	6	6	9	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p7.s3.c1.capture"", ""p18.s1.c1.capture"", ""p20.s2.c1.capture""]}"	explicit conflict on taxon (M8 penalty)
+P05	PMC12650498	A Comparative Machine Learning Study Identifies Light Gradient Boosting Machine (LightGBM) as the Optimal Model for Unve	6	1	1	1	1	1	0.7	0	2. Materials and Methods / 2.1. Data Processing / 2.1.3. Data Preprocessing	To analyze the relationship between catch per unit effort (CPUE) of Thunnus albacares and environmental variables, a comprehensive integration of multi-source datasets was first carried out.	explicit;linked-section		support kept
+P05	PMC8434810	High bycatch rates of manta and devil rays in the “small-scale” artisanal fisheries of Sri Lanka	7	7	7	6	0	0	0.0	0					
+P05	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	8	8	8	7	0	0	0.0	0					
+P05	PMC9404817	Assessment of the Impact on 20 Pelagic Fish Species by the Taiwanese Small-Scale Longline Fishery in the Western North P	9	9	9	8	0	0	0.0	0					
+P05	PMC12772164	Fishing fleets as ecosystem sentinels	14	14	14	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p10.s1.c1.capture"", ""p26.s3.c1.capture""]}"	explicit conflict on taxon (M8 penalty)
+P05	PMC11781265	A novel ddPCR™ assay for eDNA detection and quantification of Greater Amberjack Seriola dumerilli and three congeners in	15	15	15	14	0	0	0.0	0					
+P05	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	16	16	16	15	0	0	0.0	0					
+P05	PMC11213293	Characterization of small-scale net fisheries off the coast of Guyana	17	17	17	16	0	0	0.0	0					
+P05	PMC9385011	Social-ecological vulnerability of fishing communities to climate change: A U.S. West Coast case study	18	18	18	17	0	0	0.0	0					
+P05	PMC12065761	The UK’s expanding global reach for seafood over 120-years	19	19	19	18	0	0	0.0	0					
+P05	PMC9303942	Managing fisheries for maximum nutrient yield	20	20	20	19	0	0	0.0	0					
+P05	PMC9701775	Species traits determined different responses to “zero-growth” policy in China’s marine fisheries	21	21	21	20	0	0	0.0	0					
+P05	PMC10289425	Evaluation of the influence of correcting for gillnet selectivity on the estimation of population parameters	22	22	22	21	0	0	0.0	0					
+P05	PMC7846765	Evidence that spillover from Marine Protected Areas benefits the spiny lobster (Panulirus interruptus) fishery in southe	23	23	23	22	0	0	0.0	0					
+P05	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	24	24	24	23	0	0	0.0	0					
+P05	PMC12099616	Sequential Bioprocesses for Biovalorization of Shrimp Pond Sludge by Hydrolytic Enzymes-Producing Bacterial Consortia an	25	25	25	24	0	0	0.0	0					
+P05	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	26	26	26	25	0	0	0.0	0					
+P05	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	27	27	27	26	0	0	0.0	0					
+P05	PMC11537064	Integrating short- and full-length 16S rRNA gene sequencing to elucidate microbiome profiles in Pacific white shrimp (Li	28	28	28	27	0	0	0.0	0					
+P05	PMC12561879	Effects of Water Temperature on Growth, Hematological Measurements and Stress-Related Gene Expression of Atlantic Salmon	29	29	29	28	0	0	0.0	0					
+P05	PMC12717467	Field Evidence of Endogenous Vitamin D Synthesis in Atlantic Salmon Induced by Natural Sunlight	30	30	30	29	0	0	0.0	0					
+P05	PMC12586779	Limited inbreeding avoidance at the gamete level despite inbreeding depression in Atlantic salmon (Salmo salar)	31	31	31	30	0	0	0.0	0					
+P05	PMC12029335	Prokaryotic Communities Vary with Cultivation Modes of Shrimp (Litopenaeus vannamei)	32	32	32	31	0	0	0.0	0					
+P06	PMC12650498	A Comparative Machine Learning Study Identifies Light Gradient Boosting Machine (LightGBM) as the Optimal Model for Unve	8	8	8	29	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_albacares""], ""events"": [""p10.s1.c1.capture"", ""p17.s1.c1.capture"", ""p22.s1.c1.capture"", ""p41.s3.c1.capture""]}"	explicit conflict on taxon (M8 penalty)
+P06	PMC12717467	Field Evidence of Endogenous Vitamin D Synthesis in Atlantic Salmon Induced by Natural Sunlight	9	9	9	8	0	0	0.0	0					
+P06	PMC11781265	A novel ddPCR™ assay for eDNA detection and quantification of Greater Amberjack Seriola dumerilli and three congeners in	10	10	10	9	0	0	0.0	0					
+P06	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	11	11	11	10	0	0	0.0	0					
+P06	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	12	12	12	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.capture""]}"	explicit conflict on taxon (M8 penalty)
+P06	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	13	13	13	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_albacares"", ""thunnus_obesus""], ""events"": [""p10.s2.c1.capture.thunnus_obesus"", ""p10.s2.c1.capture.thunnus_albacares"", ""p13.s2.c1.capture"", ""p13.s3.c1.capture"", ""p13.s4.c1.capture.thunnus_obesus""]}"	explicit conflict on taxon (M8 penalty)
+P06	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	14	14	14	11	0	0	0.0	0					
+P06	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	15	15	15	12	0	0	0.0	0					
+P06	PMC12561879	Effects of Water Temperature on Growth, Hematological Measurements and Stress-Related Gene Expression of Atlantic Salmon	16	16	16	13	0	0	0.0	0					
+P06	PMC12586779	Limited inbreeding avoidance at the gamete level despite inbreeding depression in Atlantic salmon (Salmo salar)	17	17	17	14	0	0	0.0	0					
+P06	PMC12065761	The UK’s expanding global reach for seafood over 120-years	18	18	18	15	0	0	0.0	0					
+P06	PMC8434810	High bycatch rates of manta and devil rays in the “small-scale” artisanal fisheries of Sri Lanka	19	19	19	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_albacares""], ""events"": [""p34.s2.c1.capture""]}"	explicit conflict on taxon (M8 penalty)
+P06	PMC11213293	Characterization of small-scale net fisheries off the coast of Guyana	20	20	20	16	0	0	0.0	0					
+P06	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	21	21	21	17	0	0	0.0	0					
+P06	PMC11773075	Multispecies fisheries management of the Sultanate of Oman using bioeconomic model	22	22	22	18	0	0	0.0	0					
+P06	PMC12029335	Prokaryotic Communities Vary with Cultivation Modes of Shrimp (Litopenaeus vannamei)	23	23	23	19	0	0	0.0	0					
+P06	PMC9701775	Species traits determined different responses to “zero-growth” policy in China’s marine fisheries	24	24	24	20	0	0	0.0	0					
+P06	PMC9303942	Managing fisheries for maximum nutrient yield	25	25	25	21	0	0	0.0	0					
+P06	PMC7846765	Evidence that spillover from Marine Protected Areas benefits the spiny lobster (Panulirus interruptus) fishery in southe	26	26	26	22	0	0	0.0	0					
+P06	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	27	27	27	23	0	0	0.0	0					
+P06	PMC11156307	Future redistribution of fishery resources suggests biological and economic trade-offs according to the severity of the 	28	28	28	24	0	0	0.0	0					
+P06	PMC11537064	Integrating short- and full-length 16S rRNA gene sequencing to elucidate microbiome profiles in Pacific white shrimp (Li	29	29	29	25	0	0	0.0	0					
+P06	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	30	30	30	26	0	0	0.0	0					
+P06	PMC12099616	Sequential Bioprocesses for Biovalorization of Shrimp Pond Sludge by Hydrolytic Enzymes-Producing Bacterial Consortia an	31	31	31	27	0	0	0.0	0					
+P06	PMC10289425	Evaluation of the influence of correcting for gillnet selectivity on the estimation of population parameters	32	32	32	28	0	0	0.0	0					
+P07	PMC12586779	Limited inbreeding avoidance at the gamete level despite inbreeding depression in Atlantic salmon (Salmo salar)	1	3	3	3	0	0	0.0	0					
+P07	PMC12717467	Field Evidence of Endogenous Vitamin D Synthesis in Atlantic Salmon Induced by Natural Sunlight	2	1	1	1	1	1	1.0	0	2. Methodology / 2.1. Fish Samples	Plasma samples from Atlantic salmon (Salmo salar) were collected from 15 different fish farms in Norway.	explicit		support kept
+P07	PMC12779985	Triploid Atlantic salmon are physiologically disadvantaged at larger body sizes	3	2	2	2	1	1	1.0	0	Methods / Respirometry setup and protocol	In total 15 diploid and 15 triploid Atlantic salmon were measured individually in the respirometry setup.	explicit		support kept
+P07	PMC11940833	Seafood Labeling in Croatia: Molecular Evidence and Regulatory Insights	8	8	8	30	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_obesus""], ""events"": [""p16.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P07	PMC11781265	A novel ddPCR™ assay for eDNA detection and quantification of Greater Amberjack Seriola dumerilli and three congeners in	9	9	9	8	0	0	0.0	0					
+P07	PMC11213293	Characterization of small-scale net fisheries off the coast of Guyana	10	10	10	9	0	0	0.0	0					
+P07	PMC9929080	Adjusting time-of-day and depth of fishing provides an economically viable solution to seabird bycatch in an albacore tu	11	11	11	31	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""thunnus_alalunga""], ""events"": [""p18.s1.c1.observation"", ""p20.s2.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P07	PMC8434810	High bycatch rates of manta and devil rays in the “small-scale” artisanal fisheries of Sri Lanka	12	12	12	10	0	0	0.0	0					
+P07	PMC11537064	Integrating short- and full-length 16S rRNA gene sequencing to elucidate microbiome profiles in Pacific white shrimp (Li	13	13	13	11	0	0	0.0	0					
+P07	PMC10977886	Exploring odontocete depredation rates in a pelagic longline fishery	14	14	14	12	0	0	0.0	0					
+P07	PMC9065011	Indigenous oyster fisheries persisted for millennia and should inform future management	15	15	15	13	0	0	0.0	0					
+P07	PMC12065761	The UK’s expanding global reach for seafood over 120-years	16	16	16	14	0	0	0.0	0					
+P07	PMC9404817	Assessment of the Impact on 20 Pelagic Fish Species by the Taiwanese Small-Scale Longline Fishery in the Western North P	17	17	17	15	0	0	0.0	0					
+P07	PMC8321119	Tuna behaviour at anchored FADs inferred from Local Ecological Knowledge (LEK) of pole-and-line tuna fishers in the Mald	18	18	18	16	0	0	0.0	0					
+P07	PMC11773075	Multispecies fisheries management of the Sultanate of Oman using bioeconomic model	19	19	19	17	0	0	0.0	0					
+P07	PMC9295801	Trade and foreign fishing mediate global marine nutrient supply	20	20	20	18	0	0	0.0	0					
+P07	PMC12650498	A Comparative Machine Learning Study Identifies Light Gradient Boosting Machine (LightGBM) as the Optimal Model for Unve	21	21	21	19	0	0	0.0	0					
+P07	PMC12029335	Prokaryotic Communities Vary with Cultivation Modes of Shrimp (Litopenaeus vannamei)	22	22	22	20	0	0	0.0	0					
+P07	PMC12099616	Sequential Bioprocesses for Biovalorization of Shrimp Pond Sludge by Hydrolytic Enzymes-Producing Bacterial Consortia an	23	23	23	21	0	0	0.0	0					
+P07	PMC12772164	Fishing fleets as ecosystem sentinels	24	24	24	22	0	0	0.0	0					
+P07	PMC10586631	Effects of gear modifications in a North Atlantic pelagic longline fishery: A multiyear study	25	25	25	23	0	0	0.0	0					
+P07	PMC9303942	Managing fisheries for maximum nutrient yield	26	26	26	24	0	0	0.0	0					
+P07	PMC10587284	How technical change has boosted fish aggregation device productivity in the Indian Ocean tuna fishery	27	27	27	32	0	0	0.0	1				"{""kind"": ""conflict"", ""role"": ""taxon"", ""values"": [""katsuwonus_pelamis""], ""events"": [""p28.s4.c1.observation""]}"	explicit conflict on taxon (M8 penalty)
+P07	PMC9385011	Social-ecological vulnerability of fishing communities to climate change: A U.S. West Coast case study	28	28	28	25	0	0	0.0	0					
+P07	PMC11156284	High resolution assessment of commercial fisheries activity along the US West Coast using Vessel Monitoring System data 	29	29	29	26	0	0	0.0	0					
+P07	PMC7846765	Evidence that spillover from Marine Protected Areas benefits the spiny lobster (Panulirus interruptus) fishery in southe	30	30	30	27	0	0	0.0	0					
+P07	PMC9701775	Species traits determined different responses to “zero-growth” policy in China’s marine fisheries	31	31	31	28	0	0	0.0	0					
+P07	PMC11156307	Future redistribution of fishery resources suggests biological and economic trade-offs according to the severity of the 	32	32	32	29	0	0	0.0	0					

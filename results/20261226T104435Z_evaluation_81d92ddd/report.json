@@ -1,0 +1,412 @@
+{
+  "label": "r11-main:consensus",
+  "excluded_questions": [
+    "N25",
+    "N26",
+    "N27",
+    "N30",
+    "N35",
+    "N36",
+    "N39",
+    "N40"
+  ],
+  "evaluation": "20261226T104435Z_evaluation_81d92ddd",
+  "run": "20261226T001547Z_rank_merged_109d9ccf",
+  "qrels": "/kaggle/working/INFORMATICA_MarineIR/results/20261226T070508Z_judge_4037f110/qrels_consensus.tsv",
+  "selected_weight": 0.0,
+  "selected_mu": 0.0,
+  "systems": {
+    "M1": {
+      "test_ndcg10": 0.4175,
+      "all_ndcg10": 0.4236
+    },
+    "M2": {
+      "test_ndcg10": 0.4415,
+      "all_ndcg10": 0.4664
+    },
+    "M3": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M4": {
+      "test_ndcg10": 0.5589,
+      "all_ndcg10": 0.5426
+    },
+    "M5": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M6": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M7": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M8": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M9": {
+      "test_ndcg10": 0.6155,
+      "all_ndcg10": 0.6343
+    },
+    "M6h": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M7h": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M8h": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M9ev": {
+      "test_ndcg10": 0.6155,
+      "all_ndcg10": 0.6343
+    },
+    "M7geo": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M7tax": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M8bin": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    },
+    "M8nopen": {
+      "test_ndcg10": 0.5376,
+      "all_ndcg10": 0.515
+    }
+  },
+  "contrasts_test": [
+    {
+      "comparison": "M7-M6",
+      "role": "primary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M6-M5",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M5-M3",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M8-M7",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M8-M3",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M7-M3",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M4-M3",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.021342628310404965",
+      "ci95_low": "-0.03487720977974155",
+      "ci95_high": "0.0795558276587586",
+      "wilcoxon_p": "0.9453125",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M7tax-M6",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M7geo-M6",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M3-M1",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.12004085707300055",
+      "ci95_low": "-0.0035516224219396438",
+      "ci95_high": "0.25637890883345843",
+      "wilcoxon_p": "0.25",
+      "holm_p": "0.75"
+    },
+    {
+      "comparison": "M3-M2",
+      "role": "secondary",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.096022784325926",
+      "ci95_low": "-0.15666576135479038",
+      "ci95_high": "0.37513234081258207",
+      "wilcoxon_p": "1.0",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M9-M3",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.07796358543957672",
+      "ci95_low": "-0.06498343643447917",
+      "ci95_high": "0.2177398393411066",
+      "wilcoxon_p": "0.25",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M7-M9",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "-0.07796358543957672",
+      "ci95_low": "-0.2178764163281255",
+      "ci95_high": "0.06476381240181282",
+      "wilcoxon_p": "0.25",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M9ev-M9",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M7h-M6h",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M7h-M7",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M6h-M6",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M8h-M3",
+      "role": "exploratory",
+      "queries": "17",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    }
+  ],
+  "eligible": {
+    "test": {
+      "queries": 7,
+      "families": 7,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "all": {
+      "queries": 16,
+      "families": 14,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "test_M7h_M6h": {
+      "queries": 7,
+      "families": 7,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "all_M7h_M6h": {
+      "queries": 16,
+      "families": 14,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    }
+  },
+  "all_questions": {
+    "M7-M6": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "M7-M3": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "M8-M3": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "M9-M3": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.1279,
+      "ci95": [
+        0.0297,
+        0.2254
+      ],
+      "nonzero": 28
+    },
+    "M7-M9": {
+      "queries": 32,
+      "families": 17,
+      "delta": -0.1279,
+      "ci95": [
+        -0.2254,
+        -0.0297
+      ],
+      "nonzero": 28
+    },
+    "M9ev-M9": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "M7h-M7": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    },
+    "M8h-M3": {
+      "queries": 32,
+      "families": 17,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "nonzero": 0
+    }
+  }
+}

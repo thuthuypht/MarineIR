@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "salmon": {"doi": "10.3389/faquc.2026.1813389", "locators": {
+      "S1": "Methods 2.1, Site and fish information, first paragraph. The sea cage is at Gudmundset in Norway. Juvenile Atlantic salmon came from Hjelvik Settefisk.",
+      "S2": "Methods 2.2, Study design, first paragraph. The authors monitored health indicators and size at four depths in the sea cage.",
+      "S3": "Title and Methods 2.1 identify the study fish as Atlantic salmon (Salmo salar)."
+    }},
+    "tuna": {"doi": "10.1111/fme.12749", "locators": {
+      "T1": "Methods 2.1, Study area and data preparation, first paragraph. The Spanish tropical purse-seine fleet operated in the western Indian Ocean and landed its catch at Port Victoria in Seychelles.",
+      "T2": "Introduction, species listed in the opening paragraph, and Results, Table 1. The reported landings include yellowfin tuna (Thunnus albacares). Catch grounds are reported at fleet/area resolution."
+    }}
+  },
+  "taxonomy_source": "Salmo salar (WoRMS AphiaID 127186). The OBIS record https://obis.org/taxon/127186 lists the chain Salmo salar, Salmo, Salmonidae. The following compact keys denote taxa.",
+  "parents": {"salmo_salar": "salmo", "salmo": "salmonidae"},
+  "events": {
+    "salmon": [
+      {"id": "salmon-observation", "evidence": ["S1", "S2", "S3"], "roles": {"event_type": "health_observation", "taxon": "salmo_salar", "observed_at": "gudmundset"}},
+      {"id": "salmon-transfer", "evidence": ["S1"], "roles": {"event_type": "transfer", "taxon": "salmo_salar", "origin": "hjelvik_settefisk", "destination": "gudmundset"}}
+    ],
+    "tuna": [
+      {"id": "tuna-fleet-capture", "evidence": ["T1", "T2"], "roles": {"event_type": "capture", "taxon": "thunnus_albacares", "gear": "purse_seine", "fished_in": "western_indian_ocean"}},
+      {"id": "tuna-fleet-landing", "evidence": ["T1", "T2"], "roles": {"event_type": "landing", "taxon": "thunnus_albacares", "landed_at": "port_victoria"}}
+    ]
+  },
+  "queries": [
+    {"id": "S1", "doc": "salmon", "label": "Health of Atlantic salmon at Gudmundset", "roles": {"event_type": "health_observation", "taxon": "salmo_salar", "observed_at": "gudmundset"}, "expected": [1,1,1]},
+    {"id": "S2", "doc": "salmon", "label": "Health of Atlantic salmon at Hjelvik", "roles": {"event_type": "health_observation", "taxon": "salmo_salar", "observed_at": "hjelvik_settefisk"}, "expected": [1,0,0]},
+    {"id": "S3", "doc": "salmon", "label": "Health of a salmonid at Gudmundset", "roles": {"event_type": "health_observation", "taxon": "salmonidae", "observed_at": "gudmundset"}, "expected": [0,0,1]},
+    {"id": "T1", "doc": "tuna", "label": "Yellowfin purse-seine catch in the western Indian Ocean", "roles": {"event_type": "capture", "taxon": "thunnus_albacares", "gear": "purse_seine", "fished_in": "western_indian_ocean"}, "expected": [1,1,1]},
+    {"id": "T2", "doc": "tuna", "label": "Yellowfin purse-seine catch at Port Victoria", "roles": {"event_type": "capture", "taxon": "thunnus_albacares", "gear": "purse_seine", "fished_in": "port_victoria"}, "expected": [1,0,0]},
+    {"id": "T3", "doc": "tuna", "label": "Yellowfin landings at Port Victoria", "roles": {"event_type": "landing", "taxon": "thunnus_albacares", "landed_at": "port_victoria"}, "expected": [1,1,1]}
+  ]
+}

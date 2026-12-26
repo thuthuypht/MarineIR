@@ -1,0 +1,9 @@
+qid	family	split	kind	query	constraints_json
+P01	salmon-rearing	engineering	engineering	Which studies measured growth of Atlantic salmon reared in tanks?	{"event_type":"observation","taxon":"salmo_salar","system":"tank"}
+P02	salmon-rearing	engineering	engineering	Which studies measured growth of salmonids reared in tanks?	{"event_type":"observation","taxon":"salmonidae","system":"tank"}
+P03	shrimp-observation	engineering	engineering	Which experiments sampled whiteleg shrimp in aquaculture ponds?	{"event_type":"observation","taxon":"whiteleg_shrimp","system":"pond"}
+P04	shrimp-observation	engineering	engineering	Which experiments sampled penaeid shrimp?	{"event_type":"observation","taxon":"penaeidae"}
+P05	tuna-catch	engineering	engineering	Which yellowfin tuna were caught with longline gear?	{"event_type":"capture","taxon":"thunnus_albacares","gear":"longline"}
+P06	tuna-catch	engineering	engineering	Which articles report albacore caught in the Atlantic Ocean?	{"event_type":"capture","taxon":"thunnus_alalunga","fished_in":"atlantic"}
+P07	salmonid-observations	engineering	engineering	Which articles sampled members of the salmonid family?	{"event_type":"observation","taxon":"salmonidae"}
+P08	general	engineering	engineering	What methods are used to estimate the effects of fishing pressure on marine resources?	{}

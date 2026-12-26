@@ -1,0 +1,21 @@
+seed 2027, offset 5
+F01	shrimp	train
+F02	shrimp	test
+F03	shrimp	train
+F04	shrimp	train
+F05	shrimp	test
+F06	shrimp	test
+F07	shrimp	dev
+F08	salmon	test
+F09	salmon	train
+F10	salmon	test
+F11	salmon	train
+F12	salmon	test
+F13	salmon	dev
+F14	tuna	dev
+F15	tuna	test
+F16	tuna	test
+F17	capture	test
+F18	capture	train
+F19	general	dev
+F20	general	test

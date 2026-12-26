@@ -1,0 +1,36 @@
+{
+  "run": "20261217T050116Z_rank_torch_b5cc8858",
+  "corpus": "pmc498_accd9e_cf6ccbb7",
+  "articles": 60,
+  "units": 947,
+  "split_counts": {
+    "train": 595,
+    "test": 232,
+    "dev": 120
+  },
+  "labels": [
+    "none",
+    "observation:taxon",
+    "observation:observed_at",
+    "observation:system",
+    "observation:quantity",
+    "rearing:taxon",
+    "rearing:reared_at",
+    "rearing:system",
+    "transfer:taxon",
+    "transfer:origin",
+    "transfer:destination",
+    "transfer:system",
+    "capture:taxon",
+    "capture:target_taxon",
+    "capture:gear",
+    "capture:fished_in",
+    "capture_intent:target_taxon",
+    "capture_intent:gear",
+    "capture_intent:fished_in",
+    "landing:taxon",
+    "landing:landed_at",
+    "landing:gear"
+  ],
+  "instructions": "Role annotation sheets and role-aware P/R/F1 for event extractors (rules or learned).\n\nUnit = one ontology mention in one Methods/Results sentence. Split by ARTICLE (train/dev/test) so that\na classifier never sees sentences of a held-out paper. Experts fill gold_label using EVENT:ROLE labels,\nfor example capture:taxon, capture:fished_in, landing:landed_at, observation:observed_at,\nrearing:system, transfer:origin, capture_intent:target_taxon, or 'none' (mention is not a participant),\nplus gold_negated (yes/no) and, for linked sentences, link_correct (yes/no/unknown).\n"
+}

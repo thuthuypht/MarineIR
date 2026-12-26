@@ -1,0 +1,14 @@
+{
+  "run": "20261225T182350Z_rank_llm_3a6186ca",
+  "units": "/kaggle/working/INFORMATICA_MarineIR/results/20261225T190841Z_role_units_bb1e6abb/role_annotation.csv",
+  "pred": "/kaggle/working/INFORMATICA_MarineIR/results/20261225T195838Z_role_combined_4e59aeec/hybrid_ensemble/all/predictions_extra.csv",
+  "kept_rule_or_none": 10505,
+  "classifier_roles": 7945,
+  "duplicate_role_in_sentence": 1799,
+  "classifier_events": 6400,
+  "roles_added_to_rule_events": 48,
+  "rule_events": 3723,
+  "events_total": 10123,
+  "docs_with_events_rules": 428,
+  "docs_with_events_hybrid": 455
+}

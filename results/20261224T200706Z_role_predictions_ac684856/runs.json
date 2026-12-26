@@ -1,0 +1,17 @@
+{
+  "name": "design",
+  "runs": [
+    "20261224T194141Z_role_classifier_3a198022",
+    "20261224T194638Z_role_classifier_905f12d3",
+    "20261224T195530Z_role_classifier_a2900228",
+    "20261224T200240Z_role_classifier_9b111d6f",
+    "20261224T200701Z_role_classifier_32a2b2f9"
+  ],
+  "columns": [
+    "seed13",
+    "seed21",
+    "seed42",
+    "seed77",
+    "seed2026"
+  ]
+}

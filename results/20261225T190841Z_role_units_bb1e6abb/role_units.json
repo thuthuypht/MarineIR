@@ -1,0 +1,17 @@
+{
+  "run": "20261225T182350Z_rank_llm_3a6186ca",
+  "documents": 498,
+  "units": 20249,
+  "units_with_rule_role": 3400,
+  "by_type": {
+    "taxon": 13872,
+    "place": 2905,
+    "gear": 357,
+    "system": 3115
+  },
+  "skipped": {
+    "generic_ambiguous": 3911,
+    "generic_multi_species": 127,
+    "generic_no_taxon_in_scope": 2119
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "events": 315,
+  "documents_with_events": 27,
+  "by_type": {
+    "capture": 100,
+    "observation": 111,
+    "capture_intent": 17,
+    "rearing": 33,
+    "landing": 43,
+    "transfer": 9,
+    "observation (negated)": 1,
+    "capture (negated)": 1
+  },
+  "assertions_by_source": {
+    "explicit": 198,
+    "linked-section": 85,
+    "coordinated": 40,
+    "linked-paragraph": 36,
+    "linked-document": 24
+  },
+  "events_by_stratum": {
+    "capture": 103,
+    "tuna": 114,
+    "shrimp": 18,
+    "salmon": 80
+  },
+  "diagnostics": {
+    "sentences": 3838,
+    "hedged": 92,
+    "negated_triggers": 18,
+    "unresolved_links": 80,
+    "linked": 145,
+    "intent_only": 67
+  }
+}

@@ -1,0 +1,1739 @@
+{
+ "schema": 2,
+ "version": "2026-12-v2.1",
+ "sources": {
+  "worms": {
+   "title": "World Register of Marine Species (WoRMS)",
+   "url": "https://www.marinespecies.org/",
+   "doi": "10.14284/170"
+  },
+  "obis": {
+   "title": "OBIS taxon pages (WoRMS classification)",
+   "url": "https://obis.org/"
+  },
+  "fao_areas": {
+   "title": "FAO Major Fishing Areas for statistical purposes",
+   "url": "https://www.fao.org/fishery/docs/maps/Default.htm"
+  },
+  "marineregions": {
+   "title": "Marine Regions gazetteer",
+   "url": "https://marineregions.org/"
+  },
+  "isscfg": {
+   "title": "ISSCFG rev.1 (2016) fishing gear classification, FAO CWP",
+   "url": null
+  },
+  "curated": {
+   "title": "Project curators (requires expert confirmation)",
+   "url": null
+  }
+ },
+ "taxa": {
+  "salmonidae": {
+   "rank": "family",
+   "accepted": "Salmonidae",
+   "names": [
+    "salmonid",
+    "salmonids",
+    "Salmonidae",
+    "salmonid fish",
+    "salmonid fishes"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "salmo": {
+   "rank": "genus",
+   "accepted": "Salmo",
+   "names": [
+    "Salmo"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "salmo_salar": {
+   "rank": "species",
+   "accepted": "Salmo salar",
+   "names": [
+    "Atlantic salmon",
+    "Salmo salar"
+   ],
+   "synonyms": [],
+   "aphia_id": 127186
+  },
+  "salmo_trutta": {
+   "rank": "species",
+   "accepted": "Salmo trutta",
+   "names": [
+    "brown trout",
+    "sea trout",
+    "Salmo trutta"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus": {
+   "rank": "genus",
+   "accepted": "Oncorhynchus",
+   "names": [
+    "Oncorhynchus",
+    "Pacific salmon",
+    "Pacific salmonids"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus_mykiss": {
+   "rank": "species",
+   "accepted": "Oncorhynchus mykiss",
+   "names": [
+    "rainbow trout",
+    "steelhead",
+    "steelhead trout",
+    "Oncorhynchus mykiss"
+   ],
+   "synonyms": [
+    "Salmo gairdneri"
+   ],
+   "aphia_id": null
+  },
+  "oncorhynchus_kisutch": {
+   "rank": "species",
+   "accepted": "Oncorhynchus kisutch",
+   "names": [
+    "coho salmon",
+    "Oncorhynchus kisutch"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus_tshawytscha": {
+   "rank": "species",
+   "accepted": "Oncorhynchus tshawytscha",
+   "names": [
+    "Chinook salmon",
+    "Oncorhynchus tshawytscha"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus_nerka": {
+   "rank": "species",
+   "accepted": "Oncorhynchus nerka",
+   "names": [
+    "sockeye salmon",
+    "Oncorhynchus nerka"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus_keta": {
+   "rank": "species",
+   "accepted": "Oncorhynchus keta",
+   "names": [
+    "chum salmon",
+    "Oncorhynchus keta"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "oncorhynchus_gorbuscha": {
+   "rank": "species",
+   "accepted": "Oncorhynchus gorbuscha",
+   "names": [
+    "pink salmon",
+    "Oncorhynchus gorbuscha"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "salvelinus": {
+   "rank": "genus",
+   "accepted": "Salvelinus",
+   "names": [
+    "Salvelinus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "salvelinus_alpinus": {
+   "rank": "species",
+   "accepted": "Salvelinus alpinus",
+   "names": [
+    "Arctic charr",
+    "Arctic char",
+    "Salvelinus alpinus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "scombridae": {
+   "rank": "family",
+   "accepted": "Scombridae",
+   "names": [
+    "scombrid",
+    "scombrids",
+    "Scombridae"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus": {
+   "rank": "genus",
+   "accepted": "Thunnus",
+   "names": [
+    "Thunnus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_albacares": {
+   "rank": "species",
+   "accepted": "Thunnus albacares",
+   "names": [
+    "yellowfin tuna",
+    "yellowfin",
+    "Thunnus albacares"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_obesus": {
+   "rank": "species",
+   "accepted": "Thunnus obesus",
+   "names": [
+    "bigeye tuna",
+    "Thunnus obesus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_alalunga": {
+   "rank": "species",
+   "accepted": "Thunnus alalunga",
+   "names": [
+    "albacore",
+    "albacore tuna",
+    "Thunnus alalunga"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_thynnus": {
+   "rank": "species",
+   "accepted": "Thunnus thynnus",
+   "names": [
+    "Atlantic bluefin tuna",
+    "Thunnus thynnus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_maccoyii": {
+   "rank": "species",
+   "accepted": "Thunnus maccoyii",
+   "names": [
+    "southern bluefin tuna",
+    "Thunnus maccoyii"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "thunnus_orientalis": {
+   "rank": "species",
+   "accepted": "Thunnus orientalis",
+   "names": [
+    "Pacific bluefin tuna",
+    "Thunnus orientalis"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "katsuwonus": {
+   "rank": "genus",
+   "accepted": "Katsuwonus",
+   "names": [
+    "Katsuwonus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "katsuwonus_pelamis": {
+   "rank": "species",
+   "accepted": "Katsuwonus pelamis",
+   "names": [
+    "skipjack tuna",
+    "skipjack",
+    "Katsuwonus pelamis"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "rastrelliger_kanagurta": {
+   "rank": "species",
+   "accepted": "Rastrelliger kanagurta",
+   "names": [
+    "Indian mackerel",
+    "Rastrelliger kanagurta"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "scomberomorus_commerson": {
+   "rank": "species",
+   "accepted": "Scomberomorus commerson",
+   "names": [
+    "narrow-barred Spanish mackerel",
+    "Scomberomorus commerson"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "xiphias_gladius": {
+   "rank": "species",
+   "accepted": "Xiphias gladius",
+   "names": [
+    "swordfish",
+    "Xiphias gladius"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "istiophoridae": {
+   "rank": "family",
+   "accepted": "Istiophoridae",
+   "names": [
+    "billfishes",
+    "marlins",
+    "Istiophoridae"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "kajikia_audax": {
+   "rank": "species",
+   "accepted": "Kajikia audax",
+   "names": [
+    "striped marlin",
+    "Kajikia audax"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "istiophorus_platypterus": {
+   "rank": "species",
+   "accepted": "Istiophorus platypterus",
+   "names": [
+    "sailfish",
+    "Istiophorus platypterus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "coryphaena_hippurus": {
+   "rank": "species",
+   "accepted": "Coryphaena hippurus",
+   "names": [
+    "dolphinfish",
+    "mahi-mahi",
+    "mahi mahi",
+    "Coryphaena hippurus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "isurus_oxyrinchus": {
+   "rank": "species",
+   "accepted": "Isurus oxyrinchus",
+   "names": [
+    "shortfin mako",
+    "shortfin mako shark",
+    "Isurus oxyrinchus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "mobula_birostris": {
+   "rank": "species",
+   "accepted": "Mobula birostris",
+   "names": [
+    "giant manta ray",
+    "oceanic manta ray",
+    "Mobula birostris"
+   ],
+   "synonyms": [
+    "Manta birostris"
+   ],
+   "aphia_id": null
+  },
+  "seriola": {
+   "rank": "genus",
+   "accepted": "Seriola",
+   "names": [
+    "Seriola"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "seriola_dumerili": {
+   "rank": "species",
+   "accepted": "Seriola dumerili",
+   "names": [
+    "greater amberjack",
+    "Seriola dumerili"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "seriola_rivoliana": {
+   "rank": "species",
+   "accepted": "Seriola rivoliana",
+   "names": [
+    "almaco jack",
+    "Seriola rivoliana"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "sardinella_longiceps": {
+   "rank": "species",
+   "accepted": "Sardinella longiceps",
+   "names": [
+    "Indian oil sardine",
+    "Sardinella longiceps"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "decapoda": {
+   "rank": "order",
+   "accepted": "Decapoda",
+   "names": [
+    "decapods",
+    "decapod crustaceans",
+    "Decapoda"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "penaeidae": {
+   "rank": "family",
+   "accepted": "Penaeidae",
+   "names": [
+    "penaeid",
+    "penaeids",
+    "penaeid shrimp",
+    "penaeid shrimps",
+    "Penaeidae"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "penaeus": {
+   "rank": "genus",
+   "accepted": "Penaeus",
+   "names": [
+    "Penaeus"
+   ],
+   "synonyms": [
+    "Litopenaeus",
+    "Fenneropenaeus",
+    "Marsupenaeus"
+   ],
+   "aphia_id": null
+  },
+  "whiteleg_shrimp": {
+   "rank": "species",
+   "accepted": "Penaeus vannamei",
+   "names": [
+    "whiteleg shrimp",
+    "white-leg shrimp",
+    "Pacific white shrimp",
+    "Penaeus vannamei",
+    "Penaeus (Litopenaeus) vannamei"
+   ],
+   "synonyms": [
+    "Litopenaeus vannamei"
+   ],
+   "aphia_id": 377748
+  },
+  "penaeus_monodon": {
+   "rank": "species",
+   "accepted": "Penaeus monodon",
+   "names": [
+    "black tiger shrimp",
+    "giant tiger prawn",
+    "Penaeus monodon"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "penaeus_japonicus": {
+   "rank": "species",
+   "accepted": "Penaeus japonicus",
+   "names": [
+    "kuruma prawn",
+    "kuruma shrimp",
+    "Penaeus japonicus"
+   ],
+   "synonyms": [
+    "Marsupenaeus japonicus"
+   ],
+   "aphia_id": null
+  },
+  "penaeus_chinensis": {
+   "rank": "species",
+   "accepted": "Penaeus chinensis",
+   "names": [
+    "fleshy prawn",
+    "Chinese white shrimp",
+    "Penaeus chinensis"
+   ],
+   "synonyms": [
+    "Fenneropenaeus chinensis"
+   ],
+   "aphia_id": null
+  },
+  "xiphopenaeus_kroyeri": {
+   "rank": "species",
+   "accepted": "Xiphopenaeus kroyeri",
+   "names": [
+    "Atlantic seabob",
+    "seabob shrimp",
+    "Xiphopenaeus kroyeri"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "macrobrachium_rosenbergii": {
+   "rank": "species",
+   "accepted": "Macrobrachium rosenbergii",
+   "names": [
+    "giant freshwater prawn",
+    "giant river prawn",
+    "Macrobrachium rosenbergii"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "palinuridae": {
+   "rank": "family",
+   "accepted": "Palinuridae",
+   "names": [
+    "spiny lobsters",
+    "spiny lobster",
+    "Palinuridae"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "panulirus_interruptus": {
+   "rank": "species",
+   "accepted": "Panulirus interruptus",
+   "names": [
+    "California spiny lobster",
+    "Panulirus interruptus"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "ostreidae": {
+   "rank": "family",
+   "accepted": "Ostreidae",
+   "names": [
+    "oysters",
+    "Ostreidae"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  },
+  "ostrea_lurida": {
+   "rank": "species",
+   "accepted": "Ostrea lurida",
+   "names": [
+    "Olympia oyster",
+    "Ostrea lurida"
+   ],
+   "synonyms": [],
+   "aphia_id": null
+  }
+ },
+ "generic_taxa": {
+  "salmon": "salmonidae",
+  "trout": "salmonidae",
+  "charr": "salvelinus",
+  "tuna": "scombridae",
+  "tunas": "scombridae",
+  "shrimp": "decapoda",
+  "shrimps": "decapoda",
+  "prawn": "decapoda",
+  "prawns": "decapoda",
+  "lobster": "decapoda",
+  "lobsters": "decapoda",
+  "oyster": "ostreidae",
+  "amberjack": "seriola"
+ },
+ "anaphors": [
+  "fish",
+  "fishes",
+  "individuals",
+  "animals",
+  "specimens",
+  "juveniles",
+  "smolts",
+  "post-smolts",
+  "postsmolts",
+  "parr",
+  "fry",
+  "fingerlings",
+  "larvae",
+  "postlarvae",
+  "post-larvae",
+  "broodstock",
+  "brood fish",
+  "broodfish",
+  "breeders",
+  "spawners",
+  "males",
+  "females",
+  "eggs",
+  "embryos",
+  "alevins",
+  "offspring",
+  "progeny",
+  "the species",
+  "this species",
+  "catches"
+ ],
+ "regions": {
+  "indian": {
+   "type": "ocean",
+   "names": [
+    "Indian Ocean"
+   ],
+   "mrgid": null
+  },
+  "atlantic": {
+   "type": "ocean",
+   "names": [
+    "Atlantic Ocean"
+   ],
+   "mrgid": null
+  },
+  "pacific": {
+   "type": "ocean",
+   "names": [
+    "Pacific Ocean"
+   ],
+   "mrgid": null
+  },
+  "arctic": {
+   "type": "ocean",
+   "names": [
+    "Arctic Ocean"
+   ],
+   "mrgid": null
+  },
+  "southern_ocean": {
+   "type": "ocean",
+   "names": [
+    "Southern Ocean"
+   ],
+   "mrgid": null
+  },
+  "west_indian": {
+   "type": "fao_area",
+   "names": [
+    "western Indian Ocean",
+    "west Indian Ocean",
+    "FAO area 51",
+    "FAO Area 51"
+   ],
+   "fao_area": "51",
+   "mrgid": null
+  },
+  "east_indian": {
+   "type": "fao_area",
+   "names": [
+    "eastern Indian Ocean",
+    "east Indian Ocean",
+    "FAO area 57",
+    "FAO Area 57"
+   ],
+   "fao_area": "57",
+   "mrgid": null
+  },
+  "northeast_atlantic": {
+   "type": "fao_area",
+   "names": [
+    "north-east Atlantic",
+    "northeast Atlantic",
+    "north-eastern Atlantic",
+    "northeastern Atlantic",
+    "Northeast Atlantic Ocean",
+    "FAO area 27",
+    "FAO Area 27"
+   ],
+   "fao_area": "27",
+   "mrgid": null
+  },
+  "northwest_atlantic": {
+   "type": "fao_area",
+   "names": [
+    "northwest Atlantic",
+    "north-west Atlantic",
+    "northwestern Atlantic",
+    "FAO area 21",
+    "FAO Area 21"
+   ],
+   "fao_area": "21",
+   "mrgid": null
+  },
+  "north_atlantic": {
+   "type": "region",
+   "names": [
+    "North Atlantic",
+    "North Atlantic Ocean"
+   ],
+   "mrgid": null
+  },
+  "south_atlantic": {
+   "type": "region",
+   "names": [
+    "South Atlantic",
+    "South Atlantic Ocean"
+   ],
+   "mrgid": null
+  },
+  "western_central_pacific": {
+   "type": "region",
+   "names": [
+    "western and central Pacific Ocean",
+    "western and central Pacific",
+    "Western Central Pacific",
+    "WCPO",
+    "FAO area 71",
+    "FAO Area 71"
+   ],
+   "fao_area": "71",
+   "mrgid": null
+  },
+  "eastern_pacific": {
+   "type": "region",
+   "names": [
+    "eastern Pacific Ocean",
+    "eastern Pacific",
+    "Eastern Tropical Pacific",
+    "eastern tropical Pacific"
+   ],
+   "mrgid": null
+  },
+  "north_pacific": {
+   "type": "region",
+   "names": [
+    "North Pacific",
+    "North Pacific Ocean"
+   ],
+   "mrgid": null
+  },
+  "south_pacific": {
+   "type": "region",
+   "names": [
+    "South Pacific",
+    "South Pacific Ocean"
+   ],
+   "mrgid": null
+  },
+  "north_sea": {
+   "type": "sea",
+   "names": [
+    "North Sea"
+   ],
+   "mrgid": null
+  },
+  "baltic_sea": {
+   "type": "sea",
+   "names": [
+    "Baltic Sea"
+   ],
+   "mrgid": null
+  },
+  "bering_sea": {
+   "type": "sea",
+   "names": [
+    "Bering Sea"
+   ],
+   "mrgid": null
+  },
+  "mediterranean": {
+   "type": "sea",
+   "names": [
+    "Mediterranean Sea",
+    "Mediterranean"
+   ],
+   "mrgid": null
+  },
+  "norway": {
+   "type": "country",
+   "names": [
+    "Norway"
+   ],
+   "mrgid": null
+  },
+  "chile": {
+   "type": "country",
+   "names": [
+    "Chile"
+   ],
+   "mrgid": null
+  },
+  "ecuador": {
+   "type": "country",
+   "names": [
+    "Ecuador"
+   ],
+   "mrgid": null
+  },
+  "china": {
+   "type": "country",
+   "names": [
+    "China"
+   ],
+   "mrgid": null
+  },
+  "seychelles": {
+   "type": "country",
+   "names": [
+    "Seychelles"
+   ],
+   "mrgid": null
+  },
+  "guyana": {
+   "type": "country",
+   "names": [
+    "Guyana"
+   ],
+   "mrgid": null
+  },
+  "oman": {
+   "type": "country",
+   "names": [
+    "Oman",
+    "Sultanate of Oman"
+   ],
+   "mrgid": null
+  },
+  "sri_lanka": {
+   "type": "country",
+   "names": [
+    "Sri Lanka"
+   ],
+   "mrgid": null
+  },
+  "maldives": {
+   "type": "country",
+   "names": [
+    "Maldives"
+   ],
+   "mrgid": null
+  },
+  "peru": {
+   "type": "country",
+   "names": [
+    "Peru"
+   ],
+   "mrgid": null
+  },
+  "croatia": {
+   "type": "country",
+   "names": [
+    "Croatia"
+   ],
+   "mrgid": null
+  },
+  "taiwan": {
+   "type": "country",
+   "names": [
+    "Taiwan"
+   ],
+   "mrgid": null
+  },
+  "vietnam": {
+   "type": "country",
+   "names": [
+    "Vietnam",
+    "Viet Nam"
+   ],
+   "mrgid": null
+  },
+  "usa": {
+   "type": "country",
+   "names": [
+    "United States",
+    "USA",
+    "U.S."
+   ],
+   "mrgid": null
+  },
+  "california": {
+   "type": "state",
+   "names": [
+    "California"
+   ],
+   "mrgid": null
+  },
+  "oregon": {
+   "type": "state",
+   "names": [
+    "Oregon"
+   ],
+   "mrgid": null
+  },
+  "washington_state": {
+   "type": "state",
+   "names": [
+    "Washington State"
+   ],
+   "mrgid": null
+  },
+  "chesapeake_bay": {
+   "type": "region",
+   "names": [
+    "Chesapeake Bay"
+   ],
+   "mrgid": null
+  },
+  "san_francisco_bay": {
+   "type": "region",
+   "names": [
+    "San Francisco Bay"
+   ],
+   "mrgid": null
+  },
+  "port_victoria": {
+   "type": "port",
+   "names": [
+    "Port Victoria"
+   ],
+   "mrgid": null
+  },
+  "nanfangao": {
+   "type": "port",
+   "names": [
+    "Nanfangao",
+    "Nanfang-ao"
+   ],
+   "mrgid": null
+  },
+  "gudmundset": {
+   "type": "site",
+   "names": [
+    "Gudmundset"
+   ],
+   "mrgid": null
+  },
+  "hjelvik": {
+   "type": "facility",
+   "names": [
+    "Hjelvik Settefisk"
+   ],
+   "mrgid": null
+  }
+ },
+ "disjoint_region_roots": [
+  "indian",
+  "atlantic",
+  "pacific",
+  "arctic",
+  "southern_ocean"
+ ],
+ "point_region_types": [
+  "port",
+  "facility",
+  "site"
+ ],
+ "gears": {
+  "purse_seine": {
+   "names": [
+    "purse seine",
+    "purse-seine",
+    "purse seines",
+    "purse seiners",
+    "purse seiner"
+   ],
+   "isscfg": "PS"
+  },
+  "longline": {
+   "names": [
+    "longline",
+    "longlines",
+    "long-line",
+    "long-lines",
+    "longliners",
+    "longliner",
+    "pelagic longline",
+    "drifting longline",
+    "set longline",
+    "bottom longline"
+   ],
+   "isscfg": "LL"
+  },
+  "trawl": {
+   "names": [
+    "trawl",
+    "trawls",
+    "trawling",
+    "trawlers",
+    "trawler",
+    "bottom trawl",
+    "midwater trawl",
+    "otter trawl"
+   ],
+   "isscfg": "TX"
+  },
+  "gillnet": {
+   "names": [
+    "gillnet",
+    "gillnets",
+    "gill net",
+    "gill nets",
+    "gill-net",
+    "driftnet",
+    "driftnets",
+    "drift net",
+    "set net",
+    "set nets"
+   ],
+   "isscfg": "GN"
+  },
+  "pole_and_line": {
+   "names": [
+    "pole-and-line",
+    "pole and line",
+    "pole and line fishing"
+   ],
+   "isscfg": "LHP"
+  },
+  "handline": {
+   "names": [
+    "handline",
+    "handlines",
+    "hand line",
+    "hand lines",
+    "hook and line",
+    "hook-and-line"
+   ],
+   "isscfg": "LHP"
+  },
+  "trap": {
+   "names": [
+    "fish trap",
+    "fish traps",
+    "traps",
+    "trap fishery",
+    "pots",
+    "pot fishery",
+    "creel",
+    "creels"
+   ],
+   "isscfg": "FPO"
+  },
+  "beach_seine": {
+   "names": [
+    "beach seine",
+    "beach seines"
+   ],
+   "isscfg": "SB"
+  },
+  "dredge": {
+   "names": [
+    "dredge",
+    "dredges",
+    "dredging"
+   ],
+   "isscfg": "DRB"
+  }
+ },
+ "systems": {
+  "sea_cage": {
+   "names": [
+    "sea cage",
+    "sea cages",
+    "sea-cage",
+    "net pen",
+    "net pens",
+    "net-pen",
+    "sea pen",
+    "sea pens",
+    "marine cage",
+    "marine cages",
+    "cage farm",
+    "cage farms"
+   ]
+  },
+  "pond": {
+   "names": [
+    "pond",
+    "ponds",
+    "earthen pond",
+    "earthen ponds"
+   ]
+  },
+  "tank": {
+   "names": [
+    "tank",
+    "tanks",
+    "flow-through tank",
+    "flow-through tanks"
+   ]
+  },
+  "raceway": {
+   "names": [
+    "raceway",
+    "raceways"
+   ]
+  },
+  "ras": {
+   "names": [
+    "recirculating aquaculture system",
+    "recirculating aquaculture systems",
+    "recirculation aquaculture system",
+    "RAS"
+   ]
+  },
+  "land_based": {
+   "names": [
+    "land-based facility",
+    "land-based farm",
+    "land-based farms",
+    "land-based facilities"
+   ]
+  },
+  "biofloc": {
+   "names": [
+    "biofloc",
+    "biofloc system",
+    "biofloc systems"
+   ]
+  }
+ },
+ "quantities": {
+  "growth": {
+   "names": [
+    "growth",
+    "growth rate",
+    "specific growth rate",
+    "SGR",
+    "weight gain",
+    "body weight",
+    "final weight",
+    "fork length",
+    "total length",
+    "body length",
+    "condition factor",
+    "weighed"
+   ]
+  },
+  "survival": {
+   "names": [
+    "survival",
+    "mortality",
+    "survival rate",
+    "mortality rate"
+   ]
+  },
+  "health": {
+   "names": [
+    "health",
+    "welfare",
+    "lesions",
+    "haematology",
+    "hematology",
+    "hematological",
+    "haematological",
+    "blood parameters",
+    "plasma"
+   ]
+  },
+  "feeding": {
+   "names": [
+    "feed intake",
+    "feed conversion ratio",
+    "FCR",
+    "feed conversion",
+    "feeding rate"
+   ]
+  },
+  "stress": {
+   "names": [
+    "stress",
+    "cortisol",
+    "stress response"
+   ]
+  },
+  "catch_rate": {
+   "names": [
+    "CPUE",
+    "catch per unit effort",
+    "catch rate",
+    "catch rates",
+    "catch-per-unit-effort"
+   ]
+  },
+  "microbiota": {
+   "names": [
+    "microbiota",
+    "microbial community",
+    "microbial communities",
+    "microbiome",
+    "prokaryotic communities",
+    "bacterial community",
+    "bacterial communities"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "child": "salmo_salar",
+   "parent": "salmo",
+   "relation": "taxon_parent",
+   "source": "worms",
+   "retrieved": "2026-12-05",
+   "status": "verified",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "salmo",
+   "parent": "salmonidae",
+   "relation": "taxon_parent",
+   "source": "worms",
+   "retrieved": "2026-12-05",
+   "status": "verified",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "salmo_trutta",
+   "parent": "salmo",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_mykiss",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus",
+   "parent": "salmonidae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_kisutch",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_tshawytscha",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_nerka",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_keta",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "oncorhynchus_gorbuscha",
+   "parent": "oncorhynchus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "salvelinus_alpinus",
+   "parent": "salvelinus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "salvelinus",
+   "parent": "salmonidae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_albacares",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_obesus",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_alalunga",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_thynnus",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_maccoyii",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus_orientalis",
+   "parent": "thunnus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "thunnus",
+   "parent": "scombridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "katsuwonus",
+   "parent": "scombridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "katsuwonus_pelamis",
+   "parent": "katsuwonus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "rastrelliger_kanagurta",
+   "parent": "scombridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "scomberomorus_commerson",
+   "parent": "scombridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "kajikia_audax",
+   "parent": "istiophoridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "istiophorus_platypterus",
+   "parent": "istiophoridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "seriola_dumerili",
+   "parent": "seriola",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "seriola_rivoliana",
+   "parent": "seriola",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "whiteleg_shrimp",
+   "parent": "penaeus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "penaeus_monodon",
+   "parent": "penaeus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "penaeus_japonicus",
+   "parent": "penaeus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "penaeus_chinensis",
+   "parent": "penaeus",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "penaeus",
+   "parent": "penaeidae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "xiphopenaeus_kroyeri",
+   "parent": "penaeidae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "penaeidae",
+   "parent": "decapoda",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "palinuridae",
+   "parent": "decapoda",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "macrobrachium_rosenbergii",
+   "parent": "decapoda",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "panulirus_interruptus",
+   "parent": "palinuridae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "ostrea_lurida",
+   "parent": "ostreidae",
+   "relation": "taxon_parent",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending",
+   "note": "ancestor in WoRMS classification; intermediate ranks may be omitted"
+  },
+  {
+   "child": "west_indian",
+   "parent": "indian",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "child": "northeast_atlantic",
+   "parent": "atlantic",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "child": "east_indian",
+   "parent": "indian",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "northwest_atlantic",
+   "parent": "north_atlantic",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "northeast_atlantic",
+   "parent": "north_atlantic",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "north_atlantic",
+   "parent": "atlantic",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "south_atlantic",
+   "parent": "atlantic",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "western_central_pacific",
+   "parent": "pacific",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "eastern_pacific",
+   "parent": "pacific",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "north_pacific",
+   "parent": "pacific",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "south_pacific",
+   "parent": "pacific",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "north_sea",
+   "parent": "northeast_atlantic",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "baltic_sea",
+   "parent": "northeast_atlantic",
+   "relation": "within",
+   "source": "fao_areas",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "bering_sea",
+   "parent": "north_pacific",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "california",
+   "parent": "usa",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "oregon",
+   "parent": "usa",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "washington_state",
+   "parent": "usa",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "chesapeake_bay",
+   "parent": "usa",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "san_francisco_bay",
+   "parent": "california",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "port_victoria",
+   "parent": "seychelles",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "nanfangao",
+   "parent": "taiwan",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "gudmundset",
+   "parent": "norway",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  },
+  {
+   "child": "hjelvik",
+   "parent": "norway",
+   "relation": "within",
+   "source": "curated",
+   "retrieved": null,
+   "status": "pending"
+  }
+ ],
+ "inference_relations": {
+  "taxon": [
+   "taxon_parent"
+  ],
+  "geo": [
+   "within"
+  ]
+ },
+ "area_roles": [
+  "observed_at",
+  "reared_at",
+  "fished_in",
+  "landed_at",
+  "origin",
+  "destination"
+ ]
+}

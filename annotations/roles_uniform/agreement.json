@@ -1,0 +1,35 @@
+{
+ "overlap_units": 188,
+ "agreement": 0.9521276595744681,
+ "kappa_label": 0.9155435759209344,
+ "kappa_role_only": 0.9125581395348837,
+ "kappa_negated": 1.0,
+ "by_mention_type": {
+  "gear": {
+   "units": 23,
+   "kappa": 1.0
+  },
+  "place": {
+   "units": 48,
+   "kappa": 0.915641476274165
+  },
+  "system": {
+   "units": 11,
+   "kappa": 1.0
+  },
+  "taxon": {
+   "units": 106,
+   "kappa": 0.87061336588343
+  }
+ },
+ "disagreements": {
+  "units": 10,
+  "label": 9,
+  "negated": 0,
+  "referent": 1
+ },
+ "referent_agreement": {
+  "both_filled": 58,
+  "agree": 58
+ }
+}

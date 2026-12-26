@@ -1,0 +1,72 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "time": "2026-12-16T16:18:48+00:00",
+  "kind": "rank",
+  "schema": 2,
+  "backend": "frozen",
+  "profile": null,
+  "weight": 0.25,
+  "mu": 1.0,
+  "tau": 0.5,
+  "limit": 100,
+  "corpus_file": "documents.jsonl",
+  "corpus_sha256": "6e551b943ff2964ac10a11882a16a66e1162a4db9e2b1ab3489b1dae7e2d813e",
+  "query_sha256": "957e5ed2b1785d324508f6b9e4b7811e9beb62f78ff38e64420c78ee11ae96c2",
+  "ontology": {
+    "file": "ontology.json",
+    "sha256": "833d4501c0f00f11ee9c8cba01cb9c8ca4f506cabd310eede3ec730135e48638",
+    "version": "2026-12-v2.0",
+    "schema": 2,
+    "pending_edges": 58
+  },
+  "code": {
+    "run.py": "3fa69b9bea513bcd6212dad7f0370486af2c23467ee1aa1ecb1ce438b27a02a0",
+    "bootstrap.py": "2a8ddd82736d847e852be5e06a2d87d136036cdc94ea61a3b6d87c1a2edc390b",
+    "requirements-cpu.txt": "4c670eb9cd3dde4dce2c63cf7641654718474e4f9d43bccff292e2a9d707beaf",
+    "src/audit.py": "3a4791c785c98c7d6ebd2043943c92b3c451efae9de25080c1a9158c046811ec",
+    "src/collect.py": "67279ad3f1ab8d1dfbe30b2490aedb1b028fa30b9f63f5f2706fc3142266046d",
+    "src/common.py": "0d69dfed6f7e119c5b0451ebbabf333a05c860336f095d1aa3a4a217d1aa680e",
+    "src/evaluation.py": "9ddc9226ed74c777bdb0445afb9bf4a0e834e3e1bdad044c1e428682d29425d5",
+    "src/neural.py": "1f79b5558e7d7f804cd65ce3876c2a71c9ca59ad19910910deba9d2bfa3b6ce2",
+    "src/neural_torch.py": "58dea93b25f6fce503d1aabe3c5c151ea17bd28557ed41d63220620d5c55645f",
+    "src/ontology_sync.py": "5fcc6cfa9e79e06ada3c1c059f674c7ad5fd9ae2070fe8bc5465c570e9f9c74c",
+    "src/ranking.py": "d70cabba78071db76db04c6f756749c012081cf792866c432fea03ed9263ad1b",
+    "src/report.py": "744071aab8a4e94a9e22193e6039137b6551680bf8a81917db8f83f3d5b82f84",
+    "src/roles.py": "f5dc2a9f4f1c55f42e90115331ec50365f2532fdabdb28248fa8dfbc37bc7deb",
+    "src/semantics.py": "f5bef7863c9cd0332a0c386a2da06743087d4a9ce983c921853e5a0c0333a916",
+    "config/models.json": "3685a8364ca7f4ac91fd2408e248b5ac4919c668b3b40345884ffc8f89c05dc6",
+    "config/ontology.json": "833d4501c0f00f11ee9c8cba01cb9c8ca4f506cabd310eede3ec730135e48638",
+    "config/ontology_v1.json": "a0534252089df4f23317893b098f2dc6a9c3414be59f87e62ed8fb0a7fdaa827"
+  },
+  "models": null,
+  "text_scores": "frozen from 20261206T064850Z_rank_neural_e5938462",
+  "frozen_source_backend": "neural",
+  "events_input_hash": null,
+  "document_count": 32,
+  "query_count": 8,
+  "event_count": 315,
+  "proof_count": 61,
+  "systems_available": [
+    "M1",
+    "M3",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "systems_pending": [
+    "M2",
+    "M4"
+  ],
+  "invariance_checks": {
+    "lambda0_M5_M8_equal_M3": true,
+    "M7_without_edges_equals_M6": true
+  },
+  "common_candidates": true,
+  "extractor": "rules_v2 (role-typed, linked, negation-aware)",
+  "index": "BM25",
+  "index_build_seconds": 4.634,
+  "evaluation": "awaiting independent relevance labels"
+}

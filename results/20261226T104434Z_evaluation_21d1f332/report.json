@@ -1,0 +1,258 @@
+{
+  "label": "r11-strong-fixed:granite-3.3-8b-instruct",
+  "excluded_questions": [
+    "N07",
+    "N08",
+    "N17",
+    "N18",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N30",
+    "N32",
+    "N35",
+    "N36",
+    "N39",
+    "N40"
+  ],
+  "evaluation": "20261226T104434Z_evaluation_21d1f332",
+  "run": "20261226T062801Z_rank_torch_dfccbfee",
+  "qrels": "/kaggle/working/INFORMATICA_MarineIR/results/20261226T070508Z_judge_4037f110/qrels_granite-3-3-8b-instruct.tsv",
+  "selected_weight": 0.25,
+  "selected_mu": 1.0,
+  "systems": {
+    "M1": {
+      "test_ndcg10": 0.3119,
+      "all_ndcg10": 0.3573
+    },
+    "M2": {
+      "test_ndcg10": 0.4016,
+      "all_ndcg10": 0.4362
+    },
+    "M3": {
+      "test_ndcg10": 0.5377,
+      "all_ndcg10": 0.5701
+    },
+    "M4": {
+      "test_ndcg10": 0.519,
+      "all_ndcg10": 0.5821
+    },
+    "M5": {
+      "test_ndcg10": 0.5327,
+      "all_ndcg10": 0.5626
+    },
+    "M6": {
+      "test_ndcg10": 0.5332,
+      "all_ndcg10": 0.5673
+    },
+    "M7": {
+      "test_ndcg10": 0.5255,
+      "all_ndcg10": 0.559
+    },
+    "M8": {
+      "test_ndcg10": 0.5284,
+      "all_ndcg10": 0.5601
+    },
+    "M7geo": {
+      "test_ndcg10": 0.5332,
+      "all_ndcg10": 0.5673
+    },
+    "M7tax": {
+      "test_ndcg10": 0.5255,
+      "all_ndcg10": 0.559
+    },
+    "M8bin": {
+      "test_ndcg10": 0.5277,
+      "all_ndcg10": 0.5591
+    },
+    "M8nopen": {
+      "test_ndcg10": 0.5265,
+      "all_ndcg10": 0.5602
+    }
+  },
+  "contrasts_test": [
+    {
+      "comparison": "M7-M6",
+      "role": "primary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.007790770200330139",
+      "ci95_low": "-0.03781807084150871",
+      "ci95_high": "0.01653699976588552",
+      "wilcoxon_p": "0.875",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M6-M5",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "0.0005183586216174242",
+      "ci95_low": "-0.02305970000730057",
+      "ci95_high": "0.022976817559645098",
+      "wilcoxon_p": "0.75",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M5-M3",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.005003642887022951",
+      "ci95_low": "-0.02719333257770419",
+      "ci95_high": "0.012654101355416728",
+      "wilcoxon_p": "1.0",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M8-M7",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "0.0029854528903120944",
+      "ci95_low": "-0.020722517544156528",
+      "ci95_high": "0.02843023355060647",
+      "wilcoxon_p": "0.625",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M8-M3",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.00929060157542357",
+      "ci95_low": "-0.032053918835753245",
+      "ci95_high": "0.019169251186886102",
+      "wilcoxon_p": "1.0",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M7-M3",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.012276054465735665",
+      "ci95_low": "-0.044660979835299666",
+      "ci95_high": "0.015419931572716317",
+      "wilcoxon_p": "0.625",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M4-M3",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.018731580077524318",
+      "ci95_low": "-0.08977502753661441",
+      "ci95_high": "0.04718725801564172",
+      "wilcoxon_p": "0.9453125",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M7tax-M6",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "-0.007790770200330139",
+      "ci95_low": "-0.03781807084150871",
+      "ci95_high": "0.01653699976588552",
+      "wilcoxon_p": "0.875",
+      "holm_p": "1.0"
+    },
+    {
+      "comparison": "M7geo-M6",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "0.0",
+      "ci95_low": "0.0",
+      "ci95_high": "0.0",
+      "wilcoxon_p": "",
+      "holm_p": ""
+    },
+    {
+      "comparison": "M3-M1",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "0.22582932469421038",
+      "ci95_low": "0.10135722328887668",
+      "ci95_high": "0.33434436048096283",
+      "wilcoxon_p": "0.0546875",
+      "holm_p": "0.4921875"
+    },
+    {
+      "comparison": "M3-M2",
+      "role": "secondary",
+      "queries": "16",
+      "families": "9",
+      "delta_ndcg10": "0.13608161306165298",
+      "ci95_low": "-0.058674595572777766",
+      "ci95_high": "0.32790705826288596",
+      "wilcoxon_p": "0.42578125",
+      "holm_p": "1.0"
+    }
+  ],
+  "eligible": {
+    "test": {
+      "queries": 6,
+      "families": 6,
+      "delta": -0.0208,
+      "ci95": [
+        -0.0986,
+        0.0434
+      ],
+      "nonzero": 4
+    },
+    "all": {
+      "queries": 11,
+      "families": 10,
+      "delta": -0.0215,
+      "ci95": [
+        -0.072,
+        0.0218
+      ],
+      "nonzero": 5
+    },
+    "test_M7h_M6h": null,
+    "all_M7h_M6h": null
+  },
+  "all_questions": {
+    "M7-M6": {
+      "queries": 26,
+      "families": 14,
+      "delta": -0.0077,
+      "ci95": [
+        -0.0255,
+        0.0077
+      ],
+      "nonzero": 5
+    },
+    "M7-M3": {
+      "queries": 26,
+      "families": 14,
+      "delta": -0.0102,
+      "ci95": [
+        -0.0295,
+        0.0061
+      ],
+      "nonzero": 9
+    },
+    "M8-M3": {
+      "queries": 26,
+      "families": 14,
+      "delta": -0.0068,
+      "ci95": [
+        -0.0252,
+        0.0125
+      ],
+      "nonzero": 15
+    },
+    "M9-M3": null,
+    "M7-M9": null,
+    "M9ev-M9": null,
+    "M7h-M7": null,
+    "M8h-M3": null
+  }
+}
