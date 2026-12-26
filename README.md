@@ -96,4 +96,3 @@ See `CITATION.cff`.
 ## Acknowledgment
 
 This research was funded by Nha Trang University for Science and Technology under grant number TR2026-13-06.
-Parts of the code were written with the help of an AI assistant (Claude, Anthropic); see the declaration in the article.
