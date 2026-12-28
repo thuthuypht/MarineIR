@@ -1,0 +1,64 @@
+MARINE phi test | M3 | nDCG10 0.5299 | labelled 1.000
+MARINE phi test | M4 | nDCG10 0.5599 | labelled 1.000
+MARINE phi test | M6 | nDCG10 0.5468 | labelled 1.000
+MARINE phi test | M7 | nDCG10 0.5524 | labelled 1.000
+MARINE phi test | M9 | nDCG10 0.6003 | labelled 1.000
+MARINE phi test | M9ev | nDCG10 0.6060 | labelled 1.000
+MARINE phi test | M7h | nDCG10 0.5488 | labelled 1.000
+MARINE phi test | chain | nDCG10 0.5496 | labelled 1.000
+MARINE phi test | chain+graph | nDCG10 0.5514 | labelled 1.000
+MARINE phi test | chain+rewired | nDCG10 0.2612 | labelled 1.000
+MARINE phi test | chain+graph - chain | +0.0017 [-0.1855, 0.1877] p 0.9912
+MARINE phi test | chain+graph - chain+rewired | +0.2901 [0.1242, 0.4731] p 0.0126
+MARINE phi test | chain+graph - M3 | +0.0215 [-0.0928, 0.1314] p 0.7087
+MARINE phi test | chain+graph - M7 | -0.0010 [-0.1103, 0.112] p 0.9826
+MARINE phi test | chain+graph - M9 | -0.0489 [-0.2222, 0.112] p 0.6047
+MARINE phi test | chain - M9 | -0.0507 [-0.1715, 0.064] p 0.4443
+MARINE phi all | M3 | nDCG10 0.5321 | labelled 1.000
+MARINE phi all | M4 | nDCG10 0.5527 | labelled 1.000
+MARINE phi all | M6 | nDCG10 0.5364 | labelled 1.000
+MARINE phi all | M7 | nDCG10 0.5335 | labelled 1.000
+MARINE phi all | M9 | nDCG10 0.6290 | labelled 1.000
+MARINE phi all | M9ev | nDCG10 0.6426 | labelled 1.000
+MARINE phi all | M7h | nDCG10 0.5302 | labelled 1.000
+MARINE phi all | chain | nDCG10 0.5381 | labelled 1.000
+MARINE phi all | chain+graph | nDCG10 0.5180 | labelled 1.000
+MARINE phi all | chain+rewired | nDCG10 0.2703 | labelled 1.000
+MARINE phi all | chain+graph - chain | -0.0201 [-0.1363, 0.0923] p 0.7361
+MARINE phi all | chain+graph - chain+rewired | +0.2477 [0.1483, 0.3549] p 0.0002
+MARINE phi all | chain+graph - M3 | -0.0142 [-0.1247, 0.0946] p 0.8042
+MARINE phi all | chain+graph - M7 | -0.0155 [-0.1177, 0.0885] p 0.7794
+MARINE phi all | chain+graph - M9 | -0.1110 [-0.2328, 0.0075] p 0.09
+MARINE phi all | chain - M9 | -0.0909 [-0.168, -0.0153] p 0.0374
+MARINE llama test | M3 | nDCG10 0.5025 | labelled 1.000
+MARINE llama test | M4 | nDCG10 0.5432 | labelled 1.000
+MARINE llama test | M6 | nDCG10 0.5160 | labelled 1.000
+MARINE llama test | M7 | nDCG10 0.5283 | labelled 1.000
+MARINE llama test | M9 | nDCG10 0.5555 | labelled 1.000
+MARINE llama test | M9ev | nDCG10 0.5476 | labelled 1.000
+MARINE llama test | M7h | nDCG10 0.5348 | labelled 1.000
+MARINE llama test | chain | nDCG10 0.5223 | labelled 1.000
+MARINE llama test | chain+graph | nDCG10 0.4725 | labelled 1.000
+MARINE llama test | chain+rewired | nDCG10 0.2937 | labelled 1.000
+MARINE llama test | chain+graph - chain | -0.0498 [-0.1224, 0.0116] p 0.192
+MARINE llama test | chain+graph - chain+rewired | +0.1787 [0.0745, 0.2908] p 0.0122
+MARINE llama test | chain+graph - M3 | -0.0300 [-0.1552, 0.0879] p 0.6321
+MARINE llama test | chain+graph - M7 | -0.0558 [-0.1643, 0.0473] p 0.3499
+MARINE llama test | chain+graph - M9 | -0.0830 [-0.1857, 0.0121] p 0.147
+MARINE llama test | chain - M9 | -0.0332 [-0.1198, 0.0482] p 0.4819
+MARINE llama all | M3 | nDCG10 0.4993 | labelled 1.000
+MARINE llama all | M4 | nDCG10 0.5269 | labelled 1.000
+MARINE llama all | M6 | nDCG10 0.5083 | labelled 1.000
+MARINE llama all | M7 | nDCG10 0.5119 | labelled 1.000
+MARINE llama all | M9 | nDCG10 0.5616 | labelled 1.000
+MARINE llama all | M9ev | nDCG10 0.5619 | labelled 1.000
+MARINE llama all | M7h | nDCG10 0.5142 | labelled 1.000
+MARINE llama all | chain | nDCG10 0.5399 | labelled 1.000
+MARINE llama all | chain+graph | nDCG10 0.4656 | labelled 1.000
+MARINE llama all | chain+rewired | nDCG10 0.2867 | labelled 1.000
+MARINE llama all | chain+graph - chain | -0.0743 [-0.1688, 0.006] p 0.1302
+MARINE llama all | chain+graph - chain+rewired | +0.1789 [0.1, 0.2635] p 0.0004
+MARINE llama all | chain+graph - M3 | -0.0337 [-0.1302, 0.0579] p 0.5125
+MARINE llama all | chain+graph - M7 | -0.0463 [-0.1363, 0.0376] p 0.3393
+MARINE llama all | chain+graph - M9 | -0.0960 [-0.1802, -0.0147] p 0.0466
+MARINE llama all | chain - M9 | -0.0217 [-0.0937, 0.0482] p 0.5619

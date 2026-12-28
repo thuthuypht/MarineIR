@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the article and this repository."
-title: "MarineIR: event-level ontology reasoning for evidence-grounded retrieval of marine and fisheries literature"
-version: "2.0.34"
-date-released: "2026-12-28"
+title: "MarineIR: witness-graph reasoning for evidence-grounded literature retrieval"
+version: "2.2.2"
+date-released: "2026-12-29"
 license: MIT
 authors:
   - family-names: "Pham"

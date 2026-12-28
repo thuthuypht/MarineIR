@@ -1,14 +1,16 @@
-# MarineIR: event-level ontology reasoning for evidence-grounded retrieval of marine and fisheries literature
+# MarineIR: witness-graph reasoning for evidence-grounded literature retrieval
 
 Code, data and annotations for the manuscript
 
-> Pham Thi Thu Thuy. *Event-Level Ontology Reasoning for Evidence-Grounded Retrieval of Marine and Fisheries
-> Literature.* Submitted to *Informatica*, 2026.
+> Pham Thi Thu Thuy. *Witness-Graph Reasoning for Evidence-Grounded Retrieval of Marine and Biomedical Literature.*
+> Manuscript in preparation for *Informatica*, 2026.
 
 MarineIR reranks scientific articles by whether a single event reported by the study (observation, rearing,
 transfer, capture, intended capture, landing) satisfies every condition of a query, using a small ontology of taxa,
 places, gears and holding systems with verified edges, and records the passage, the role assignments and the
-ontology edges behind every adjustment.
+ontology edges behind every adjustment. Its second part replaces the event by a *witness subgraph* of a literature
+knowledge graph (PubTator 3 and the Disease Ontology) and uses it for conjunctive graph search, for verification by a
+language model one condition at a time, and for learning from human relevance labels.
 
 ## Contents
 
@@ -26,8 +28,11 @@ ontology edges behind every adjustment.
 | `annotations/llmjudge/` | LLM relevance labels: judge configurations and their agreement with NIST and expert labels, evaluation summaries, median-of-three labels |
 | `annotations/trec_pm/` | results of the TREC Precision Medicine test with human labels (Kaggle run 13) |
 | `config/trec_pm_vocab.json` | disease names and subclasses (Disease Ontology, release 2026-12-22, CC0) and gene names for that test |
+| `tools/graph_rag.py`, `annotations/graph_rag/` | witness-graph reranking on TREC Precision Medicine; header with the frozen test protocol; logged development and test results |
+| `tools/graph_marine.py`, `data/marine_graph/` | the condition verifier on the 40 marine questions, with facts from the event index |
 | `results/` | run directories (manifest, inputs, outputs and checksums of every run) |
-| `notebooks/MarineIR_v2_kaggle.ipynb` | all GPU stages (Kaggle, two T4 cards) |
+| `notebooks/MarineIR_v2_kaggle.ipynb` | GPU stages of the event-based systems (Kaggle, two T4 cards) |
+| `notebooks/MarineIR_graph_kaggle.ipynb` | GPU stages of the witness-graph experiments (built by `tools/make_graph_notebook.py`; `--test` or `--marine`) |
 | `tests/` | regression and invariance tests |
 | `evidence/` | scripts that recompute the numbers, tables and figures of the manuscript from `annotations/` and `results/` |
 | `docs/` | user guide and run log (Vietnamese) |
@@ -51,15 +56,16 @@ Each figure and table of the manuscript is generated from files in `annotations/
 `evidence/` (run from the repository root):
 
 ```bash
-python evidence/check.py                      # six logical checks (Table 2)
+python evidence/check.py                      # six logical checks (Supplementary Section S1)
 python evidence/census_from_log.py evidence/kaggle_census_log.txt > evidence/census.tex
 python evidence/roles_from_json.py            # role-annotation results
 python evidence/partc_from_queries.py         # natural queries, parser coverage, assessor calibration
 python evidence/llm_from_results.py           # LLM baselines and pre-judgment statistics
 python evidence/make_figures.py               # all figures (PDF and 600-dpi PNG)
-python evidence/judge_from_log.py             # LLM-judge agreement and ranking results (Tables 5-7)
+python evidence/judge_from_log.py             # LLM-judge agreement and ranking results
 python evidence/verify_judge_numbers.py       # checks those numbers against the run directories in results/
-python evidence/pm_from_log.py                # TREC Precision Medicine test (Tables 8-10)
+python evidence/pm_from_log.py                # TREC Precision Medicine 2017-2019
+python evidence/graph_from_log.py             # witness-graph experiments, development and frozen test
 ```
 
 Every run directory in `results/` has a `manifest.json` with the code version,
@@ -79,7 +85,7 @@ cross-encoder and BM25 + bge-reranker-v2-m3 reach nDCG@10 0.643, 0.729 and 0.790
 experts' calibration set (`tools/judge_practice.py`). The primary judge is the configuration with the highest
 linear-weighted kappa against NIST (Phi-4, 4-bit, primed prompt; stage L3 of the notebook). `run.py evaluate --qrels`
 evaluates a ranking run with any label set and `tools/eval_report.py` summarises the evaluations; the 26 evaluation
-runs of 26 December 2026 hold the per-question results of Tables 6-7 and of the median-of-three check
+runs of 26 December 2026 hold the per-question results and those of the median-of-three check
 (`tools/median_labels.py`). No expert has validated the labels of the marine
 pool; the article states this as a limitation. These labels are provisional: they
 are LLM output, reported as such in the manuscript.
@@ -105,6 +111,38 @@ With Phi-4 labels instead of human labels, the gain of the LLM reranker over the
 python tools/trec_pm.py prepare --out results/trec_pm_pinned   # GPU, internet access
 python tools/trec_pm.py analyse --run results/trec_pm_pinned
 ```
+
+## Witness-graph reranking (code 2.2.0 and later)
+
+`tools/graph_rag.py` was developed on the 120 topics of 2017-2019 (five-fold cross-validation over diseases). Its header holds
+the protocol of the test on the 31 judged topics of TREC Precision Medicine 2020 (disease, gene and treatment); it was
+committed here (`33191f5`) before the test files were downloaded, and the test was run once. nDCG@10, 95% interval over diseases:
+
+| Contrast | Development | Frozen test | p (test) |
+|---|---|---|---|
+| graph evidence added to the best text combination (**primary**) | +0.013 [+0.002, +0.023] | +0.006 [-0.008, +0.024] | 0.476 |
+| condition verifier vs Qwen3-Reranker-4B | +0.014 [-0.017, +0.057] | **+0.120 [+0.071, +0.168]** | 0.036 (Holm) |
+| facts of the right paper vs facts of another paper | +0.052 [+0.021, +0.073] | **+0.090 [+0.041, +0.157]** | 0.036 (Holm) |
+| facts vs no facts in the verifier | -0.003 [-0.034, +0.020] | +0.015 [-0.033, +0.066] | n.s. |
+| conjunctive vs additive PageRank | +0.060 [+0.039, +0.091] | -0.013 [-0.040, +0.005] | n.s. |
+
+The primary contrast is therefore **not** confirmed, and the advantage of conjunctive graph search did not recur. All logged
+results are in `annotations/graph_rag/`. The corpus holds judged abstracts only, so absolute values cannot be compared with
+those of the TREC participants. Kaggle version 18 ran the test; its last stage (marine questions) stopped on a file that
+Kaggle had unpacked and was repeated alone in versions 19 and 20 with the same settings.
+
+```bash
+python tools/graph_rag.py kg --out graph_run            # topics, abstracts, PubTator 3 annotations (about 10 minutes)
+python tools/graph_rag.py prepare --run graph_run --dev # graph, text scores, witness subgraphs (GPU)
+```
+
+The remaining steps (`rerank`, `chain`, `ce`, `fuse`) are listed in the header and in the notebook.
+
+On the 40 marine questions (`tools/graph_marine.py`, provisional LLM labels) neither the verifier nor its event facts improved on
+the text baseline (verifier with facts vs M3: -0.014 [-0.125, +0.095]; facts vs none: -0.020 [-0.136, +0.092]), and facts of
+another paper were again harmful (+0.248 [+0.148, +0.355] for the right facts). `python tools/graph_marine.py gaps --run
+data/marine_graph --labels data/marine_graph/labels` shows how often the event facts deny a condition of a paper that the judges
+call relevant.
 
 ## Licences
 

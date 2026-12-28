@@ -28,6 +28,12 @@ PLACE = {"observed_at": "observed or sampled in", "reared_at": "reared in", "ori
 SYSTEM = "You check whether a research paper satisfies the conditions of a literature search in fisheries and aquaculture. Be strict: a condition holds only if the paper itself supports it."
 
 
+def pairs_of(out):
+    """pairs.jsonl.gz, or pairs.jsonl: Kaggle unpacks .gz files of an uploaded archive."""
+    p = out / "pairs.jsonl.gz"
+    return gr.jl(p) if p.exists() else list(lines(out / "pairs.jsonl"))
+
+
 class Names:
     def __init__(self, o):
         self.o = o
@@ -108,7 +114,7 @@ def prompt(q, doc, ev, abstract):
 
 
 def cmd_chain(a):
-    Q = json.loads((a.out / "queries.json").read_text()); allrows = gr.jl(a.out / "pairs.jsonl.gz"); docs = {d["id"]: d for d in lines(a.run / "documents.jsonl")}; ev = {(r["qid"], r["id"]): r["ev"] for r in allrows}; by = defaultdict(list)
+    Q = json.loads((a.out / "queries.json").read_text()); allrows = pairs_of(a.out); docs = {d["id"]: d for d in lines(a.run / "documents.jsonl")}; ev = {(r["qid"], r["id"]): r["ev"] for r in allrows}; by = defaultdict(list)
     for r in allrows:
         by[r["qid"]].append(r["id"])
     other = {}
@@ -177,13 +183,23 @@ def cmd_report(a):
     gr.pm.dump(a.out / f"report_{a.judge}.json", rep)
 
 
+def cmd_gaps(a):
+    """How often do the facts deny a condition of a paper that a judge calls relevant? (gaps of the event index)"""
+    Q = json.loads((a.run / "queries.json").read_text()); P = pairs_of(a.run)
+    for j in ("phi", "llama"):
+        L = labels(a.labels, j)
+        for g in (0, 1, 2):
+            rows = [r for r in P if L[r["qid"]].get(r["id"]) == g and Q[r["qid"]]["constraints"]]
+            print(f"GAPS {j} | grade {g} | papers {len(rows)} | a condition 'not reported' {sum(any('is not reported' in x for _, x in r['ev']) for r in rows) / len(rows):.3f}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = ap.add_subparsers(dest="cmd", required=True)
-    for n in ("evidence", "chain", "pairs", "report"):
-        p = s.add_parser(n); p.add_argument("--run", type=Path, required=True); p.add_argument("--out", type=Path, required=True)
+    for n in ("evidence", "chain", "pairs", "report", "gaps"):
+        p = s.add_parser(n); p.add_argument("--run", type=Path, required=True); p.add_argument("--out", type=Path, required=n != "gaps")
         if n == "chain":
             p.add_argument("--variant", choices=("none", "graph", "rewired"), required=True); p.add_argument("--model", default="Qwen/Qwen3-4B"); p.add_argument("--batch", type=int, default=16); p.add_argument("--shard", type=int, default=0); p.add_argument("--shards", type=int, default=1); p.add_argument("--max-doc", type=int, default=512)
-        if n in ("pairs", "report"):
+        if n in ("pairs", "report", "gaps"):
             p.add_argument("--labels", type=Path, nargs="+", required=True); p.add_argument("--judge", default="phi")
         if n == "pairs":
             p.add_argument("--corpus", type=Path, required=True)

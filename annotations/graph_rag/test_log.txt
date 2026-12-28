@@ -1,0 +1,74 @@
+KG {'kg_version': 2, 'topics': 151, 'corpus': 52372, 'entity_rows': 940025, 'relations': 273700, 'docs_with_relation': 39862, 'pubmed_relation_rows': 40879467, 'background_edges': 357941, 'vocab': 'Disease Ontology releases/2026-12-22/doid.obo (CC0)', 'seconds': 606}
+GRAPH {'nodes': 85549, 'edges': 966023, 'relation_edges': 109006, 'isa_edges': 150} (10s)
+GRAPH prepared 3957 pairs | capped recall@100 {'BM25': 0.5435, 'dense': 0.5221, 'PPR': 0.3133, 'CPPR': 0.3657, 'text': 0.5779, 'graph': 0.5836} (513s)
+PROBE 593 pairs | {'disease': {'n': 593, 'own': -9.963, 'others': -0.426, 'own_drops_most': 0.811}, 'gene': {'n': 593, 'own': -35.16, 'others': -0.955, 'own_drops_most': 0.987}, 'treatment': {'n': 593, 'own': -35.369, 'others': -1.97, 'own_drops_most': 0.973}}
+FUSE test | BM25* | nDCG10 0.4747 | P10 0.5000
+FUSE test | dense* | nDCG10 0.4199 | P10 0.4548
+FUSE test | cross-encoder | nDCG10 0.4762 | P10 0.5323
+FUSE test | Qwen3-Reranker | nDCG10 0.3559 | P10 0.4194
+FUSE test | CE text | nDCG10 0.5693 | P10 0.6226
+FUSE test | chain | nDCG10 0.4760 | P10 0.5290
+FUSE test | chain(min) | nDCG10 0.4592 | P10 0.5065
+FUSE test | CE text (2) | nDCG10 0.5685 | P10 0.6129
+FUSE test | PPR* | nDCG10 0.3822 | P10 0.4226
+FUSE test | CPPR* | nDCG10 0.3693 | P10 0.4129
+FUSE test | CE graph | nDCG10 0.5295 | P10 0.5645
+FUSE test | chain+graph | nDCG10 0.4914 | P10 0.5645
+FUSE test | chain+rewired | nDCG10 0.4012 | P10 0.4355
+FUSE test | M7 rule | nDCG10 0.4968 | P10 0.5484
+FUSE test | paper rule | nDCG10 0.4796 | P10 0.5290
+FUSE test | graph rule | nDCG10 0.5000 | P10 0.5484
+FUSE test | LTR text single | nDCG10 0.5785 | P10 0.6290
+FUSE test | LIN text single | nDCG10 0.5875 | P10 0.6290
+FUSE test | LTR text | nDCG10 0.5759 | P10 0.6161
+FUSE test | LIN text | nDCG10 0.5902 | P10 0.6290
+FUSE test | LTR text+graph | nDCG10 0.5849 | P10 0.6258
+FUSE test | LIN text+graph | nDCG10 0.5770 | P10 0.6161
+FUSE test | LTR text+graph,G-cand | nDCG10 0.5790 | P10 0.6226
+FUSE test | LIN text+graph,G-cand | nDCG10 0.5715 | P10 0.6032
+FUSE test | LTR text+links | nDCG10 0.5875 | P10 0.6355
+FUSE test | LTR text+search | nDCG10 0.5796 | P10 0.6226
+FUSE test | LTR text+relations | nDCG10 0.5744 | P10 0.6226
+FUSE test | LTR text+symbolic | nDCG10 0.5920 | P10 0.6387
+FUSE test | LTR text+grounded | nDCG10 0.5885 | P10 0.6323
+FUSE test | LTR graph-links | nDCG10 0.5855 | P10 0.6290
+FUSE test | LTR graph-search | nDCG10 0.5842 | P10 0.6290
+FUSE test | LTR graph-relations | nDCG10 0.5776 | P10 0.6226
+FUSE test | LTR graph-chain | nDCG10 0.5786 | P10 0.6161
+FUSE test | LTR graph-ce | nDCG10 0.5800 | P10 0.6258
+FUSE test | GNN text nodes | nDCG10 0.5681 | P10 0.6194
+FUSE test | GNN text+graph | nDCG10 0.5670 | P10 0.6129
+FUSE test | ENS text | nDCG10 0.5845 | P10 0.6194
+FUSE test | ENS text+graph | nDCG10 0.5720 | P10 0.6129
+FUSE test | LTR text+graph - LTR text single | +0.0064 [-0.0078, 0.0241] p 0.4757 nonzero 26 | P10 -0.0032 [-0.0231, 0.0156]
+FUSE test | LTR text+graph - LTR text | +0.0090 [-0.0092, 0.0231] p 0.3219 nonzero 25 | P10 +0.0097 [-0.0148, 0.031]
+FUSE test | CPPR* - PPR* | -0.0129 [-0.0402, 0.0055] p 0.2721 nonzero 24 | P10 -0.0097 [-0.0308, 0.0087]
+FUSE test | graph rule - cross-encoder | +0.0238 [-0.0337, 0.068] p 0.4045 nonzero 19 | P10 +0.0161 [-0.03, 0.0484]
+FUSE test | graph rule - M7 rule | +0.0032 [-0.0334, 0.0366] p 0.838 nonzero 20 | P10 +0.0000 [-0.04, 0.0256]
+FUSE test | chain - Qwen3-Reranker | +0.1202 [0.0712, 0.1675] p 0.004 nonzero 26 | P10 +0.1097 [0.0581, 0.163]
+FUSE test | chain+graph - chain | +0.0153 [-0.0328, 0.0657] p 0.5803 nonzero 26 | P10 +0.0355 [0.0, 0.0727]
+FUSE test | chain+graph - chain+rewired | +0.0902 [0.0412, 0.157] p 0.0042 nonzero 26 | P10 +0.1290 [0.063, 0.2]
+FUSE test | CE graph - CE text | -0.0398 [-0.0779, 0.0058] p 0.1192 nonzero 28 | P10 -0.0581 [-0.0935, -0.0152]
+FUSE test | LTR text+graph - CE text | +0.0156 [-0.0151, 0.0463] p 0.3561 nonzero 25 | P10 +0.0032 [-0.0375, 0.041]
+FUSE test | LTR text+graph - Qwen3-Reranker | +0.2290 [0.1897, 0.2643] p 0.0006 nonzero 28 | P10 +0.2065 [0.1593, 0.2538]
+FUSE test | M7 rule - cross-encoder | +0.0206 [-0.011, 0.0456] p 0.2719 nonzero 15 | P10 +0.0161 [-0.004, 0.0353]
+FUSE test | paper rule - cross-encoder | +0.0033 [-0.0385, 0.0514] p 0.8904 nonzero 16 | P10 -0.0032 [-0.031, 0.02]
+FUSE test | graph rule - paper rule | +0.0205 [-0.0418, 0.0628] p 0.4769 nonzero 22 | P10 +0.0194 [-0.0242, 0.05]
+FUSE test | chain+graph - Qwen3-Reranker | +0.1355 [0.069, 0.1949] p 0.0024 nonzero 27 | P10 +0.1452 [0.1, 0.19]
+FUSE test | CE text - Qwen3-Reranker | +0.2134 [0.1632, 0.2635] p 0.0008 nonzero 28 | P10 +0.2032 [0.1517, 0.2571]
+FUSE test | LTR text - LTR text single | -0.0027 [-0.0136, 0.0145] p 0.7227 nonzero 24 | P10 -0.0129 [-0.0207, -0.0037]
+FUSE test | LTR text+graph - M7 rule | +0.0881 [0.012, 0.1603] p 0.0576 nonzero 26 | P10 +0.0774 [-0.0, 0.1458]
+FUSE test | LIN text+graph - LIN text single | -0.0105 [-0.0382, 0.0256] p 0.5281 nonzero 25 | P10 -0.0129 [-0.0375, 0.0111]
+FUSE test | LTR text+graph,G-cand - LTR text+graph | -0.0059 [-0.0321, 0.0215] p 0.6397 nonzero 23 | P10 -0.0032 [-0.0346, 0.0286]
+FUSE test | LTR text+links - LTR text | +0.0117 [-0.0005, 0.0215] p 0.0854 nonzero 23 | P10 +0.0194 [-0.0032, 0.0375]
+FUSE test | LTR text+search - LTR text | +0.0038 [-0.0048, 0.0113] p 0.4215 nonzero 20 | P10 +0.0065 [-0.008, 0.02]
+FUSE test | LTR text+relations - LTR text | -0.0015 [-0.0144, 0.0073] p 0.79 nonzero 21 | P10 +0.0065 [-0.008, 0.02]
+FUSE test | LTR text+symbolic - LTR text | +0.0162 [0.0029, 0.0256] p 0.0378 nonzero 22 | P10 +0.0226 [0.0, 0.0412]
+FUSE test | LTR text+grounded - LTR text | +0.0126 [-0.0063, 0.0305] p 0.2216 nonzero 25 | P10 +0.0161 [-0.0045, 0.0344]
+FUSE test | LTR graph-links - LTR text+graph | +0.0006 [-0.003, 0.0035] p 0.7576 nonzero 16 | P10 +0.0032 [0.0, 0.0097]
+FUSE test | LTR graph-search - LTR text+graph | -0.0007 [-0.0132, 0.0131] p 0.9206 nonzero 19 | P10 +0.0032 [-0.0071, 0.0156]
+FUSE test | LTR graph-relations - LTR text+graph | -0.0073 [-0.0174, 0.0] p 0.0932 nonzero 16 | P10 -0.0032 [-0.0139, 0.0077]
+FUSE test | LTR graph-chain - LTR text+graph | -0.0062 [-0.0231, 0.0086] p 0.4461 nonzero 22 | P10 -0.0097 [-0.0258, 0.0033]
+FUSE test | LTR graph-ce - LTR text+graph | -0.0049 [-0.02, 0.0115] p 0.5533 nonzero 24 | P10 +0.0000 [-0.0143, 0.0158]
+FUSE test | GNN text+graph - LTR text+graph | -0.0179 [-0.043, 0.0025] p 0.144 nonzero 24 | P10 -0.0129 [-0.0304, 0.0034]
+FUSE test | ENS text+graph - ENS text | -0.0124 [-0.0303, 0.0043] p 0.1964 nonzero 24 | P10 -0.0065 [-0.0324, 0.0136]

@@ -171,8 +171,43 @@ def figure_pipeline():
                                 edgecolor="#bfbfbf", linewidth=0.6, zorder=3))
     ax.text(3.2, 11.6, "Matched systems", fontsize=6.2, fontweight="bold", va="top", zorder=4)
     ax.text(3.2, 8.9, "M5  values co-occur in any event\nM6  one event, identical values\nM7  M6 + ancestry, containment\n"
-                      "M8  M7 + graded, conflict penalty", fontsize=5.5, va="top", linespacing=1.28, zorder=4)
+                      "M8  M7 + graded, conflict penalty", fontsize=5.1, va="top", linespacing=1.28, zorder=4)
     save(fig, "fig1_pipeline")
+
+
+def figure_witness():
+    """Schematic example of a witness subgraph and of the condition-by-condition verifier."""
+    fig = plt.figure(figsize=(W, W * 0.55)); ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 100); ax.set_ylim(0, 60); ax.axis("off")
+    head = lambda x, t: ax.text(x, 58.6, t, fontsize=7.0, fontweight="bold", va="top", ha="center")
+    head(12.5, "Conditions of $q$"); head(46, "Witness subgraph $G_{q,d}$"); head(85, "Condition verifier")
+    ys = (45, 31, 17)
+    ax.add_patch(Rectangle((26, 9.5), 40, 44, facecolor="#f7f7f7", edgecolor="#bfbfbf", linewidth=0.6, zorder=0))
+    ax.text(64.8, 10.6, "asserted by paper $d$", fontsize=5.8, style="italic", color=INK2, ha="right", va="bottom")
+    cond = [("$c_1$  disease", "non-small cell\nlung cancer"), ("$c_2$  gene", "EGFR"), ("$c_3$  treatment", "osimertinib")]
+    node = [(46, 45, "lung adenocarcinoma"), (39, 31, "EGFR"), (46, 17, "osimertinib")]
+    for y, (r, v) in zip(ys, cond):
+        ax.add_patch(FancyBboxPatch((2, y - 5), 21, 10, boxstyle="round,pad=0,rounding_size=1.4", facecolor="#f2f2f2", edgecolor=INK2, linewidth=0.8, zorder=3))
+        ax.text(12.5, y + 3.7, r, fontsize=6.3, fontweight="bold", ha="center", va="top", zorder=4)
+        ax.text(12.5, y - 1.7, v, fontsize=6.0, ha="center", va="center", zorder=4, linespacing=1.1)
+    for x, y, t in node:
+        ax.text(x, y, t, fontsize=6.2, ha="center", va="center", zorder=5, bbox=dict(boxstyle="round,pad=0.38", fc="#e8f0fc", ec=BLUE_D, lw=0.9))
+    arrow(ax, (36.9, 45), (23, 45), color=AQUA_D); ax.text(29.2, 46.0, "is a", fontsize=5.8, style="italic", color=AQUA_D, ha="center", va="bottom")
+    arrow(ax, (35.9, 31), (23, 31), color=INK2); ax.text(30.3, 32.0, "same", fontsize=5.8, style="italic", color=INK2, ha="center", va="bottom")
+    arrow(ax, (41.0, 17), (23, 17), color=INK2); ax.text(30.8, 18.0, "same", fontsize=5.8, style="italic", color=INK2, ha="center", va="bottom")
+    arrow(ax, (44.5, 18.6), (40.0, 29.2), color=BLUE_D); ax.text(43.4, 24.6, "inhibits", fontsize=5.8, style="italic", color=BLUE_D, ha="left", va="center")
+    arrow(ax, (51.0, 18.0), (52.5, 43.2), color=BLUE_D, rad=0.25); ax.text(56.6, 31, "treats", fontsize=5.8, style="italic", color=BLUE_D, ha="left", va="center")
+    fac = [r"$P(c_1\mid d,G)$", r"$P(c_2\mid d,G,c_1)$", r"$P(c_3\mid d,G,c_1,c_2)$"]
+    for k, (y, t) in enumerate(zip(ys, fac)):
+        ax.add_patch(FancyBboxPatch((72, y - 4), 26, 8, boxstyle="round,pad=0,rounding_size=1.4", facecolor="white", edgecolor=INK2, linewidth=0.8, zorder=3))
+        ax.text(85, y, t, fontsize=6.8, ha="center", va="center", zorder=4)
+        if k:
+            ax.text(85, y + 7, r"$\times$", fontsize=8, ha="center", va="center", zorder=4)
+        arrow(ax, (66, y), (72, y), color=INK2)
+    ax.add_patch(FancyBboxPatch((2, 0.8), 96, 6.2, boxstyle="round,pad=0,rounding_size=1.4", facecolor="#fff0e6", edgecolor="#b4501c", linewidth=0.9, zorder=3))
+    ax.text(50, 3.9, "Ranking: text scores $+$ verifier $+$ links, relations and conjunctive PageRank;  $G_{q,d}$ is returned as the explanation", fontsize=6.0, ha="center", va="center", zorder=4)
+    arrow(ax, (85, 13), (85, 7), color="#b4501c"); arrow(ax, (46, 9.5), (46, 7), color="#b4501c")
+    save(fig, "fig_witness")
 
 
 # ------------------------------------------------------------------------------------------------ data figures
@@ -449,6 +484,7 @@ def figure_learned():
 
 if __name__ == "__main__":
     figure_pipeline()
+    figure_witness()
     figure_collection()
     figure_extraction()
     figure_probes()

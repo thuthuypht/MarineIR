@@ -244,3 +244,12 @@ Luật: test F1 0,653 (P 0,82, R 0,54); hai pha P 0,85, R 0,23, F1 0,365 [0,25�
 - Đối chứng M6n (khớp chuỗi lồng) chỉ kém M7 0,003–0,004: phần lớn lợi ích của subclass có thể đạt bằng khớp chuỗi.
 - Nhãn LLM so với nhãn người trên cùng 2.005 cặp: kappa 0,33 (Phi-4), 0,16 (Llama). Phi-4 thổi phồng M9−M3 lên 0,150 (nhãn người: 0,036).
 - Nhãn liên quan của pool thủy sản chưa được chuyên gia kiểm chứng; bài báo nêu đây là hạn chế.
+
+## Kaggle version 14–19 (28–29/12/2026, code 2.1.x–2.2.1): witness graph (knowledge graph + GraphRAG)
+
+- **Phát triển (version 14–17, chỉ dùng topic 2017–2019).** Version 14: lỗi annotation không có mention; version 15: dùng nhầm KG cũ (đã thêm kiểm tra phiên bản KG); version 16: hết bộ nhớ GPU ở một shard; version 17: chạy đủ. Đánh giá chéo 5 phần, các topic cùng bệnh nằm trong một phần.
+- **Khóa cấu hình.** Protocol ở đầu `tools/graph_rag.py`, commit `33191f5` (28/12/2026, 20:06 giờ Việt Nam), trước khi tải dữ liệu TREC-PM 2020.
+- **Test (version 18, 4 giờ 10 phút, chạy một lần, 31 topic).** Primary: thêm đồ thị vào hệ văn bản mạnh nhất +0,006 [−0,008; +0,024], p = 0,476, **không đạt ý nghĩa**. Còn giữ được sau Holm: verifier theo từng điều kiện so với Qwen3-Reranker +0,120; fact đúng bài so với fact của bài khác +0,090; hệ đầy đủ so với Qwen3-Reranker +0,229. Không lặp lại được: PageRank kết hợp theo điều kiện (dev +0,060; test −0,013).
+- **Version 18, stage marine lỗi kỹ thuật:** Kaggle tự giải nén `pairs.jsonl.gz`. Đã sửa ở 2.2.1 và chạy lại riêng stage này ở version 19, giữ nguyên cấu hình.
+- **Version 19:** ba biến thể verifier chạy xong, bước chấm nhãn dừng vì notebook thiếu biến `TARGET`. **Version 20 (code 2.2.2, 25 phút, chạy đủ):** dùng lại điểm verifier của version 19, hai judge chấm thêm 365 bài.
+- **Kết quả trên 40 câu hỏi thủy sản (nhãn LLM, tạm thời, judge chính Phi-4, mọi câu hỏi):** verifier có fact so với M3 −0,014 [−0,125; +0,095]; fact so với không fact −0,020 [−0,136; +0,092]; verifier không fact so với M9 −0,091 [−0,168; −0,015]; fact đúng so với fact của bài khác +0,248 [+0,148; +0,355]. Với 61% số bài được chấm mức 2, fact phủ nhận ít nhất một điều kiện (index sự kiện còn thiếu).
