@@ -75,7 +75,7 @@ L_STRONG      = True    # L: rank the natural queries with the strong text profi
 L_EXTERNAL    = True    # L: TREC-COVID check of the judges (ir_datasets beir/trec-covid; BM25, MiniLM CE, bge-reranker-v2-m3)
 RUN_L2        = False   # L2: judges on the assessor calibration set + evaluation at the fixed default lambda/mu
 L2_FIXED      = (0.25, 1.0)   # L2: lambda, mu of the probes (sensitivity to the selection on the training families)
-RUN_L3        = True    # L3: judge configurations checked against human labels (TREC-COVID NIST, calibration set) -> MarineIR labels
+RUN_L3        = False   # L3: judge configurations checked against human labels (TREC-COVID NIST, calibration set) -> MarineIR labels
 JUDGE_CANDIDATES = [      # L3: (spec, label the MarineIR pools?); '#primed' starts the answer with "Grade:", '@4bit' loads in 4 bit
     ('NousResearch/Meta-Llama-3.1-8B-Instruct', False),        # configuration of run 11 (its MarineIR labels are reused)
     ('NousResearch/Meta-Llama-3.1-8B-Instruct#primed', True),
@@ -83,6 +83,7 @@ JUDGE_CANDIDATES = [      # L3: (spec, label the MarineIR pools?); '#primed' sta
     ('ibm-granite/granite-3.3-8b-instruct#primed', True),
     ('microsoft/phi-4@4bit#primed,microsoft/Phi-3.5-mini-instruct#primed', True),
 ]
+RUN_PM        = True    # M: TREC Precision Medicine 2017-2019 with NIST human labels (tools/trec_pm.py; protocol in its docstring)
 RUN_ROLES     = False   # H: role classifier (done in run 4)
 ROLE_SHEET_WITH_GOLD = 'annotations/roles/role_annotation_gold.csv'   # H: expert gold (shipped with the code); None = silver plumbing test
 ROLE_SEEDS    = [13, 21, 42, 77, 2026]   # H: one DeBERTa run per seed; the summary reports mean, SD and a bootstrap vs the rules
@@ -576,6 +577,26 @@ def stage_l3():
     print('summary: /kaggle/working/judge_results_l3.json')
 if RUN_L3:
     stage('L3 judge selection + MarineIR labels', stage_l3)
+"""),
+    md("## M. TREC Precision Medicine with human labels\nThe scoring rule of M5-M7 and the LLM reranker M9 on 120 public topics (disease + gene) with NIST-organised judgments; the protocol is fixed in the docstring of `tools/trec_pm.py`. RESULT lines start with PM and PMJUDGE."),
+    code("""
+def stage_m():
+    sh('pip install -q rank_bm25 bitsandbytes 2>&1 | tail -1')
+    base = WORK / 'results' / 'trec_pm_pinned'; strong = WORK / 'results' / 'trec_pm_strong'
+    cache = '/kaggle/working/trec_pm_pubmed.jsonl.gz'
+    sh(f'python tools/trec_pm.py prepare --out "{base}" --profile pinned --cache {cache}')
+    sh(f'python tools/trec_pm.py analyse --run "{base}"')
+    def strong_run():
+        sh(f'python tools/trec_pm.py prepare --out "{strong}" --profile strong --cache {cache}')
+        sh(f'python tools/trec_pm.py analyse --run "{strong}"')
+    stage('M strong text profile', strong_run)
+    sh(f'python tools/trec_pm.py llm --run "{base}" --batch 8')
+    sh(f'python tools/trec_pm.py analyse --run "{base}"')
+    sh(f'python tools/trec_pm.py pairs --run "{base}"')
+    sh(f'python tools/llm_judge.py --pairs "{base / "pairs.jsonl"}" --domain "precision medicine" --generic-rules --model "microsoft/phi-4@4bit#primed" --model "NousResearch/Meta-Llama-3.1-8B-Instruct#primed" --batch 8')
+    sh(f'python tools/trec_pm.py judges --run "{base}" --judge "{latest("judge")}"')
+if RUN_PM:
+    stage('M TREC-PM', stage_m)
 """),
     md("## H. Role classifier\nWith `ROLE_SHEET_WITH_GOLD` set (default: the expert gold shipped with the code), DeBERTa-v3-base is trained once per seed in `ROLE_SEEDS` on the train articles, the threshold is chosen on dev, and `tools/role_summary.py` reports test micro F1 (mean ± SD over seeds) against the rules with an article-level bootstrap, for every entry of `ROLE_VARIANTS` (DeBERTa-v3-base with typed entity markers; the same with design weights; BiomedBERT), plus rules-first hybrids and seed ensembles (`ROLE_COMBINE`); `tools/role_population.py` gives the two-phase estimate over all candidate sentences of the test articles, and `tools/role_results.py` prints one `RESULT` line per system and writes `/kaggle/working/role_results.json`. With `None`, `--silver` only checks the plumbing (**never report those numbers**)."),
     code("""

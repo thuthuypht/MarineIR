@@ -24,6 +24,8 @@ ontology edges behind every adjustment.
 | `annotations/practice/` | assessor calibration round (relevance grades on two engineering probes) |
 | `annotations/pilot/`, `annotations/roles/kaggle_*.json` | results of the GPU runs on Kaggle used in the manuscript |
 | `annotations/llmjudge/` | LLM relevance labels: judge configurations and their agreement with NIST and expert labels, evaluation summaries, median-of-three labels |
+| `annotations/trec_pm/` | results of the TREC Precision Medicine test with human labels (Kaggle run 13) |
+| `config/trec_pm_vocab.json` | disease names and subclasses (Disease Ontology, release 2026-12-22, CC0) and gene names for that test |
 | `results/` | run directories (manifest, inputs, outputs and checksums of every run) |
 | `notebooks/MarineIR_v2_kaggle.ipynb` | all GPU stages (Kaggle, two T4 cards) |
 | `tests/` | regression and invariance tests |
@@ -57,6 +59,7 @@ python evidence/llm_from_results.py           # LLM baselines and pre-judgment s
 python evidence/make_figures.py               # all figures (PDF and 600-dpi PNG)
 python evidence/judge_from_log.py             # LLM-judge agreement and ranking results (Tables 5-7)
 python evidence/verify_judge_numbers.py       # checks those numbers against the run directories in results/
+python evidence/pm_from_log.py                # TREC Precision Medicine test (Tables 8-10)
 ```
 
 Every run directory in `results/` has a `manifest.json` with the code version,
@@ -77,9 +80,31 @@ experts' calibration set (`tools/judge_practice.py`). The primary judge is the c
 linear-weighted kappa against NIST (Phi-4, 4-bit, primed prompt; stage L3 of the notebook). `run.py evaluate --qrels`
 evaluates a ranking run with any label set and `tools/eval_report.py` summarises the evaluations; the 26 evaluation
 runs of 26 December 2026 hold the per-question results of Tables 6-7 and of the median-of-three check
-(`tools/median_labels.py`). Expert judgments of a stratified validation sample of 180 pairs (`tools/validation_sample.py`,
-scored with `tools/validation_score.py`) will be added when they are complete. These labels are provisional: they
+(`tools/median_labels.py`). No expert has validated the labels of the marine
+pool; the article states this as a limitation. These labels are provisional: they
 are LLM output, reported as such in the manuscript.
+
+## TREC Precision Medicine test with human labels (code 2.0.34)
+
+`tools/trec_pm.py` applies the scoring rule (all conditions supported by one unit, with or without ontology subclasses) to
+120 topics of TREC Precision Medicine 2017-2019; its header holds the protocol, fixed before any ranking result was seen.
+The weight is chosen on 2017 and tested on 90 topics of 2018-2019. Topics and judgments are downloaded from NIST and abstracts from PubMed;
+they are not redistributed here. Main text profile, nDCG@10 (95% interval over 44 diseases):
+
+| Contrast | Difference |
+|---|---|
+| evidence term vs text reranker (M7-M3) | +0.049 [+0.024, +0.088] |
+| subclass inference (M7-M6, primary) | +0.011 [-0.004, +0.036]; strong text profile +0.020 [+0.006, +0.043] |
+| one sentence vs whole abstract (M6-M5) | -0.007 [-0.025, +0.012] |
+| zero-shot LLM reranker vs evidence (M9-M7) | -0.015 [-0.065, +0.020] |
+
+With Phi-4 labels instead of human labels, the gain of the LLM reranker over the text baseline appears four times larger
+(+0.150 vs +0.036), so LLM labels should not be used alone to rank LLM-based systems.
+
+```bash
+python tools/trec_pm.py prepare --out results/trec_pm_pinned   # GPU, internet access
+python tools/trec_pm.py analyse --run results/trec_pm_pinned
+```
 
 ## Licences
 
