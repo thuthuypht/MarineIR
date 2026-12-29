@@ -232,9 +232,27 @@ def cmd_report(a):
     rep["contrasts"] = C; rep["topics"] = {q: {n: round(V["nDCG10"][n][q], 4) for n in O} for q in qs}; pm.dump(a.out / "report.json", rep)
 
 
+def cmd_posthoc(a):
+    """Exploratory, written after the test had been read: would any second scorer help as much as the trained verifier? Same scores, no model runs."""
+    top = json.loads((a.out / "topics.json").read_text()); R = qrels(a.out); rows = [r for r in gr.jl(a.out / "pairs.jsonl.gz") if r["text"]]; S = systems(a.out, rows); K = list(S["text"]); z = cs.zscore; mean = lambda v: sum(v) / len(v)
+    E = {f"{r['qid']}|{r['id']}": float(min(r["lev"]) >= 2) for r in rows}; add = lambda s, w, x: {k: s[k] + w * x[k] for k in K}; Z = {n: z(S[n]) for n in ("BM25", "dense", "Qwen3-Reranker", "verifier zero-shot", "overall0", "overall1", "cond0", "cond1")}
+    for n in Z:
+        for w in (.25, .5, 1.0):
+            S[f"text + {w} {n}"] = add(S["text"], w, Z[n])
+    S["text + rule"] = add(S["text"], .5, E); S["full + rule"] = add(S["full"], .5, E); S["verifier zero-shot + rule"] = add(Z["verifier zero-shot"], .5, E); S["cond1 + rule"] = add(Z["cond1"], .5, E)
+    qs = [q for q in sorted(top) if any(g >= 1 for g in R[q].values())]; clus = {q: top[q]["cluster"] for q in qs}; V = {}
+    for n in S:
+        o = cs.order(S[n]); V[n] = {q: pm.ndcg(o[q], R[q]) for q in qs}
+        if "+" in n and n != "BM25 + names":
+            print(f"GEN posthoc | {n} | nDCG10 {mean(list(V[n].values())):.4f} | P10 {mean([pm.p10(o[q], R[q]) for q in qs]):.4f}")
+    for x, y in [(f"text + 0.5 {n}", "text") for n in ("BM25", "dense", "Qwen3-Reranker", "verifier zero-shot", "overall1")] + [("full", "text + 0.5 verifier zero-shot"), ("full, one label", "text + 0.5 verifier zero-shot"), ("full", "text + 0.5 Qwen3-Reranker"), ("full, one label", "text + 0.5 Qwen3-Reranker"), ("text + rule", "text"), ("full + rule", "full"), ("graph rule", "cross-encoder fine-tuned"), ("graph rule", "verifier zero-shot"), ("verifier zero-shot + rule", "verifier zero-shot"), ("cond1 + rule", "cond1")]:
+        c = pm.cluster_test({q: V[x][q] - V[y][q] for q in qs}, clus, B=5000); print(f"GEN posthoc | {x} - {y} | {c['delta']:+.4f} {c['ci95']} p {c['p']} nonzero {c['nonzero']}")
+    d = {q: V["full"][q] - V["text"][q] for q in qs}; loo = [mean([v for q, v in d.items() if clus[q] != g]) for g in sorted(set(clus.values()))]; print(f"GEN posthoc primary: better {sum(v > 1e-9 for v in d.values())}, worse {sum(v < -1e-9 for v in d.values())}, equal {sum(abs(v) <= 1e-9 for v in d.values())}; leaving out one group of topics {min(loo):+.4f} to {max(loo):+.4f}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = ap.add_subparsers(dest="cmd", required=True)
-    for n in ("build", "prepare", "report"):
+    for n in ("build", "prepare", "report", "posthoc"):
         p = s.add_parser(n); p.add_argument("--out", type=Path, required=True); p.add_argument("--tmp", default="/tmp/pubtator")
     a = ap.parse_args(); globals()[f"cmd_{a.cmd}"](a)
 

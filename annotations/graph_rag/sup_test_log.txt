@@ -1,0 +1,75 @@
+GEN topics 40 | judged abstracts found 34623 (243s)
+GEN {'topics': 40, 'corpus': 34623, 'judged_missing_in_pubmed': 10, 'entity_rows': 184841, 'relations': 83682, 'seconds': 391}
+GEN prepared 5032 pairs, with facts 0.599, all concepts supported 0.439, models {'profile': 'strong', 'device': 'cuda', 'gpu': 'Tesla T4', 'torch': '2.11.0+cu130', 'transformers': '5.20.2', 'fp16': True, 'dense': {'repo': 'BAAI/bge-base-en-v1.5', 'revision': 'main', 'max_length': 512, 'commit': 'a5beb1e3e68b9ab74eb54cfd186867f64f240e1a'}, 'cross': {'repo': 'BAAI/bge-reranker-v2-m3', 'revision': 'main', 'max_length': 512, 'commit': '953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e'}, 'batch': 32} (389s)
+GEN example 115 ('7552993', [('gene', '"Nur77" is another name of Nurr-77')], [0, 3])
+GEN example 116 ('7497000', [('disease', '"malignancy" is another name of cancer'), ('the paper reports', 'malignancy inhibits WT1; malignancy is associated with insulin-like growth factor I (IGF-I) receptor')], [3, 3])
+GEN example 134 ('7507247', [('the paper reports', 'CF is associated with CFTR')], [3, 0])
+SUP scored gen_cond1.1.json: 2516 pairs
+SUP scored gen_cond1.0.json: 2516 pairs
+SUP scored gen_overall0.1.json: 2516 pairs
+SUP scored gen_overall0.0.json: 2516 pairs
+SUP scored gen_cond0.0.json: 2516 pairs
+SUP scored gen_cond0.1.json: 2516 pairs
+SUP scored gen_overall1.0.json: 2516 pairs
+SUP scored gen_overall1.1.json: 2516 pairs
+CE text2 trained on 120 topics, 42600 pairs; 5032 pairs of the other collection scored (1493s)
+CE text trained on 120 topics, 42554 pairs; 5032 pairs of the other collection scored (1499s)
+CE text2 trained on 120 topics, 42526 pairs; 5032 pairs of the other collection scored (1485s)
+CE text trained on 120 topics, 42526 pairs; 5032 pairs of the other collection scored (1497s)
+SUP reranker rerank.1.json: 2516 pairs
+SUP reranker rerank.0.json: 2516 pairs
+SUP scored zero.1.json: 2516 pairs
+SUP scored zero.0.json: 2516 pairs
+GEN topics with a relevant abstract 39 of 40, clusters 27, judged pairs 31781, relevant 3621
+GEN capped recall of the candidates {'text': 0.5353, 'graph': 0.5146}
+GEN test | BM25 | nDCG10 0.4072 | P10 0.3974 | AP100 0.2019 | gene-disease 0.491 gene-gene 0.412 gene-process 0.336 mutation 0.390
+GEN test | BM25 + names | nDCG10 0.3540 | P10 0.3769 | AP100 0.1734 | gene-disease 0.517 gene-gene 0.315 gene-process 0.269 mutation 0.312
+GEN test | dense | nDCG10 0.4383 | P10 0.4333 | AP100 0.2025 | gene-disease 0.543 gene-gene 0.378 gene-process 0.495 mutation 0.332
+GEN test | cross-encoder | nDCG10 0.4479 | P10 0.4641 | AP100 0.2097 | gene-disease 0.599 gene-gene 0.407 gene-process 0.399 mutation 0.382
+GEN test | graph rule | nDCG10 0.5107 | P10 0.5256 | AP100 0.2327 | gene-disease 0.687 gene-gene 0.496 gene-process 0.451 mutation 0.408
+GEN test | Qwen3-Reranker | nDCG10 0.4766 | P10 0.5000 | AP100 0.2335 | gene-disease 0.638 gene-gene 0.415 gene-process 0.479 mutation 0.368
+GEN test | verifier zero-shot | nDCG10 0.4843 | P10 0.4974 | AP100 0.2340 | gene-disease 0.538 gene-gene 0.555 gene-process 0.491 mutation 0.361
+GEN test | verifier zero-shot:conditions | nDCG10 0.4798 | P10 0.4923 | AP100 0.2307 | gene-disease 0.510 gene-gene 0.550 gene-process 0.506 mutation 0.360
+GEN test | verifier zero-shot:overall | nDCG10 0.4586 | P10 0.4718 | AP100 0.2169 | gene-disease 0.615 gene-gene 0.456 gene-process 0.421 mutation 0.342
+GEN test | verifier zero-shot:min | nDCG10 0.4996 | P10 0.5051 | AP100 0.2305 | gene-disease 0.553 gene-gene 0.532 gene-process 0.534 mutation 0.382
+GEN test | overall0 | nDCG10 0.5257 | P10 0.5051 | AP100 0.2544 | gene-disease 0.680 gene-gene 0.475 gene-process 0.505 mutation 0.439
+GEN test | overall1 | nDCG10 0.5269 | P10 0.5333 | AP100 0.2537 | gene-disease 0.725 gene-gene 0.490 gene-process 0.486 mutation 0.402
+GEN test | cond0 | nDCG10 0.5045 | P10 0.5179 | AP100 0.2491 | gene-disease 0.559 gene-gene 0.535 gene-process 0.536 mutation 0.391
+GEN test | cond0:conditions | nDCG10 0.4875 | P10 0.5051 | AP100 0.2464 | gene-disease 0.526 gene-gene 0.542 gene-process 0.526 mutation 0.361
+GEN test | cond0:overall | nDCG10 0.5114 | P10 0.5179 | AP100 0.2455 | gene-disease 0.621 gene-gene 0.544 gene-process 0.500 mutation 0.385
+GEN test | cond0:min | nDCG10 0.5123 | P10 0.5231 | AP100 0.2518 | gene-disease 0.609 gene-gene 0.549 gene-process 0.536 mutation 0.358
+GEN test | cond1 | nDCG10 0.5043 | P10 0.5231 | AP100 0.2474 | gene-disease 0.581 gene-gene 0.509 gene-process 0.529 mutation 0.399
+GEN test | cond1:conditions | nDCG10 0.5048 | P10 0.5256 | AP100 0.2482 | gene-disease 0.566 gene-gene 0.519 gene-process 0.536 mutation 0.400
+GEN test | cond1:overall | nDCG10 0.4900 | P10 0.5026 | AP100 0.2469 | gene-disease 0.560 gene-gene 0.527 gene-process 0.504 mutation 0.372
+GEN test | cond1:min | nDCG10 0.5101 | P10 0.5179 | AP100 0.2540 | gene-disease 0.598 gene-gene 0.518 gene-process 0.544 mutation 0.381
+GEN test | cross-encoder fine-tuned | nDCG10 0.5123 | P10 0.5026 | AP100 0.2501 | gene-disease 0.619 gene-gene 0.444 gene-process 0.562 mutation 0.417
+GEN test | text | nDCG10 0.5210 | P10 0.5000 | AP100 0.2487 | gene-disease 0.653 gene-gene 0.466 gene-process 0.544 mutation 0.416
+GEN test | full | nDCG10 0.5449 | P10 0.5308 | AP100 0.2605 | gene-disease 0.671 gene-gene 0.518 gene-process 0.541 mutation 0.447
+GEN test | full, no facts | nDCG10 0.5440 | P10 0.5282 | AP100 0.2589 | gene-disease 0.682 gene-gene 0.510 gene-process 0.537 mutation 0.443
+GEN test | full, one label | nDCG10 0.5540 | P10 0.5436 | AP100 0.2586 | gene-disease 0.684 gene-gene 0.497 gene-process 0.574 mutation 0.456
+GEN test | full, graph candidates | nDCG10 0.5556 | P10 0.5410 | AP100 0.2557 | gene-disease 0.673 gene-gene 0.523 gene-process 0.557 mutation 0.466
+GEN test | primary | full - text | +0.0239 [0.0033, 0.0525] p 0.0356 nonzero 25 | P10 +0.0308 [0.0075, 0.0636] | AP100 +0.0118 [0.002, 0.024]
+GEN test | secondary | cond1 - overall0 | -0.0215 [-0.0683, 0.0232] p 0.3673 holm 1 nonzero 34 | P10 +0.0179 [-0.0214, 0.0571] | AP100 -0.0070 [-0.0217, 0.0069]
+GEN test | secondary | cond0 - overall0 | -0.0212 [-0.0549, 0.0089] p 0.192 holm 1 nonzero 33 | P10 +0.0128 [-0.0179, 0.0452] | AP100 -0.0053 [-0.022, 0.0073]
+GEN test | secondary | cond1 - cond0 | -0.0003 [-0.0332, 0.039] p 0.9918 holm 1 nonzero 32 | P10 +0.0051 [-0.0229, 0.0412] | AP100 -0.0017 [-0.0133, 0.0099]
+GEN test | secondary | cond1 - verifier zero-shot | +0.0200 [-0.0235, 0.0714] p 0.4377 holm 1 nonzero 32 | P10 +0.0256 [-0.0143, 0.0727] | AP100 +0.0134 [-0.0014, 0.0301]
+GEN test | secondary | full - full, one label | -0.0090 [-0.0223, 0.0026] p 0.187 holm 1 nonzero 26 | P10 -0.0128 [-0.0289, 0.0] | AP100 +0.0019 [-0.0045, 0.0093]
+GEN test | secondary | full - cross-encoder fine-tuned | +0.0326 [-0.0016, 0.0788] p 0.0938 holm 0.6566 nonzero 31 | P10 +0.0282 [-0.0028, 0.075] | AP100 +0.0103 [-0.007, 0.0297]
+GEN test | secondary | full - Qwen3-Reranker | +0.0683 [0.0106, 0.1291] p 0.037 holm 0.296 nonzero 35 | P10 +0.0308 [-0.0195, 0.08] | AP100 +0.0270 [0.0029, 0.0486]
+GEN test | secondary | cond1 - cross-encoder fine-tuned | -0.0081 [-0.0543, 0.0421] p 0.7333 holm 1 nonzero 34 | P10 +0.0205 [-0.0231, 0.0758] | AP100 -0.0027 [-0.0283, 0.0291]
+GEN test | descriptive | cond1 - overall1 | -0.0227 [-0.0585, 0.0088] p 0.1744 nonzero 34 | P10 -0.0103 [-0.0441, 0.0235] | AP100 -0.0063 [-0.0254, 0.0082]
+GEN test | descriptive | overall1 - overall0 | +0.0012 [-0.0379, 0.051] p 0.961 nonzero 34 | P10 +0.0282 [-0.0075, 0.0677] | AP100 -0.0007 [-0.019, 0.0227]
+GEN test | descriptive | full, no facts - text | +0.0231 [0.0051, 0.0476] p 0.02 nonzero 27 | P10 +0.0282 [0.0054, 0.0568] | AP100 +0.0102 [0.0022, 0.0203]
+GEN test | descriptive | full, one label - text | +0.0330 [0.0127, 0.0613] p 0.0028 nonzero 29 | P10 +0.0436 [0.0187, 0.0784] | AP100 +0.0099 [0.0008, 0.0214]
+GEN test | descriptive | full, no facts - full, one label | -0.0099 [-0.0214, 0.0] p 0.0798 nonzero 26 | P10 -0.0154 [-0.0308, -0.0024] | AP100 +0.0003 [-0.0063, 0.0073]
+GEN test | descriptive | full - cond1 | +0.0407 [-0.0039, 0.0934] p 0.1008 nonzero 33 | P10 +0.0077 [-0.027, 0.05] | AP100 +0.0131 [-0.0057, 0.031]
+GEN test | descriptive | cond1 - Qwen3-Reranker | +0.0277 [-0.0387, 0.0885] p 0.4157 nonzero 36 | P10 +0.0231 [-0.0243, 0.0727] | AP100 +0.0139 [-0.0106, 0.0332]
+GEN test | descriptive | overall0 - Qwen3-Reranker | +0.0491 [-0.0027, 0.0977] p 0.0926 nonzero 35 | P10 +0.0051 [-0.0355, 0.0463] | AP100 +0.0209 [0.0037, 0.0363]
+GEN test | descriptive | cond1 - cross-encoder | +0.0564 [0.0007, 0.1066] p 0.048 nonzero 34 | P10 +0.0590 [0.0105, 0.1171] | AP100 +0.0377 [0.0133, 0.0616]
+GEN test | descriptive | cross-encoder fine-tuned - cross-encoder | +0.0645 [0.0062, 0.1159] p 0.0388 nonzero 36 | P10 +0.0385 [-0.0231, 0.0976] | AP100 +0.0404 [0.0079, 0.0681]
+GEN test | descriptive | full - BM25 | +0.1378 [0.0714, 0.2062] p 0.0014 nonzero 36 | P10 +0.1333 [0.0703, 0.2061] | AP100 +0.0585 [0.0203, 0.0911]
+GEN test | descriptive | cross-encoder - BM25 | +0.0407 [-0.0351, 0.113] p 0.2989 nonzero 34 | P10 +0.0667 [0.0031, 0.1341] | AP100 +0.0078 [-0.0294, 0.0443]
+GEN test | descriptive | graph rule - cross-encoder | +0.0628 [0.0319, 0.0949] p 0.0006 nonzero 19 | P10 +0.0615 [0.0314, 0.0973] | AP100 +0.0230 [0.0119, 0.0351]
+GEN test | descriptive | full, graph candidates - full | +0.0107 [-0.0018, 0.0233] p 0.1282 nonzero 15 | P10 +0.0103 [-0.0075, 0.0262] | AP100 -0.0048 [-0.0161, 0.0084]
+ALL STAGES OK
+total 124 min

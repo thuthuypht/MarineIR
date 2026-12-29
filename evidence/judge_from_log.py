@@ -85,12 +85,12 @@ for k, lab in LABS.items():
     for s in SYS:
         out[f"jr{k}{s.replace('9ev', 'Nev').replace('h', 'H')}"] = nd(lab, s)
 con_rows = []
-spec = [("M7 $-$ M6 (primary), test", "main", "M7-M6"), ("M7 $-$ M6, inference-eligible test questions", "main", "Etest"),
-        ("M6 $-$ M5, test", "main", "M6-M5"), ("M7 $-$ M3, test", "main", "M7-M3"), ("M4 $-$ M3, test", "main", "M4-M3"),
-        ("M7h $-$ M6h, test", "main", "M7h-M6h"), ("M9 $-$ M3, all questions", "main", "AM9-M3"),
-        ("M7 $-$ M9, all questions", "main", "AM7-M9"), ("M9ev $-$ M9, all questions", "main", "AM9ev-M9"),
-        ("M7 $-$ M6, test, strong text profile", "strong", "M7-M6"), ("M7 $-$ M3, test, strong text profile", "strong", "M7-M3"),
-        ("M7 $-$ M6, test, fixed $\\lambda=0.25$, $\\mu=1$", "main-fixed", "M7-M6")]
+spec = [("M7 $-$ M6 (primary)", "main", "M7-M6"), ("M7 $-$ M6, eligible$^{a}$", "main", "Etest"),
+        ("M6 $-$ M5", "main", "M6-M5"), ("M7 $-$ M3", "main", "M7-M3"), ("M4 $-$ M3", "main", "M4-M3"),
+        ("M7h $-$ M6h", "main", "M7h-M6h"), ("M9 $-$ M3, all", "main", "AM9-M3"),
+        ("M7 $-$ M9, all", "main", "AM7-M9"), ("M9ev $-$ M9, all", "main", "AM9ev-M9"),
+        ("M7 $-$ M6, strong", "strong", "M7-M6"), ("M7 $-$ M3, strong", "strong", "M7-M3"),
+        ("M7 $-$ M6, fixed$^{b}$", "main-fixed", "M7-M6")]
 for title, kind, key in spec:
     cells = []
     for k in ("P", "L", "G"):

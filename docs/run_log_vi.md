@@ -253,3 +253,10 @@ Luật: test F1 0,653 (P 0,82, R 0,54); hai pha P 0,85, R 0,23, F1 0,365 [0,25�
 - **Version 18, stage marine lỗi kỹ thuật:** Kaggle tự giải nén `pairs.jsonl.gz`. Đã sửa ở 2.2.1 và chạy lại riêng stage này ở version 19, giữ nguyên cấu hình.
 - **Version 19:** ba biến thể verifier chạy xong, bước chấm nhãn dừng vì notebook thiếu biến `TARGET`. **Version 20 (code 2.2.2, 25 phút, chạy đủ):** dùng lại điểm verifier của version 19, hai judge chấm thêm 365 bài.
 - **Kết quả trên 40 câu hỏi thủy sản (nhãn LLM, tạm thời, judge chính Phi-4, mọi câu hỏi):** verifier có fact so với M3 −0,014 [−0,125; +0,095]; fact so với không fact −0,020 [−0,136; +0,092]; verifier không fact so với M9 −0,091 [−0,168; −0,015]; fact đúng so với fact của bài khác +0,248 [+0,148; +0,355]. Với 61% số bài được chấm mức 2, fact phủ nhận ít nhất một điều kiện (index sự kiện còn thiếu).
+
+## Kaggle version 21–26 (29/12/2026, code 2.3.x–2.4.1): học từ nhãn từng điều kiện, test thứ hai trên TREC Genomics 2005
+
+- **Version 21, 22:** lỗi kỹ thuật (Kaggle luôn gắn output mới nhất của notebook; `torchao` cũ xung đột với `peft`). **Version 23 (2 giờ 10 phút):** huấn luyện 4 verifier LoRA trên 2.692 cặp của 2017–2019, đánh giá trên 31 topic 2020 (dữ liệu phát triển). **Version 24 (CPU):** so các cách kết hợp với hệ văn bản.
+- **Khóa cấu hình.** Protocol ở đầu `tools/genomics2005.py`, commit `ca27b54` (29/12/2026), trước khi tải nhãn của TREC Genomics 2005.
+- **Test (version 25, 2 giờ 5 phút, chạy một lần, 39 topic có bài liên quan, 27 nhóm).** Primary: thêm verifier đã huấn luyện vào hệ kết hợp văn bản +0,024 [+0,003; +0,052], p = 0,036, **đạt ý nghĩa**. Nhãn từng điều kiện không hơn một nhãn chung (−0,021 khi đứng riêng; −0,009 trong hệ kết hợp); fact không tạo khác biệt (−0,000). Luật bằng chứng cộng vào cross-encoder chưa huấn luyện: +0,063 [+0,032; +0,095], p = 0,0006 (so sánh mô tả).
+- **Version 26 (CPU, phân tích thăm dò sau test):** thêm BM25 hoặc Qwen3-Reranker chưa huấn luyện vào cùng hệ văn bản cũng tăng +0,020 và +0,019; vì vậy một phần đáng kể của mức tăng có thể đến từ việc kết hợp nhiều hệ xếp hạng.

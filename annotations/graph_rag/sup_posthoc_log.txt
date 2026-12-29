@@ -1,0 +1,44 @@
+GEN posthoc | text + 0.25 BM25 | nDCG10 0.5379 | P10 0.5282
+GEN posthoc | text + 0.5 BM25 | nDCG10 0.5413 | P10 0.5385
+GEN posthoc | text + 1.0 BM25 | nDCG10 0.5336 | P10 0.5256
+GEN posthoc | text + 0.25 dense | nDCG10 0.5312 | P10 0.5077
+GEN posthoc | text + 0.5 dense | nDCG10 0.5327 | P10 0.5077
+GEN posthoc | text + 1.0 dense | nDCG10 0.5232 | P10 0.5026
+GEN posthoc | text + 0.25 Qwen3-Reranker | nDCG10 0.5368 | P10 0.5282
+GEN posthoc | text + 0.5 Qwen3-Reranker | nDCG10 0.5401 | P10 0.5308
+GEN posthoc | text + 1.0 Qwen3-Reranker | nDCG10 0.5424 | P10 0.5359
+GEN posthoc | text + 0.25 verifier zero-shot | nDCG10 0.5320 | P10 0.5179
+GEN posthoc | text + 0.5 verifier zero-shot | nDCG10 0.5368 | P10 0.5282
+GEN posthoc | text + 1.0 verifier zero-shot | nDCG10 0.5174 | P10 0.5205
+GEN posthoc | text + 0.25 overall0 | nDCG10 0.5420 | P10 0.5282
+GEN posthoc | text + 0.5 overall0 | nDCG10 0.5540 | P10 0.5436
+GEN posthoc | text + 1.0 overall0 | nDCG10 0.5552 | P10 0.5462
+GEN posthoc | text + 0.25 overall1 | nDCG10 0.5459 | P10 0.5308
+GEN posthoc | text + 0.5 overall1 | nDCG10 0.5575 | P10 0.5538
+GEN posthoc | text + 1.0 overall1 | nDCG10 0.5688 | P10 0.5667
+GEN posthoc | text + 0.25 cond0 | nDCG10 0.5400 | P10 0.5231
+GEN posthoc | text + 0.5 cond0 | nDCG10 0.5440 | P10 0.5282
+GEN posthoc | text + 1.0 cond0 | nDCG10 0.5581 | P10 0.5538
+GEN posthoc | text + 0.25 cond1 | nDCG10 0.5411 | P10 0.5282
+GEN posthoc | text + 0.5 cond1 | nDCG10 0.5449 | P10 0.5308
+GEN posthoc | text + 1.0 cond1 | nDCG10 0.5570 | P10 0.5538
+GEN posthoc | text + rule | nDCG10 0.5545 | P10 0.5308
+GEN posthoc | full + rule | nDCG10 0.5605 | P10 0.5462
+GEN posthoc | verifier zero-shot + rule | nDCG10 0.5016 | P10 0.5077
+GEN posthoc | cond1 + rule | nDCG10 0.5278 | P10 0.5308
+GEN posthoc | text + 0.5 BM25 - text | +0.0203 [-0.0053, 0.0519] p 0.1692 nonzero 31
+GEN posthoc | text + 0.5 dense - text | +0.0117 [-0.0079, 0.0325] p 0.2977 nonzero 32
+GEN posthoc | text + 0.5 Qwen3-Reranker - text | +0.0191 [0.0016, 0.036] p 0.0432 nonzero 33
+GEN posthoc | text + 0.5 verifier zero-shot - text | +0.0158 [-0.0101, 0.0454] p 0.2893 nonzero 28
+GEN posthoc | text + 0.5 overall1 - text | +0.0366 [0.0115, 0.0679] p 0.008 nonzero 29
+GEN posthoc | full - text + 0.5 verifier zero-shot | +0.0081 [-0.0175, 0.0348] p 0.5589 nonzero 30
+GEN posthoc | full, one label - text + 0.5 verifier zero-shot | +0.0171 [-0.0092, 0.0454] p 0.2334 nonzero 30
+GEN posthoc | full - text + 0.5 Qwen3-Reranker | +0.0048 [-0.02, 0.0364] p 0.7315 nonzero 30
+GEN posthoc | full, one label - text + 0.5 Qwen3-Reranker | +0.0139 [-0.008, 0.0415] p 0.2563 nonzero 31
+GEN posthoc | text + rule - text | +0.0335 [0.0117, 0.0617] p 0.0086 nonzero 15
+GEN posthoc | full + rule - full | +0.0156 [-0.0001, 0.04] p 0.108 nonzero 14
+GEN posthoc | graph rule - cross-encoder fine-tuned | -0.0017 [-0.064, 0.0641] p 0.9614 nonzero 36
+GEN posthoc | graph rule - verifier zero-shot | +0.0264 [-0.0407, 0.1025] p 0.5021 nonzero 34
+GEN posthoc | verifier zero-shot + rule - verifier zero-shot | +0.0173 [0.0063, 0.0317] p 0.0122 nonzero 13
+GEN posthoc | cond1 + rule - cond1 | +0.0235 [0.0073, 0.0424] p 0.0126 nonzero 13
+GEN posthoc primary: better 19, worse 6, equal 14; leaving out one group of topics +0.0176 to +0.0297

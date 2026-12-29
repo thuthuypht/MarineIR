@@ -44,9 +44,17 @@ stage('fuse', lambda: sh(f'{S} devfuse --run {RUN[0]} --out {OUT}'))
 shutil.rmtree(WORK / 'cache', ignore_errors=True); print('ALL STAGES OK' if not FAILED else 'FAILED: ' + '; '.join(FAILED))
 """
 
+POST_CPU = """
+OLD = sorted(Path(p).parent for p in glob.glob('/kaggle/input/**/genomics/report.json', recursive=True)); GEN = Path('/kaggle/working/genomics')
+if len(OLD) != 1: raise SystemExit(f'the output of the test is missing: {OLD}')
+shutil.copytree(OLD[0], GEN, dirs_exist_ok=True); print('kept', sorted(p.name for p in GEN.iterdir()))
+stage('posthoc', lambda: sh(f'python tools/genomics2005.py posthoc --out {GEN}'))
+shutil.rmtree(WORK / 'cache', ignore_errors=True); print('ALL STAGES OK' if not FAILED else 'FAILED: ' + '; '.join(FAILED))
+"""
+
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--test", action="store_true"); ap.add_argument("--fuse", action="store_true", help="CPU: combinations on the development topics"); ap.add_argument("--notebook", type=int, default=0, help="version of this notebook whose output is attached"); ap.add_argument("--code", type=int, default=25329710, help="dataset version id of marineir-v2-code"); ap.add_argument("--extra", type=int, nargs="*", default=[], help="further dataset version ids"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--test", action="store_true"); ap.add_argument("--fuse", action="store_true", help="CPU: combinations on the development topics"); ap.add_argument("--posthoc", action="store_true", help="CPU: exploratory controls on the stored scores of the test"); ap.add_argument("--notebook", type=int, default=0, help="version of this notebook whose output is attached"); ap.add_argument("--code", type=int, default=25329710, help="dataset version id of marineir-v2-code"); ap.add_argument("--extra", type=int, nargs="*", default=[], help="further dataset version ids"); a = ap.parse_args()
     main_nb = json.loads((ROOT / "notebooks" / "MarineIR_v2_kaggle.ipynb").read_text(encoding="utf-8"))
     setup = next("".join(c["source"]) for c in main_nb["cells"] if c["cell_type"] == "code" and "WORK = Path('/kaggle/working/INFORMATICA_MarineIR')" in "".join(c["source"]))
     cells = []
@@ -59,9 +67,9 @@ def main():
     if a.test:
         code((ROOT / "tools" / "genomics_cell.txt").read_text(encoding="utf-8"))
     else:
-        code(FUSE_CPU if a.fuse else DEV)
-    meta = {**main_nb["metadata"], "kaggle": {"accelerator": "none" if a.fuse else "nvidiaTeslaT4", "dataSources": [{"sourceType": "datasetVersion", "sourceId": i} for i in (CORPUS, a.code, GRAPH18, *a.extra)] + ([{"sourceType": "kernelVersion", "sourceId": a.notebook}] if a.notebook else []),
-                                              "isInternetEnabled": True, "language": "python", "sourceType": "notebook", "isGpuEnabled": not a.fuse}}
+        code(FUSE_CPU if a.fuse else POST_CPU if a.posthoc else DEV)
+    meta = {**main_nb["metadata"], "kaggle": {"accelerator": "none" if a.fuse or a.posthoc else "nvidiaTeslaT4", "dataSources": [{"sourceType": "datasetVersion", "sourceId": i} for i in (CORPUS, a.code, GRAPH18, *a.extra)] + ([{"sourceType": "kernelVersion", "sourceId": a.notebook}] if a.notebook else []),
+                                              "isInternetEnabled": True, "language": "python", "sourceType": "notebook", "isGpuEnabled": not (a.fuse or a.posthoc)}}
     out = ROOT / "notebooks" / "MarineIR_condition_kaggle.ipynb"; out.write_text(json.dumps({"cells": cells, "metadata": meta, "nbformat": 4, "nbformat_minor": 4}, indent=1, ensure_ascii=False), encoding="utf-8"); print(out, len(cells), "cells; test =", a.test)
 
 

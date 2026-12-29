@@ -29,10 +29,12 @@ language model one condition at a time, and for learning from human relevance la
 | `annotations/trec_pm/` | results of the TREC Precision Medicine test with human labels (Kaggle run 13) |
 | `config/trec_pm_vocab.json` | disease names and subclasses (Disease Ontology, release 2026-12-22, CC0) and gene names for that test |
 | `tools/graph_rag.py`, `annotations/graph_rag/` | witness-graph reranking on TREC Precision Medicine; header with the frozen test protocol; logged development and test results |
+| `tools/condition_sup.py`, `tools/genomics2005.py`, `config/genomics2005.json` | verifier trained with the assessors' labels for single conditions; second frozen test on the TREC 2005 Genomics Track (protocol in the header) |
 | `tools/graph_marine.py`, `data/marine_graph/` | the condition verifier on the 40 marine questions, with facts from the event index |
 | `results/` | run directories (manifest, inputs, outputs and checksums of every run) |
 | `notebooks/MarineIR_v2_kaggle.ipynb` | GPU stages of the event-based systems (Kaggle, two T4 cards) |
 | `notebooks/MarineIR_graph_kaggle.ipynb` | GPU stages of the witness-graph experiments (built by `tools/make_graph_notebook.py`; `--test` or `--marine`) |
+| `notebooks/MarineIR_condition_kaggle.ipynb` | GPU stages of the second frozen test (built by `tools/make_sup_notebook.py`; without `--test` it builds the training run) |
 | `tests/` | regression and invariance tests |
 | `evidence/` | scripts that recompute the numbers, tables and figures of the manuscript from `annotations/` and `results/` |
 | `docs/` | user guide and run log (Vietnamese) |
@@ -65,7 +67,8 @@ python evidence/make_figures.py               # all figures (PDF and 600-dpi PNG
 python evidence/judge_from_log.py             # LLM-judge agreement and ranking results
 python evidence/verify_judge_numbers.py       # checks those numbers against the run directories in results/
 python evidence/pm_from_log.py                # TREC Precision Medicine 2017-2019
-python evidence/graph_from_log.py             # witness-graph experiments, development and frozen test
+python evidence/graph_from_log.py             # witness-graph experiments, development and first frozen test
+python evidence/sup_from_log.py               # training on single conditions, second frozen test, exploratory controls
 ```
 
 Every run directory in `results/` has a `manifest.json` with the code version,
@@ -159,3 +162,25 @@ See `CITATION.cff`.
 ## Acknowledgment
 
 This research was funded by Nha Trang University for Science and Technology under grant number TR2026-13-06.
+
+## Second frozen test: TREC 2005 Genomics Track (code 2.4.0 and later)
+
+`tools/condition_sup.py` trains the verifier (LoRA on Qwen3-4B) with the separate labels that the assessors of TREC Precision
+Medicine 2017-2019 gave to disease, gene, focus and treatment; a comparison model sees only the overall label. The configuration
+was chosen on the 2020 topics (about 80 systems compared, logs in `annotations/graph_rag/sup_dev_log.txt` and
+`sup_fuse_log.txt`). The protocol is the header of `tools/genomics2005.py`; it was committed here (`ca27b54`) before the judgments
+of the Genomics Track were downloaded, and the test was run once (Kaggle version 25). 39 of the 40 topics have a relevant abstract.
+nDCG@10, 95% interval over 27 groups of topics:
+
+| Contrast | Difference | p |
+|---|---|---|
+| trained verifier added to the text combination (**primary**) | **+0.024 [+0.003, +0.052]** | 0.036 |
+| condition labels and facts vs one overall label, verifier alone | -0.021 [-0.068, +0.023] | n.s. (Holm) |
+| graph facts in the trained verifier | -0.000 [-0.033, +0.039] | n.s. (Holm) |
+| full system vs fine-tuned cross-encoder | +0.033 [-0.002, +0.079] | n.s. (Holm) |
+| evidence rule added to the untrained cross-encoder (descriptive) | +0.063 [+0.032, +0.095] | 0.0006, unadjusted |
+
+The primary contrast is confirmed, but not for the expected reason: condition labels and facts do not improve on one overall
+label. Exploratory controls written after the test (`genomics2005.py posthoc`, `sup_posthoc_log.txt`) show that adding BM25 or the
+untrained Qwen3-Reranker to the same text combination gains +0.020 and +0.019, so a good part of the gain may come from combining
+different rankers.
