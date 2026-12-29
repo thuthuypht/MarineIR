@@ -1,0 +1,19 @@
+# TREC Genomics 2005: frozen systems, one run
+GEN = Path('/kaggle/working/genomics'); GEN.mkdir(exist_ok=True); X = 'python tools/genomics2005.py'
+AD = {Path(p).parent.name: Path(p).parent for p in glob.glob('/kaggle/input/**/adapter_*/adapter_config.json', recursive=True)}
+if not {f'adapter_{x}' for x in ('overall0', 'overall1', 'cond0', 'cond1')} <= set(AD): raise SystemExit(f'adapters of the development version are missing: {sorted(AD)}')
+stage('build', lambda: sh(f'{X} build --out {GEN}'))
+stage('prepare', lambda: sh(f'{X} prepare --out {GEN}'))
+if FAILED: raise SystemExit('no test collection')
+P = f'--pairs {GEN}/pairs.jsonl.gz --docs {GEN}/documents.jsonl.gz'
+def shards(cmd, stem): both([f'{cmd} {P} --to {GEN}/{stem}.{i}.json --shard {i} --shards {N}' for i in range(N)])
+for arm, f in (('cond', 1), ('overall', 0), ('cond', 0), ('overall', 1)):
+    stage(f'{arm}{f}', lambda: shards(f'{S} score --arm {arm} --facts {f} --model {MODEL} --adapter {AD[f"adapter_{arm}{f}"]}', f'gen_{arm}{f}'))
+CE = 'python tools/graph_rag.py ce --model ncbi/MedCPT-Cross-Encoder --variant {v} --folds {f} --run {r} --apply {g}/pairs.jsonl.gz --docs {g}/documents.jsonl.gz --to {g}/ce.{f}{v}.json'
+def tuned(): both([' && '.join(CE.format(v=v, f=f, r=RUN[0], g=GEN) for f in (98, 99)) for v in ('text', 'text2')])     # four seeds, all topics of 2017-2019
+if len(RUN) != 1: raise SystemExit(f'attach the dataset marineir-graph-v18 once, found {RUN}')
+stage('cross-encoder', tuned)
+stage('reranker', lambda: shards(f'{S} rerank', 'rerank'))
+stage('zero-shot verifier', lambda: shards(f'{S} score --arm cond --facts 0 --model {MODEL}', 'zero'))
+stage('report', lambda: sh(f'{X} report --out {GEN}'))
+shutil.rmtree(WORK / 'cache', ignore_errors=True); print('ALL STAGES OK' if not FAILED else 'FAILED: ' + '; '.join(FAILED)); print(f'total {(time.time() - START) / 60:.0f} min')

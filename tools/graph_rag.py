@@ -55,8 +55,14 @@ VERB = {"treat": "treats", "cause": "causes", "associate": "is associated with",
         "compare": "is compared with", "prevent": "prevents", "drug_interact": "interacts with"}
 
 
+def openz(path):
+    """Text of a .gz file, or of the same file without .gz: Kaggle unpacks .gz files when it makes a dataset."""
+    path = Path(path); return gzip.open(path, "rt", encoding="utf-8") if path.exists() else open(path.with_suffix(""), encoding="utf-8")
+
+
 def jl(path):
-    return list(map(json.loads, gzip.open(path, "rt", encoding="utf-8")))
+    with openz(path) as f:
+        return list(map(json.loads, f))
 
 
 def save_jl(path, rows):
@@ -243,7 +249,7 @@ class Topic:
 def background(path):
     """(topic entity, type of the other side) -> Counter of the other side's identifiers (number of PubMed papers)."""
     out = defaultdict(Counter)
-    for l in gzip.open(path, "rt", encoding="utf-8"):
+    for l in openz(path):
         p = l.rstrip("\n").split("\t")
         if len(p) < 4 or p[1] == "compare" or "|" not in p[2] or "|" not in p[3]:
             continue
@@ -691,6 +697,15 @@ def cmd_ce(a):
                 torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); sc.step(opt); sc.update(); sch.step(); n += 1
                 if n % 200 == 0:
                     print(f"  ce {a.variant} fold {f} step {n}/{steps} loss {loss.item():.3f} ({time.time() - t0:.0f}s)", flush=True)
+        if a.apply:                                              # another collection: --folds 99 trains on all topics of 2017-2019
+            T2 = {d["id"]: d["title"] + ". " + d["abstract"] for d in jl(a.docs)}; todo = sorted(jl(a.apply), key=lambda r: len(T2[r["id"]])); model.eval(); out = {}
+            with torch.inference_mode():
+                for k in range(0, len(todo), 64):
+                    b = todo[k:k + 64]
+                    with torch.autocast(dev, dtype=torch.float16 if dev == "cuda" else torch.bfloat16, enabled=dev == "cuda"):
+                        y = model(**enc([(r["question"], T2[r["id"]]) for r in b])).logits[:, 0].float().tolist()
+                    out.update({f"{r['qid']}|{r['id']}": round(v, 4) for r, v in zip(b, y)})
+            pm.dump(a.to, {"model": a.model, "train_pairs": len(train), "seed": sd, "epochs": a.epochs, "scores": out}); print(f"CE {a.variant} trained on {len({x[0] for x in train})} topics, {len(train)} pairs; {len(out)} pairs of the other collection scored ({time.time() - t0:.0f}s)", flush=True); del model, opt; continue
         model.eval(); todo = [r for r in cand if fold.get(r["qid"], f) == f]; out = {}      # own fold; 2020 topics are scored by all five models
         todo.sort(key=lambda r: len(D[r["id"]]["abstract"]))
         with torch.inference_mode():
@@ -949,7 +964,7 @@ def main():
             p.add_argument("--variant", choices=("none", "graph", "rewired"), required=True)
     p = P("probe"); p.add_argument("--run", type=Path, required=True); p.add_argument("--model", default="Qwen/Qwen3-4B"); p.add_argument("--batch", type=int, default=16); p.add_argument("--max-doc", type=int, default=512); p.add_argument("--top", type=int, default=20)
     p = P("ce"); p.add_argument("--run", type=Path, required=True); p.add_argument("--variant", choices=("text", "text2", "graph"), required=True, help="text2: a second text model with another seed, so that the text system has as many models as the graph system"); p.add_argument("--folds", default="0,1,2,3,4"); p.add_argument("--model", default="ncbi/MedCPT-Cross-Encoder")
-    p.add_argument("--batch", type=int, default=32); p.add_argument("--epochs", type=int, default=2); p.add_argument("--lr", type=float, default=2e-5); p.add_argument("--max-len", type=int, default=384); p.add_argument("--neg", type=int, default=2); p.add_argument("--cf", type=float, default=.6)
+    p.add_argument("--batch", type=int, default=32); p.add_argument("--epochs", type=int, default=2); p.add_argument("--lr", type=float, default=2e-5); p.add_argument("--max-len", type=int, default=384); p.add_argument("--neg", type=int, default=2); p.add_argument("--cf", type=float, default=.6); p.add_argument("--apply", type=Path, help="pairs (qid, id, question) of another collection to score"); p.add_argument("--docs", type=Path); p.add_argument("--to", type=Path)
     p = P("fuse"); p.add_argument("--run", type=Path, required=True); p.add_argument("--gnn", action="store_true")
     a = ap.parse_args(); globals()[f"cmd_{a.cmd}"](a)
 

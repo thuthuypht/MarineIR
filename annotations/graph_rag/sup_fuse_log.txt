@@ -1,0 +1,80 @@
+SUP fuse2020 | CE text, model 0 alone | nDCG10 0.5701 | P10 0.6194
+SUP fuse2020 | CE text, model 1 alone | nDCG10 0.5747 | P10 0.6290
+SUP fuse2020 | CE text, model 2 alone | nDCG10 0.5637 | P10 0.6129
+SUP fuse2020 | CE text, model 3 alone | nDCG10 0.5509 | P10 0.6000
+SUP fuse2020 | CE text, model 4 alone | nDCG10 0.5667 | P10 0.6258
+SUP fuse2020 | CE text | nDCG10 0.5693 | P10 0.6226
+SUP fuse2020 | LTR text single | nDCG10 0.5785 | P10 0.6290
+SUP fuse2020 | LIN text single | nDCG10 0.5875 | P10 0.6290
+SUP fuse2020 | LTR text | nDCG10 0.5759 | P10 0.6161
+SUP fuse2020 | LIN text | nDCG10 0.5902 | P10 0.6290
+SUP fuse2020 | LTR text+graph | nDCG10 0.5849 | P10 0.6258
+SUP fuse2020 | ce | nDCG10 0.5693 | P10 0.6226
+SUP fuse2020 | ce+0.5*cond0 | nDCG10 0.5815 | P10 0.6194
+SUP fuse2020 | ce+1.0*cond0 | nDCG10 0.5825 | P10 0.6258
+SUP fuse2020 | ce+0.5*cond1 | nDCG10 0.5870 | P10 0.6258
+SUP fuse2020 | ce+1.0*cond1 | nDCG10 0.5940 | P10 0.6323
+SUP fuse2020 | ce+0.5*overall0 | nDCG10 0.5841 | P10 0.6323
+SUP fuse2020 | ce+1.0*overall0 | nDCG10 0.5751 | P10 0.6161
+SUP fuse2020 | ce+0.5*overall1 | nDCG10 0.5779 | P10 0.6194
+SUP fuse2020 | ce+1.0*overall1 | nDCG10 0.5618 | P10 0.5968
+SUP fuse2020 | ce+.5*cond1+.5*overall1 | nDCG10 0.5821 | P10 0.6194
+SUP fuse2020 | ce+.5*cond0+.5*overall0 | nDCG10 0.5736 | P10 0.6161
+SUP fuse2020 | ce+all4 | nDCG10 0.5855 | P10 0.6226
+SUP fuse2020 | ce+1.0*cond1+0.25E | nDCG10 0.5919 | P10 0.6290
+SUP fuse2020 | ce+1.0*cond1+0.5E | nDCG10 0.5851 | P10 0.6226
+SUP fuse2020 | ce+cross | nDCG10 0.5797 | P10 0.6161
+SUP fuse2020 | ce+cross+0.5*cond0 | nDCG10 0.6097 | P10 0.6355
+SUP fuse2020 | ce+cross+1.0*cond0 | nDCG10 0.6063 | P10 0.6387
+SUP fuse2020 | ce+cross+0.5*cond1 | nDCG10 0.6073 | P10 0.6387
+SUP fuse2020 | ce+cross+1.0*cond1 | nDCG10 0.6057 | P10 0.6323
+SUP fuse2020 | ce+cross+0.5*overall0 | nDCG10 0.5971 | P10 0.6290
+SUP fuse2020 | ce+cross+1.0*overall0 | nDCG10 0.5877 | P10 0.6194
+SUP fuse2020 | ce+cross+0.5*overall1 | nDCG10 0.6088 | P10 0.6387
+SUP fuse2020 | ce+cross+1.0*overall1 | nDCG10 0.5829 | P10 0.6129
+SUP fuse2020 | ce+cross+.5*cond1+.5*overall1 | nDCG10 0.5950 | P10 0.6161
+SUP fuse2020 | ce+cross+.5*cond0+.5*overall0 | nDCG10 0.5986 | P10 0.6355
+SUP fuse2020 | ce+cross+all4 | nDCG10 0.5912 | P10 0.6258
+SUP fuse2020 | ce+cross+1.0*cond1+0.25E | nDCG10 0.6010 | P10 0.6290
+SUP fuse2020 | ce+cross+1.0*cond1+0.5E | nDCG10 0.5995 | P10 0.6290
+SUP fuse2020 | T | nDCG10 0.5775 | P10 0.6065
+SUP fuse2020 | T+0.5*cond0 | nDCG10 0.5912 | P10 0.6226
+SUP fuse2020 | T+1.0*cond0 | nDCG10 0.5945 | P10 0.6258
+SUP fuse2020 | T+0.5*cond1 | nDCG10 0.5885 | P10 0.6129
+SUP fuse2020 | T+1.0*cond1 | nDCG10 0.5967 | P10 0.6194
+SUP fuse2020 | T+0.5*overall0 | nDCG10 0.5871 | P10 0.6129
+SUP fuse2020 | T+1.0*overall0 | nDCG10 0.5815 | P10 0.6065
+SUP fuse2020 | T+0.5*overall1 | nDCG10 0.5869 | P10 0.6194
+SUP fuse2020 | T+1.0*overall1 | nDCG10 0.5728 | P10 0.6065
+SUP fuse2020 | T+.5*cond1+.5*overall1 | nDCG10 0.5813 | P10 0.6129
+SUP fuse2020 | T+.5*cond0+.5*overall0 | nDCG10 0.5831 | P10 0.6129
+SUP fuse2020 | T+all4 | nDCG10 0.5751 | P10 0.6097
+SUP fuse2020 | T+1.0*cond1+0.25E | nDCG10 0.5935 | P10 0.6226
+SUP fuse2020 | T+1.0*cond1+0.5E | nDCG10 0.5904 | P10 0.6161
+SUP fuse2020 | T5 | nDCG10 0.5738 | P10 0.5968
+SUP fuse2020 | T5+0.5*cond0 | nDCG10 0.5971 | P10 0.6194
+SUP fuse2020 | T5+1.0*cond0 | nDCG10 0.5983 | P10 0.6258
+SUP fuse2020 | T5+0.5*cond1 | nDCG10 0.5970 | P10 0.6194
+SUP fuse2020 | T5+1.0*cond1 | nDCG10 0.5950 | P10 0.6194
+SUP fuse2020 | T5+0.5*overall0 | nDCG10 0.5880 | P10 0.6129
+SUP fuse2020 | T5+1.0*overall0 | nDCG10 0.5850 | P10 0.6065
+SUP fuse2020 | T5+0.5*overall1 | nDCG10 0.5765 | P10 0.6065
+SUP fuse2020 | T5+1.0*overall1 | nDCG10 0.5721 | P10 0.6065
+SUP fuse2020 | T5+.5*cond1+.5*overall1 | nDCG10 0.5848 | P10 0.6161
+SUP fuse2020 | T5+.5*cond0+.5*overall0 | nDCG10 0.5888 | P10 0.6097
+SUP fuse2020 | T5+all4 | nDCG10 0.5864 | P10 0.6129
+SUP fuse2020 | T5+1.0*cond1+0.25E | nDCG10 0.5883 | P10 0.6129
+SUP fuse2020 | T5+1.0*cond1+0.5E | nDCG10 0.5878 | P10 0.6161
+SUP fuse2020 | T+1.0*cond1 - T | +0.0193 [-0.0037, 0.0519] p 0.203 nonzero 23
+SUP fuse2020 | T+1.0*overall1 - T | -0.0047 [-0.0258, 0.0274] p 0.7461 nonzero 23
+SUP fuse2020 | T+1.0*cond0 - T | +0.0170 [-0.0057, 0.0479] p 0.245 nonzero 21
+SUP fuse2020 | T+1.0*overall0 - T | +0.0040 [-0.0191, 0.0408] p 0.807 nonzero 23
+SUP fuse2020 | T+1.0*cond1 - T+1.0*overall1 | +0.0240 [0.0037, 0.0438] p 0.0762 nonzero 24
+SUP fuse2020 | T+1.0*cond0 - T+1.0*overall0 | +0.0129 [-0.0032, 0.0298] p 0.1932 nonzero 19
+SUP fuse2020 | T+1.0*cond1 - T+1.0*overall0 | +0.0152 [-0.0027, 0.0382] p 0.185 nonzero 22
+SUP fuse2020 | T+1.0*cond1 - LIN text single | +0.0092 [-0.012, 0.0344] p 0.4555 nonzero 27
+SUP fuse2020 | T+1.0*cond1 - LTR text single | +0.0182 [0.0009, 0.0453] p 0.0796 nonzero 25
+SUP fuse2020 | T+1.0*cond1 - CE text | +0.0274 [-0.0052, 0.0683] p 0.166 nonzero 26
+SUP fuse2020 | T+all4 - T | -0.0023 [-0.0187, 0.0216] p 0.8314 nonzero 21
+SUP fuse2020 | T+all4 - LIN text single | -0.0124 [-0.0302, 0.0055] p 0.2212 nonzero 27
+ALL STAGES OK

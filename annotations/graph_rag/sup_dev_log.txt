@@ -1,0 +1,52 @@
+SUP trained cond0: 2692 pairs, 316 steps, checkpointing True, final loss 0.367 (48.3 min)
+SUP trained cond1: 2692 pairs, 321 steps, checkpointing True, final loss 0.389 (56.7 min)
+SUP trained overall1: 2692 pairs, 315 steps, checkpointing True, final loss 0.424 (43.2 min)
+SUP trained overall0: 2692 pairs, 312 steps, checkpointing True, final loss 0.473 (39.3 min)
+SUP dev2020 | cross-encoder | nDCG10 0.4762 | P10 0.5323
+SUP dev2020 | Qwen3-Reranker | nDCG10 0.3559 | P10 0.4194
+SUP dev2020 | chain | nDCG10 0.4760 | P10 0.5290
+SUP dev2020 | chain+graph | nDCG10 0.4914 | P10 0.5645
+SUP dev2020 | CE text | nDCG10 0.5693 | P10 0.6226
+SUP dev2020 | LTR text single | nDCG10 0.5785 | P10 0.6290
+SUP dev2020 | LIN text single | nDCG10 0.5875 | P10 0.6290
+SUP dev2020 | LTR text+graph | nDCG10 0.5849 | P10 0.6258
+SUP dev2020 | cond0 | nDCG10 0.5342 | P10 0.5839
+SUP dev2020 | cond0:conditions | nDCG10 0.5461 | P10 0.5935
+SUP dev2020 | cond0:overall | nDCG10 0.5524 | P10 0.5935
+SUP dev2020 | cond0:min | nDCG10 0.5221 | P10 0.5677
+SUP dev2020 | cond1 | nDCG10 0.5525 | P10 0.5968
+SUP dev2020 | cond1:conditions | nDCG10 0.5512 | P10 0.5903
+SUP dev2020 | cond1:overall | nDCG10 0.5322 | P10 0.5806
+SUP dev2020 | cond1:min | nDCG10 0.5292 | P10 0.5871
+SUP dev2020 | overall0 | nDCG10 0.5277 | P10 0.5645
+SUP dev2020 | overall1 | nDCG10 0.5494 | P10 0.5839
+SUP dev2020 | cond0+0.25text | nDCG10 0.5640 | P10 0.5903
+SUP dev2020 | cond0+0.5text | nDCG10 0.5724 | P10 0.5968
+SUP dev2020 | cond0+.25text+.5E | nDCG10 0.5644 | P10 0.5968
+SUP dev2020 | cond1+0.25text | nDCG10 0.5711 | P10 0.5968
+SUP dev2020 | cond1+0.5text | nDCG10 0.5755 | P10 0.6032
+SUP dev2020 | cond1+.25text+.5E | nDCG10 0.5689 | P10 0.6000
+SUP dev2020 | overall0+0.25text | nDCG10 0.5509 | P10 0.5710
+SUP dev2020 | overall0+0.5text | nDCG10 0.5391 | P10 0.5710
+SUP dev2020 | overall0+.25text+.5E | nDCG10 0.5502 | P10 0.5871
+SUP dev2020 | overall1+0.25text | nDCG10 0.5471 | P10 0.5806
+SUP dev2020 | overall1+0.5text | nDCG10 0.5297 | P10 0.5645
+SUP dev2020 | overall1+.25text+.5E | nDCG10 0.5392 | P10 0.5806
+SUP dev2020 | cond1&overall0 | nDCG10 0.5487 | P10 0.5742
+SUP dev2020 | cond0&overall0 | nDCG10 0.5411 | P10 0.5774
+SUP dev2020 | cond1&overall1 | nDCG10 0.5701 | P10 0.6000
+SUP dev2020 | cond0 - overall0 | +0.0065 [-0.04, 0.0444] p 0.763 nonzero 26 | P10 +0.0194 [-0.013, 0.0455]
+SUP dev2020 | cond1 - overall1 | +0.0031 [-0.0392, 0.0508] p 0.9092 nonzero 27 | P10 +0.0129 [-0.0267, 0.061]
+SUP dev2020 | cond1 - cond0 | +0.0183 [-0.0112, 0.0585] p 0.2975 nonzero 24 | P10 +0.0129 [-0.0111, 0.0387]
+SUP dev2020 | overall1 - overall0 | +0.0217 [-0.0137, 0.0595] p 0.2482 nonzero 24 | P10 +0.0194 [-0.0077, 0.0485]
+SUP dev2020 | cond1 - overall0 | +0.0248 [-0.0186, 0.0673] p 0.3015 nonzero 26 | P10 +0.0323 [-0.0107, 0.075]
+SUP dev2020 | cond0 - chain | +0.0581 [0.0273, 0.0977] p 0.0012 nonzero 26 | P10 +0.0548 [0.025, 0.09]
+SUP dev2020 | cond1 - chain+graph | +0.0611 [0.0295, 0.089] p 0.004 nonzero 28 | P10 +0.0323 [0.0071, 0.0581]
+SUP dev2020 | overall0 - Qwen3-Reranker | +0.1718 [0.1155, 0.2362] p 0.001 nonzero 27 | P10 +0.1452 [0.0867, 0.2091]
+SUP dev2020 | cond1 - CE text | -0.0168 [-0.05, 0.0279] p 0.4377 nonzero 26 | P10 -0.0258 [-0.0652, 0.0103]
+SUP dev2020 | overall0 - CE text | -0.0416 [-0.095, 0.0156] p 0.2012 nonzero 27 | P10 -0.0581 [-0.12, -0.0097]
+SUP dev2020 | cond1 - LTR text single | -0.0260 [-0.0713, 0.0242] p 0.3889 nonzero 27 | P10 -0.0323 [-0.0727, 0.0]
+SUP dev2020 | cond1 - LIN text single | -0.0350 [-0.064, -0.0009] p 0.0826 nonzero 26 | P10 -0.0323 [-0.0625, -0.008]
+SUP dev2020 | cond1+.25text+.5E - LTR text single | -0.0096 [-0.0497, 0.0413] p 0.7007 nonzero 24 | P10 -0.0290 [-0.063, 0.0024]
+SUP dev2020 | cond1+0.25text - overall0+0.25text | +0.0202 [-0.0158, 0.0499] p 0.2679 nonzero 26 | P10 +0.0258 [-0.0091, 0.0486]
+SUP dev2020 | cond1+.25text+.5E - cond1+0.25text | -0.0022 [-0.0117, 0.0098] p 0.7221 nonzero 8 | P10 +0.0032 [-0.0067, 0.0158]
