@@ -260,3 +260,8 @@ Luật: test F1 0,653 (P 0,82, R 0,54); hai pha P 0,85, R 0,23, F1 0,365 [0,25�
 - **Khóa cấu hình.** Protocol ở đầu `tools/genomics2005.py`, commit `ca27b54` (29/12/2026), trước khi tải nhãn của TREC Genomics 2005.
 - **Test (version 25, 2 giờ 5 phút, chạy một lần, 39 topic có bài liên quan, 27 nhóm).** Primary: thêm verifier đã huấn luyện vào hệ kết hợp văn bản +0,024 [+0,003; +0,052], p = 0,036, **đạt ý nghĩa**. Nhãn từng điều kiện không hơn một nhãn chung (−0,021 khi đứng riêng; −0,009 trong hệ kết hợp); fact không tạo khác biệt (−0,000). Luật bằng chứng cộng vào cross-encoder chưa huấn luyện: +0,063 [+0,032; +0,095], p = 0,0006 (so sánh mô tả).
 - **Version 26 (CPU, phân tích thăm dò sau test):** thêm BM25 hoặc Qwen3-Reranker chưa huấn luyện vào cùng hệ văn bản cũng tăng +0,020 và +0,019; vì vậy một phần đáng kể của mức tăng có thể đến từ việc kết hợp nhiều hệ xếp hạng.
+
+## Bản 2.4.2 (30/12/2026): hình kết quả, bổ sung dữ liệu còn thiếu
+
+- Thêm `evidence/make_result_figures.py`: vẽ các hình kết quả của bài báo và phụ lục từ `evidence/*.tex`; không chạy thêm thí nghiệm nào.
+- Bổ sung `data/marine_graph/` (đầu vào của `tools/graph_marine.py`: tiêu đề và tóm tắt CC BY/CC0, thứ hạng, nhãn LLM) và `evidence/judge.tex`, hai phần README có nhắc tới nhưng bản trước chưa có.

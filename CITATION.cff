@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the article and this repository."
 title: "MarineIR: witness-graph reasoning for evidence-grounded literature retrieval"
-version: "2.4.1"
-date-released: "2026-12-29"
+version: "2.4.2"
+date-released: "2026-12-30"
 license: MIT
 authors:
   - family-names: "Pham"

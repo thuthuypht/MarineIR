@@ -1,0 +1,614 @@
+{
+ "N01": {
+  "query": "What feed conversion ratios were measured for whiteleg shrimp in grow-out ponds?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "whiteleg_shrimp",
+   "system": "pond",
+   "quantity": "feeding"
+  },
+  "conditions": [
+   "The paper reports its own results on whiteleg shrimp or a member of this group.",
+   "In the paper, whiteleg shrimp were measured or sampled.",
+   "The animals were held in this system: pond.",
+   "The paper measured: feed intake.",
+   "The paper answers the question: What feed conversion ratios were measured for whiteleg shrimp in grow-out ponds?"
+  ],
+  "family": "F01",
+  "split": "train"
+ },
+ "N02": {
+  "query": "What feed conversion ratios were measured for penaeid shrimp in grow-out ponds?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeidae",
+   "system": "pond",
+   "quantity": "feeding"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were measured or sampled.",
+   "The animals were held in this system: pond.",
+   "The paper measured: feed intake.",
+   "The paper answers the question: What feed conversion ratios were measured for penaeid shrimp in grow-out ponds?"
+  ],
+  "family": "F01",
+  "split": "train"
+ },
+ "N03": {
+  "query": "Which studies sampled the hepatopancreas of black tiger shrimp on farms in Vietnam?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeus_monodon",
+   "observed_at": "vietnam"
+  },
+  "conditions": [
+   "The paper reports its own results on black tiger shrimp or a member of this group.",
+   "In the paper, black tiger shrimp were measured or sampled.",
+   "In the paper, black tiger shrimp were observed or sampled in Vietnam or a place inside it.",
+   "The paper answers the question: Which studies sampled the hepatopancreas of black tiger shrimp on farms in Vietnam?"
+  ],
+  "family": "F02",
+  "split": "test"
+ },
+ "N04": {
+  "query": "Which studies sampled the hepatopancreas of penaeid shrimp on farms in Vietnam?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeidae",
+   "observed_at": "vietnam"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were measured or sampled.",
+   "In the paper, penaeid were observed or sampled in Vietnam or a place inside it.",
+   "The paper answers the question: Which studies sampled the hepatopancreas of penaeid shrimp on farms in Vietnam?"
+  ],
+  "family": "F02",
+  "split": "test"
+ },
+ "N05": {
+  "query": "At what densities were juvenile whiteleg shrimp stocked in biofloc systems?",
+  "constraints": {
+   "event_type": "rearing",
+   "taxon": "whiteleg_shrimp",
+   "system": "biofloc"
+  },
+  "conditions": [
+   "The paper reports its own results on whiteleg shrimp or a member of this group.",
+   "In the paper, whiteleg shrimp were reared.",
+   "The animals were held in this system: biofloc.",
+   "The paper answers the question: At what densities were juvenile whiteleg shrimp stocked in biofloc systems?"
+  ],
+  "family": "F03",
+  "split": "train"
+ },
+ "N06": {
+  "query": "At what densities were juvenile penaeid shrimp stocked in biofloc systems?",
+  "constraints": {
+   "event_type": "rearing",
+   "taxon": "penaeidae",
+   "system": "biofloc"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were reared.",
+   "The animals were held in this system: biofloc.",
+   "The paper answers the question: At what densities were juvenile penaeid shrimp stocked in biofloc systems?"
+  ],
+  "family": "F03",
+  "split": "train"
+ },
+ "N07": {
+  "query": "How was mortality monitored in black tiger shrimp following exposure to low salinity?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeus_monodon",
+   "quantity": "survival"
+  },
+  "conditions": [
+   "The paper reports its own results on black tiger shrimp or a member of this group.",
+   "In the paper, black tiger shrimp were measured or sampled.",
+   "The paper measured: survival.",
+   "The paper answers the question: How was mortality monitored in black tiger shrimp following exposure to low salinity?"
+  ],
+  "family": "F04",
+  "split": "train"
+ },
+ "N08": {
+  "query": "How was mortality monitored in penaeid shrimp following exposure to low salinity?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeidae",
+   "quantity": "survival"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were measured or sampled.",
+   "The paper measured: survival.",
+   "The paper answers the question: How was mortality monitored in penaeid shrimp following exposure to low salinity?"
+  ],
+  "family": "F04",
+  "split": "train"
+ },
+ "N09": {
+  "query": "Which studies sourced live whiteleg shrimp from hatcheries in China for feeding trials?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "whiteleg_shrimp",
+   "origin": "china"
+  },
+  "conditions": [
+   "The paper reports its own results on whiteleg shrimp or a member of this group.",
+   "In the paper, whiteleg shrimp were moved or supplied.",
+   "In the paper, whiteleg shrimp were supplied from China or a place inside it.",
+   "The paper answers the question: Which studies sourced live whiteleg shrimp from hatcheries in China for feeding trials?"
+  ],
+  "family": "F05",
+  "split": "test"
+ },
+ "N10": {
+  "query": "Which studies sourced live penaeid shrimp from hatcheries in China for feeding trials?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "penaeidae",
+   "origin": "china"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were moved or supplied.",
+   "In the paper, penaeid were supplied from China or a place inside it.",
+   "The paper answers the question: Which studies sourced live penaeid shrimp from hatcheries in China for feeding trials?"
+  ],
+  "family": "F05",
+  "split": "test"
+ },
+ "N11": {
+  "query": "Which studies assessed the gut microbiota of whiteleg shrimp after dietary probiotic supplementation?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "whiteleg_shrimp",
+   "quantity": "microbiota"
+  },
+  "conditions": [
+   "The paper reports its own results on whiteleg shrimp or a member of this group.",
+   "In the paper, whiteleg shrimp were measured or sampled.",
+   "The paper measured: microbiota.",
+   "The paper answers the question: Which studies assessed the gut microbiota of whiteleg shrimp after dietary probiotic supplementation?"
+  ],
+  "family": "F06",
+  "split": "test"
+ },
+ "N12": {
+  "query": "Which studies assessed the gut microbiota of penaeid shrimp after dietary probiotic supplementation?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "penaeidae",
+   "quantity": "microbiota"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were measured or sampled.",
+   "The paper measured: microbiota.",
+   "The paper answers the question: Which studies assessed the gut microbiota of penaeid shrimp after dietary probiotic supplementation?"
+  ],
+  "family": "F06",
+  "split": "test"
+ },
+ "N13": {
+  "query": "What feeding schedules were used when black tiger shrimp were reared in tanks?",
+  "constraints": {
+   "event_type": "rearing",
+   "taxon": "penaeus_monodon",
+   "system": "tank"
+  },
+  "conditions": [
+   "The paper reports its own results on black tiger shrimp or a member of this group.",
+   "In the paper, black tiger shrimp were reared.",
+   "The animals were held in this system: tank.",
+   "The paper answers the question: What feeding schedules were used when black tiger shrimp were reared in tanks?"
+  ],
+  "family": "F07",
+  "split": "dev"
+ },
+ "N14": {
+  "query": "What feeding schedules were used when penaeid shrimp were reared in tanks?",
+  "constraints": {
+   "event_type": "rearing",
+   "taxon": "penaeidae",
+   "system": "tank"
+  },
+  "conditions": [
+   "The paper reports its own results on penaeid or a member of this group.",
+   "In the paper, penaeid were reared.",
+   "The animals were held in this system: tank.",
+   "The paper answers the question: What feeding schedules were used when penaeid shrimp were reared in tanks?"
+  ],
+  "family": "F07",
+  "split": "dev"
+ },
+ "N15": {
+  "query": "At what body size were Atlantic salmon transferred to sea cages?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "salmo_salar",
+   "system": "sea_cage"
+  },
+  "conditions": [
+   "The paper reports its own results on Atlantic salmon or a member of this group.",
+   "In the paper, Atlantic salmon were moved or supplied.",
+   "The animals were held in this system: sea cage.",
+   "The paper answers the question: At what body size were Atlantic salmon transferred to sea cages?"
+  ],
+  "family": "F08",
+  "split": "test"
+ },
+ "N16": {
+  "query": "At what body size were salmonids transferred to sea cages?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "salmonidae",
+   "system": "sea_cage"
+  },
+  "conditions": [
+   "The paper reports its own results on salmonid or a member of this group.",
+   "In the paper, salmonid were moved or supplied.",
+   "The animals were held in this system: sea cage.",
+   "The paper answers the question: At what body size were salmonids transferred to sea cages?"
+  ],
+  "family": "F08",
+  "split": "test"
+ },
+ "N17": {
+  "query": "Which studies monitored skin lesions in Atlantic salmon at farms in Norway?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "salmo_salar",
+   "observed_at": "norway",
+   "quantity": "health"
+  },
+  "conditions": [
+   "The paper reports its own results on Atlantic salmon or a member of this group.",
+   "In the paper, Atlantic salmon were measured or sampled.",
+   "In the paper, Atlantic salmon were observed or sampled in Norway or a place inside it.",
+   "The paper measured: health.",
+   "The paper answers the question: Which studies monitored skin lesions in Atlantic salmon at farms in Norway?"
+  ],
+  "family": "F09",
+  "split": "train"
+ },
+ "N18": {
+  "query": "Which studies monitored skin lesions in salmonids at farms in Norway?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "salmonidae",
+   "observed_at": "norway",
+   "quantity": "health"
+  },
+  "conditions": [
+   "The paper reports its own results on salmonid or a member of this group.",
+   "In the paper, salmonid were measured or sampled.",
+   "In the paper, salmonid were observed or sampled in Norway or a place inside it.",
+   "The paper measured: health.",
+   "The paper answers the question: Which studies monitored skin lesions in salmonids at farms in Norway?"
+  ],
+  "family": "F09",
+  "split": "train"
+ },
+ "N19": {
+  "query": "What specific growth rates were measured for rainbow trout in recirculating aquaculture systems?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "oncorhynchus_mykiss",
+   "system": "ras",
+   "quantity": "growth"
+  },
+  "conditions": [
+   "The paper reports its own results on rainbow trout or a member of this group.",
+   "In the paper, rainbow trout were measured or sampled.",
+   "The animals were held in this system: recirculating aquaculture system.",
+   "The paper measured: growth.",
+   "The paper answers the question: What specific growth rates were measured for rainbow trout in recirculating aquaculture systems?"
+  ],
+  "family": "F10",
+  "split": "test"
+ },
+ "N20": {
+  "query": "What specific growth rates were measured for salmonids in recirculating aquaculture systems?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "salmonidae",
+   "system": "ras",
+   "quantity": "growth"
+  },
+  "conditions": [
+   "The paper reports its own results on salmonid or a member of this group.",
+   "In the paper, salmonid were measured or sampled.",
+   "The animals were held in this system: recirculating aquaculture system.",
+   "The paper measured: growth.",
+   "The paper answers the question: What specific growth rates were measured for salmonids in recirculating aquaculture systems?"
+  ],
+  "family": "F10",
+  "split": "test"
+ },
+ "N21": {
+  "query": "Which studies monitored Atlantic salmon migration at sea in the north-east Atlantic?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "salmo_salar",
+   "observed_at": "northeast_atlantic"
+  },
+  "conditions": [
+   "The paper reports its own results on Atlantic salmon or a member of this group.",
+   "In the paper, Atlantic salmon were measured or sampled.",
+   "In the paper, Atlantic salmon were observed or sampled in north-east Atlantic or a place inside it.",
+   "The paper answers the question: Which studies monitored Atlantic salmon migration at sea in the north-east Atlantic?"
+  ],
+  "family": "F11",
+  "split": "train"
+ },
+ "N22": {
+  "query": "Which studies monitored Atlantic salmon migration at sea in the North Atlantic?",
+  "constraints": {
+   "event_type": "observation",
+   "taxon": "salmo_salar",
+   "observed_at": "north_atlantic"
+  },
+  "conditions": [
+   "The paper reports its own results on Atlantic salmon or a member of this group.",
+   "In the paper, Atlantic salmon were measured or sampled.",
+   "In the paper, Atlantic salmon were observed or sampled in North Atlantic or a place inside it.",
+   "The paper answers the question: Which studies monitored Atlantic salmon migration at sea in the North Atlantic?"
+  ],
+  "family": "F11",
+  "split": "train"
+ },
+ "N23": {
+  "query": "What stress responses did Atlantic salmon show when transported live?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "salmo_salar"
+  },
+  "conditions": [
+   "The paper reports its own results on Atlantic salmon or a member of this group.",
+   "In the paper, Atlantic salmon were moved or supplied.",
+   "The paper answers the question: What stress responses did Atlantic salmon show when transported live?"
+  ],
+  "family": "F12",
+  "split": "test"
+ },
+ "N24": {
+  "query": "What stress responses did salmonids show when transported live?",
+  "constraints": {
+   "event_type": "transfer",
+   "taxon": "salmonidae"
+  },
+  "conditions": [
+   "The paper reports its own results on salmonid or a member of this group.",
+   "In the paper, salmonid were moved or supplied.",
+   "The paper answers the question: What stress responses did salmonids show when transported live?"
+  ],
+  "family": "F12",
+  "split": "test"
+ },
+ "N25": {
+  "query": "What fork lengths were reported for Chinook salmon caught in the North Pacific?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "oncorhynchus_tshawytscha",
+   "fished_in": "north_pacific"
+  },
+  "conditions": [
+   "The paper reports its own results on Chinook salmon or a member of this group.",
+   "In the paper, Chinook salmon were caught.",
+   "In the paper, Chinook salmon were caught in North Pacific or a place inside it.",
+   "The paper answers the question: What fork lengths were reported for Chinook salmon caught in the North Pacific?"
+  ],
+  "family": "F13",
+  "split": "dev"
+ },
+ "N26": {
+  "query": "What fork lengths were reported for Pacific salmon caught in the North Pacific?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "oncorhynchus",
+   "fished_in": "north_pacific"
+  },
+  "conditions": [
+   "The paper reports its own results on Oncorhynchus or a member of this group.",
+   "In the paper, Oncorhynchus were caught.",
+   "In the paper, Oncorhynchus were caught in North Pacific or a place inside it.",
+   "The paper answers the question: What fork lengths were reported for Pacific salmon caught in the North Pacific?"
+  ],
+  "family": "F13",
+  "split": "dev"
+ },
+ "N27": {
+  "query": "How did longline catch rates of bigeye tuna vary in the western Indian Ocean?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "thunnus_obesus",
+   "gear": "longline",
+   "fished_in": "west_indian"
+  },
+  "conditions": [
+   "The paper reports its own results on bigeye tuna or a member of this group.",
+   "In the paper, bigeye tuna were caught.",
+   "The fishing gear was: longline.",
+   "In the paper, bigeye tuna were caught in western Indian Ocean or a place inside it.",
+   "The paper answers the question: How did longline catch rates of bigeye tuna vary in the western Indian Ocean?"
+  ],
+  "family": "F14",
+  "split": "dev"
+ },
+ "N28": {
+  "query": "How did longline catch rates of bigeye tuna vary in the Indian Ocean?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "thunnus_obesus",
+   "gear": "longline",
+   "fished_in": "indian"
+  },
+  "conditions": [
+   "The paper reports its own results on bigeye tuna or a member of this group.",
+   "In the paper, bigeye tuna were caught.",
+   "The fishing gear was: longline.",
+   "In the paper, bigeye tuna were caught in Indian Ocean or a place inside it.",
+   "The paper answers the question: How did longline catch rates of bigeye tuna vary in the Indian Ocean?"
+  ],
+  "family": "F14",
+  "split": "dev"
+ },
+ "N29": {
+  "query": "What sizes of skipjack tuna were caught by purse seine around drifting fish aggregating devices?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "katsuwonus_pelamis",
+   "gear": "purse_seine"
+  },
+  "conditions": [
+   "The paper reports its own results on skipjack tuna or a member of this group.",
+   "In the paper, skipjack tuna were caught.",
+   "The fishing gear was: purse seine.",
+   "The paper answers the question: What sizes of skipjack tuna were caught by purse seine around drifting fish aggregating devices?"
+  ],
+  "family": "F15",
+  "split": "test"
+ },
+ "N30": {
+  "query": "What sizes of scombrids were caught by purse seine around drifting fish aggregating devices?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "scombridae",
+   "gear": "purse_seine"
+  },
+  "conditions": [
+   "The paper reports its own results on scombrid or a member of this group.",
+   "In the paper, scombrid were caught.",
+   "The fishing gear was: purse seine.",
+   "The paper answers the question: What sizes of scombrids were caught by purse seine around drifting fish aggregating devices?"
+  ],
+  "family": "F15",
+  "split": "test"
+ },
+ "N31": {
+  "query": "How much albacore was landed annually in Oregon?",
+  "constraints": {
+   "event_type": "landing",
+   "taxon": "thunnus_alalunga",
+   "landed_at": "oregon"
+  },
+  "conditions": [
+   "The paper reports its own results on albacore or a member of this group.",
+   "In the paper, albacore were landed.",
+   "In the paper, albacore were landed in Oregon or a place inside it.",
+   "The paper answers the question: How much albacore was landed annually in Oregon?"
+  ],
+  "family": "F16",
+  "split": "test"
+ },
+ "N32": {
+  "query": "How much albacore was landed annually in the United States?",
+  "constraints": {
+   "event_type": "landing",
+   "taxon": "thunnus_alalunga",
+   "landed_at": "usa"
+  },
+  "conditions": [
+   "The paper reports its own results on albacore or a member of this group.",
+   "In the paper, albacore were landed.",
+   "In the paper, albacore were landed in United States or a place inside it.",
+   "The paper answers the question: How much albacore was landed annually in the United States?"
+  ],
+  "family": "F16",
+  "split": "test"
+ },
+ "N33": {
+  "query": "Which studies documented shortfin mako sharks caught incidentally on longlines?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "isurus_oxyrinchus",
+   "gear": "longline"
+  },
+  "conditions": [
+   "The paper reports its own results on shortfin mako or a member of this group.",
+   "In the paper, shortfin mako were caught.",
+   "The fishing gear was: longline.",
+   "The paper answers the question: Which studies documented shortfin mako sharks caught incidentally on longlines?"
+  ],
+  "family": "F17",
+  "split": "test"
+ },
+ "N34": {
+  "query": "Which studies documented shortfin mako sharks caught incidentally in commercial fisheries?",
+  "constraints": {
+   "event_type": "capture",
+   "taxon": "isurus_oxyrinchus"
+  },
+  "conditions": [
+   "The paper reports its own results on shortfin mako or a member of this group.",
+   "In the paper, shortfin mako were caught.",
+   "The paper answers the question: Which studies documented shortfin mako sharks caught incidentally in commercial fisheries?"
+  ],
+  "family": "F17",
+  "split": "test"
+ },
+ "N35": {
+  "query": "What proportion of giant manta rays caught in gillnets were released alive?",
+  "constraints": {
+   "event_type": "capture",
+   "gear": "gillnet"
+  },
+  "conditions": [
+   "The fishing gear was: gillnet.",
+   "The paper answers the question: What proportion of giant manta rays caught in gillnets were released alive?"
+  ],
+  "family": "F18",
+  "split": "train"
+ },
+ "N36": {
+  "query": "What proportion of giant manta rays caught in fishing gear were released alive?",
+  "constraints": {},
+  "conditions": [
+   "The paper answers the question: What proportion of giant manta rays caught in fishing gear were released alive?"
+  ],
+  "family": "F18",
+  "split": "train"
+ },
+ "N37": {
+  "query": "How accurately do electronic monitoring systems record discards on individual fishing trips?",
+  "constraints": {},
+  "conditions": [
+   "The paper answers the question: How accurately do electronic monitoring systems record discards on individual fishing trips?"
+  ],
+  "family": "F19",
+  "split": "dev"
+ },
+ "N38": {
+  "query": "How accurately do fisheries monitoring programs record discards at sea?",
+  "constraints": {},
+  "conditions": [
+   "The paper answers the question: How accurately do fisheries monitoring programs record discards at sea?"
+  ],
+  "family": "F19",
+  "split": "dev"
+ },
+ "N39": {
+  "query": "How do seasonal spawning closures affect the size distribution of harvested fish?",
+  "constraints": {},
+  "conditions": [
+   "The paper answers the question: How do seasonal spawning closures affect the size distribution of harvested fish?"
+  ],
+  "family": "F20",
+  "split": "test"
+ },
+ "N40": {
+  "query": "How do seasonal closures affect the size distribution of harvested fish?",
+  "constraints": {},
+  "conditions": [
+   "The paper answers the question: How do seasonal closures affect the size distribution of harvested fish?"
+  ],
+  "family": "F20",
+  "split": "test"
+ }
+}

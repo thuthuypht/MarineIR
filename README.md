@@ -63,12 +63,13 @@ python evidence/census_from_log.py evidence/kaggle_census_log.txt > evidence/cen
 python evidence/roles_from_json.py            # role-annotation results
 python evidence/partc_from_queries.py         # natural queries, parser coverage, assessor calibration
 python evidence/llm_from_results.py           # LLM baselines and pre-judgment statistics
-python evidence/make_figures.py               # all figures (PDF and 600-dpi PNG)
+python evidence/make_figures.py               # figures on the method, the corpus and the extracted roles
 python evidence/judge_from_log.py             # LLM-judge agreement and ranking results
 python evidence/verify_judge_numbers.py       # checks those numbers against the run directories in results/
 python evidence/pm_from_log.py                # TREC Precision Medicine 2017-2019
 python evidence/graph_from_log.py             # witness-graph experiments, development and first frozen test
 python evidence/sup_from_log.py               # training on single conditions, second frozen test, exploratory controls
+python evidence/make_result_figures.py        # result figures of the article and the supplement (from evidence/*.tex)
 ```
 
 Every run directory in `results/` has a `manifest.json` with the code version,
