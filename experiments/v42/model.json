@@ -1,0 +1,52 @@
+{
+  "seed": 40,
+  "selection": "Exploratory task separation after dev comparison, with CPU policy and out-of-study role estimates.",
+  "revision": "71caf65d4927987813984f54c284405a13fcca49",
+  "policy": [
+    0.3,
+    0,
+    0
+  ],
+  "head": {
+    "Real": [
+      0.5943071672172044,
+      1.0914378635385662,
+      0.2814324728174399,
+      -0.2814324728174399,
+      0.0,
+      0.11444005397121823,
+      -0.11444005397121823
+    ],
+    "Alias": [
+      0.6057468820932022,
+      0.19236719725959786,
+      0.0,
+      0.0,
+      0.0,
+      0.19236719725959786,
+      -0.19236719725959786
+    ],
+    "Swap": [
+      0.6026222004155234,
+      0.19231886150651578,
+      -0.10076691511448388,
+      0.10076691511448388,
+      0.0,
+      0.19231886150651578,
+      -0.19231886150651578
+    ]
+  },
+  "Text": "BM25 for ranking, MedCPT for roles",
+  "Alias": "Flat dictionary",
+  "Real": "Typed paths",
+  "Swap": "Within-relation shuffled parent links",
+  "weights_sha256": {
+    "inputs.py": "cacf28c53a142286ac151bd269be15f2acb5c216168ca0b25544e6672516126c",
+    "run.py": "e2b38599718869633dbe9daab745e94f2ec28cb23825cd247a4775e226601b67",
+    "terms.json": "fdb3745aefb6f0f5f8e8fd59e8f8fbdee25afe2318ae0ff6837a5418d52ebb77",
+    "graph.py": "98f78abab228c35c1121d8f7b3abd039cd02f8e0d5f4588325ac8d9c9e26f2b1",
+    "med.py": "7b674004a32deb83fb786ca1500b45d3dfe4edbb9548963f09f6fb416deb1b37",
+    "med39.csv": "8294fb6cf2dbdb5120269fbebc24a77bef6a469deeb317c284c913c9b5b1933b"
+  },
+  "rank_only_bm25": true
+}

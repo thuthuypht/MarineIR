@@ -1,0 +1,128 @@
+{
+  "purse seine": [
+    "purse seine",
+    "purse seiner",
+    "purse seiners",
+    "purse seines",
+    "purse-seine"
+  ],
+  "longline": [
+    "bottom longline",
+    "drifting longline",
+    "long-line",
+    "long-lines",
+    "longline",
+    "longliner",
+    "longliners",
+    "longlines",
+    "pelagic longline",
+    "set longline"
+  ],
+  "trawl": [
+    "bottom trawl",
+    "midwater trawl",
+    "otter trawl",
+    "trawl",
+    "trawler",
+    "trawlers",
+    "trawling",
+    "trawls"
+  ],
+  "gillnet": [
+    "drift net",
+    "driftnet",
+    "driftnets",
+    "gill net",
+    "gill nets",
+    "gill-net",
+    "gillnet",
+    "gillnets",
+    "set net",
+    "set nets"
+  ],
+  "pole and line": [
+    "pole and line",
+    "pole and line fishing",
+    "pole-and-line"
+  ],
+  "handline": [
+    "hand line",
+    "hand lines",
+    "handline",
+    "handlines",
+    "hook and line",
+    "hook-and-line"
+  ],
+  "trap": [
+    "creel",
+    "creels",
+    "fish trap",
+    "fish traps",
+    "pot fishery",
+    "pots",
+    "trap fishery",
+    "traps"
+  ],
+  "beach seine": [
+    "beach seine",
+    "beach seines"
+  ],
+  "dredge": [
+    "dredge",
+    "dredges",
+    "dredging"
+  ],
+  "51": [
+    "FAO Area 51",
+    "FAO area 51",
+    "west Indian Ocean",
+    "western Indian Ocean"
+  ],
+  "57": [
+    "FAO Area 57",
+    "FAO area 57",
+    "east Indian Ocean",
+    "eastern Indian Ocean"
+  ],
+  "27": [
+    "FAO Area 27",
+    "FAO area 27",
+    "Northeast Atlantic Ocean",
+    "north-east Atlantic",
+    "north-eastern Atlantic",
+    "northeast Atlantic",
+    "northeastern Atlantic"
+  ],
+  "21": [
+    "FAO Area 21",
+    "FAO area 21",
+    "north-west Atlantic",
+    "northwest Atlantic",
+    "northwestern Atlantic"
+  ],
+  "71": [
+    "FAO Area 71",
+    "FAO area 71",
+    "WCPO",
+    "Western Central Pacific",
+    "western and central Pacific",
+    "western and central Pacific Ocean"
+  ],
+  "albacore": [
+    "Thunnus alalunga",
+    "albacore",
+    "albacore tuna"
+  ],
+  "swordfish": [
+    "Xiphias gladius",
+    "swordfish"
+  ],
+  "haddock": [
+    "Melanogrammus aeglefinus",
+    "haddock"
+  ],
+  "blue shark": [
+    "Prionace glauca",
+    "blue shark"
+  ]
+}

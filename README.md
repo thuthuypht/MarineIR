@@ -2,8 +2,10 @@
 
 Code, data and annotations for the manuscript
 
-> Pham Thi Thu Thuy. *Witness-Graph Reasoning for Evidence-Grounded Retrieval of Marine and Biomedical Literature.*
-> Manuscript in preparation for *Informatica*, 2026.
+> Pham Thi Thu Thuy. *Witness Graphs for Multi-Constraint Literature Retrieval: Ranking and Condition-Level Evidence.*
+> Manuscript in preparation for *Informatica*.
+
+[MarineIR v42](experiments/v42/) adds a frozen bycatch title retrieval experiment, CPU inference, tests and aggregate results. The study uses metadata-derived labels. The original release is described below.
 
 MarineIR reranks scientific articles by whether a single event reported by the study (observation, rearing,
 transfer, capture, intended capture, landing) satisfies every condition of a query, using a small ontology of taxa,
